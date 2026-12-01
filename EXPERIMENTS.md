@@ -1,0 +1,53 @@
+# Experiment system
+
+Goal: find, as fast as possible, what gets this channel more views, watch time and subscribers.
+Budget: Claude Pro plan, shared with an 8-runs-a-day LinkedIn task. ONE run a day, 3 Shorts per run,
+plus cheap in-run experiments that cost almost nothing (title edits, compilations). Never add runs.
+
+## Daily design: 1 control + 2 variants
+- **Control** = the current best recipe (see "Current best recipe" below; start: record-breaker format,
+  number hook in the first 2 s, 30–38 s, navy).
+- **Variant A / B** = the control with **exactly one variable changed** — the next untested variable from the
+  backlog. Same variable for both variants on a day when it has two levels (e.g. length 20 s vs 45 s).
+- Topics still differ (never repeat a project); keep topic category comparable when possible.
+- Write the experiment id in the Short's LOG line and in `performance.csv` column `experiment`
+  (e.g. `E03-length:20s`, `control`).
+
+## Backlog (test top to bottom; re-test winners after ~2 weeks)
+| id | variable | levels |
+|---|---|---|
+| E01 | hook type | big number · question · "impossible" claim · "POV: you're driving…" |
+| E02 | length | ~20 s · ~30 s · ~45 s |
+| E03 | loop ending | last line flows back into the first line vs plain CTA ending |
+| E04 | pace | voice speed 1.0 · 1.15 |
+| E05 | voice | am_michael · bm_george · am_fenrir · af_heart |
+| E06 | theme | navy · graphite · forest · rust · steel |
+| E07 | title style | statement · question · number-first · "India's…"/country-first |
+| E08 | topic category | transport · energy · water · space · cities/data · India-specific |
+| E09 | posting slot | 09:00 · 14:00 · 20:00 IST (already rotates; compare across days) |
+| E10 | CTA | "follow for daily megaprojects" vs a comment question ("Would you drive it?") |
+| E11 | series branding | "Megaproject #N" in kicker vs none |
+| E12 | first frame | headline on screen at 0 s vs number counter at 0 s |
+
+## Free experiments (no new video needed)
+- **Re-title test**: at the 72 h checkpoint, any Short below the channel median views gets ONE new title in a
+  different title style (Windsor `update_video_details`). Log old/new title in NOTES.md; compare at 7 days.
+- **Weekly compilation (watch hours)**: every Sunday run, also build a long-form video from the week's Shorts with
+  `python3 engine/compile.py videos/weekly-YYYY-WW.mp4 videos/<this week's Shorts in order>`, commit, and upload it
+  public (not a Short: no #Shorts) titled like "7 Megaprojects That Will Change the World — Week N", with the
+  chapter list the script prints in the description, category 28. Shorts-feed views don't count toward the
+  4,000 watch hours; long-form does. Compare its watch time week to week.
+
+## Reading results
+- Judge at the 72 h checkpoint; confirm at 7 days. Primary metric: views; then avg_view_pct, ret_hook,
+  subs per 1,000 views. A level "wins" if it beats the control by ≥ 25% on views or ≥ 10 points on avg_view_pct
+  across at least 2 Shorts; otherwise "no clear difference" — keep the control's level.
+- Winners update "Current best recipe" immediately. Keep a results table below.
+
+## Current best recipe
+- format: record-breaker · hook: big number · length: 30–38 s · voice: am_michael 1.08 · theme: rotate
+  (until E06 decides) · CTA: follow line
+
+## Results
+| experiment | levels compared | Shorts | result | decided |
+|---|---|---|---|---|

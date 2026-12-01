@@ -10,6 +10,17 @@ captions. 25–45 seconds. Keep the current engine and layout.
 Upload all three as `privacy_status` "private" with `publish_at` set to those times (ISO 8601 with +05:30);
 YouTube makes each public at its time. If a slot time has already passed, upload that one as public now.
 
+## Experiments
+Follow `EXPERIMENTS.md`: each day = 1 control + 2 variants changing one variable; free re-title tests at 72 h;
+a weekly long-form compilation every Sunday.
+
+## Keep each run cheap (Pro plan, shared with LinkedIn automation)
+- At most ~4 web searches per Short; reuse one strong source where possible.
+- Look at ONE contact sheet of key frames per Short (combine key*.png into a single small image), not each frame.
+- Read analytics in as few get_data calls as possible (all videos in one call per report type).
+- Keep NOTES.md concise; keep the final report short.
+- If the run hits a usage limit, stop cleanly after the Shorts already finished; report what was skipped.
+
 ## Avoid "inauthentic / mass-produced" content (YouTube can refuse monetization for template videos)
 Every Short must feel made, not stamped out. Within each day's three and against the last 6 Shorts:
 - **Theme**: set `"theme"` on line 1 — navy, graphite, forest, rust or steel. Never the same theme twice in a row.
@@ -33,7 +44,7 @@ Video ids come from the YouTube URLs in `episodes/LOG.md`. Use Windsor `get_data
 
 Checkpoints: analyse each Short at ~24 h, ~72 h and ~7 days after it went public (all three are mandatory),
 and append one row per Short per checkpoint to `episodes/performance.csv`:
-`date,checkpoint,nnn_slug,video_id,topic,format,theme,voice,length_s,hook_line,views,engaged_views,avg_view_pct,
+`date,checkpoint,nnn_slug,video_id,experiment,topic,format,theme,voice,length_s,hook_line,views,engaged_views,avg_view_pct,
 ret_hook,ret_mid,ret_end,biggest_drop_at,drop_line,likes,comments,shares,subs_gained,subs_lost,top_traffic,verdict`
 
 `verdict` is one short diagnosis per Short, e.g. "hook failed (ret_hook 48%) — opener too abstract",
