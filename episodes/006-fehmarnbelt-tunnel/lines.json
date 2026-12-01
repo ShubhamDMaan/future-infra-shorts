@@ -1,0 +1,76 @@
+[
+ {
+  "scene": "hook",
+  "say": "Eighteen kilometres of tunnel, built in giant concrete blocks and sunk to the seabed.",
+  "cap": "18 km of tunnel, built in giant concrete blocks and sunk to the seabed.",
+  "type": "counter",
+  "theme": "navy",
+  "label": "Fehmarnbelt tunnel",
+  "value": 18,
+  "unit": "km",
+  "bar": true,
+  "sub": "Denmark ↔ Germany"
+ },
+ {
+  "scene": "record",
+  "say": "It will be the world's longest immersed tunnel for both road and rail.",
+  "cap": "The world's longest immersed road and rail tunnel.",
+  "type": "title",
+  "kicker": "Denmark · Germany · 2031",
+  "text": "Longest immersed tunnel on Earth",
+  "accent_line": 1,
+  "size": 110
+ },
+ {
+  "scene": "inside",
+  "say": "Inside: a four-lane motorway and two electrified rail tracks.",
+  "cap": "Inside: a 4-lane motorway and 2 electrified rail tracks.",
+  "type": "tubes",
+  "title": "Road + rail",
+  "tubes": 2,
+  "lanes": 2,
+  "sub": "4 lanes · 2 rail tracks"
+ },
+ {
+  "scene": "crossing",
+  "say": "Today, crossing the Fehmarn Belt means a forty-five minute ferry. By train, it will take seven minutes.",
+  "cap": "Today: a 45-minute ferry. By train: 7 minutes.",
+  "type": "shift",
+  "before": {
+   "when": "Ferry today",
+   "what": "45 min"
+  },
+  "after": {
+   "when": "Train from 2031",
+   "what": "7 min"
+  }
+ },
+ {
+  "scene": "journey",
+  "say": "Copenhagen to Hamburg by train drops to about two and a half hours.",
+  "cap": "Copenhagen to Hamburg by train: about 2.5 hours.",
+  "type": "counter",
+  "label": "Copenhagen → Hamburg",
+  "value": 2.5,
+  "decimals": 1,
+  "unit": "hours",
+  "sub": "by train"
+ },
+ {
+  "scene": "idea",
+  "say": "The bigger idea: Scandinavia stops being somewhere you fly to, and becomes a train ride from central Europe.",
+  "cap": "Scandinavia stops being somewhere you fly to. It becomes a train ride.",
+  "type": "title",
+  "kicker": "The bigger idea",
+  "text": "Scandinavia by train",
+  "accent_line": 1,
+  "size": 125
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "hook",
+  "say": "What does thirty gigawatts of clean power look like?",
+  "cap": "What does 30 gigawatts of clean power look like?",
+  "type": "title",
+  "theme": "rust",
+  "kicker": "India · Gujarat",
+  "text": "What does 30 GW look like?",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "area",
+  "say": "Like this. Solar and wind across five hundred and thirty-eight square kilometres of salt desert in Kutch.",
+  "cap": "Solar and wind across 538 km² of salt desert in Kutch.",
+  "type": "counter",
+  "label": "Khavda renewable park",
+  "value": 538,
+  "unit": "km²",
+  "bar": true,
+  "sub": "Rann of Kutch, Gujarat"
+ },
+ {
+  "scene": "paris",
+  "say": "That's about five times the size of Paris, and big enough to see from space.",
+  "cap": "About 5x the size of Paris, and visible from space.",
+  "type": "bars",
+  "title": "Area",
+  "unit": " km²",
+  "items": [
+   {
+    "name": "Khavda park",
+    "value": 538,
+    "hi": true
+   },
+   {
+    "name": "Paris",
+    "value": 105
+   }
+  ]
+ },
+ {
+  "scene": "target",
+  "say": "The target: thirty gigawatts, making it the world's largest renewable energy plant.",
+  "cap": "Target: 30 GW, the world's largest renewable energy plant.",
+  "type": "counter",
+  "label": "Planned capacity",
+  "value": 30,
+  "unit": "GW",
+  "sub": "World's largest renewable plant"
+ },
+ {
+  "scene": "shift",
+  "say": "For centuries this desert was empty land. Now it's a power station for a nation.",
+  "cap": "Once empty land. Now a power station for a nation.",
+  "type": "shift",
+  "before": {
+   "when": "Yesterday",
+   "what": "Wasteland"
+  },
+  "after": {
+   "when": "Tomorrow",
+   "what": "Power"
+  }
+ },
+ {
+  "scene": "idea",
+  "say": "The idea to watch: the world's emptiest places may become its most valuable energy real estate.",
+  "cap": "The world's emptiest places may become its most valuable energy real estate.",
+  "type": "title",
+  "kicker": "The bigger idea",
+  "text": "Deserts are the new oil fields",
+  "accent_line": 1,
+  "size": 115
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

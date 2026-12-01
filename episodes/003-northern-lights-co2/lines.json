@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "hook",
+  "say": "What if we could put carbon back where it came from?",
+  "cap": "What if we could put carbon back where it came from?",
+  "type": "title",
+  "theme": "forest",
+  "kicker": "Norway · North Sea",
+  "text": "Put carbon back underground?",
+  "accent_line": 1,
+  "size": 115
+ },
+ {
+  "scene": "start",
+  "say": "In twenty twenty-five, Norway's Northern Lights project began doing exactly that.",
+  "cap": "In 2025, Norway's Northern Lights project began doing exactly that.",
+  "type": "title",
+  "kicker": "First CO₂ stored · 2025",
+  "text": "Northern Lights",
+  "accent_line": 1,
+  "size": 130
+ },
+ {
+  "scene": "how",
+  "say": "Ships carry liquid CO2 to the coast. A pipeline sends it two thousand six hundred metres below the seabed.",
+  "cap": "Ships carry liquid CO₂ to the coast. A pipeline sends it 2,600 m below the seabed.",
+  "type": "counter",
+  "label": "Stored below the seabed",
+  "value": 2600,
+  "unit": "m",
+  "sub": "Shipped as liquid, piped offshore"
+ },
+ {
+  "scene": "scale",
+  "say": "Phase one stores one and a half million tonnes a year. Phase two aims for at least five.",
+  "cap": "Phase 1: 1.5 million tonnes a year. Phase 2: at least 5.",
+  "type": "bars",
+  "title": "CO₂ stored per year",
+  "unit": " Mt",
+  "items": [
+   {
+    "name": "Phase 1",
+    "value": 1.5
+   },
+   {
+    "name": "Phase 2",
+    "value": 5,
+    "hi": true
+   }
+  ],
+  "decimals": 1
+ },
+ {
+  "scene": "shift",
+  "say": "It's the first service that takes CO2 across borders. A factory in another country can ship its emissions here.",
+  "cap": "The first cross-border CO₂ storage service: factories abroad can ship emissions here.",
+  "type": "shift",
+  "before": {
+   "when": "Old model",
+   "what": "Emit"
+  },
+  "after": {
+   "when": "New model",
+   "what": "Ship & store"
+  }
+ },
+ {
+  "scene": "idea",
+  "say": "Imagine twenty forty: every heavy-industry port has a carbon terminal, the way it has an oil terminal today.",
+  "cap": "Imagine 2040: every industrial port has a carbon terminal, like oil terminals today.",
+  "type": "title",
+  "kicker": "Imagine 2040",
+  "text": "Carbon terminals in every port",
+  "accent_line": 0,
+  "size": 105
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "scene": "hook",
+  "say": "Sixty-four kilometres of railway, straight through the Alps.",
+  "cap": "64 km of railway, straight through the Alps.",
+  "type": "counter",
+  "theme": "steel",
+  "label": "Brenner Base Tunnel",
+  "value": 64,
+  "unit": "km",
+  "bar": true,
+  "sub": "Austria → Italy"
+ },
+ {
+  "scene": "record",
+  "say": "It will be the world's longest underground rail link.",
+  "cap": "The world's longest underground rail link.",
+  "type": "title",
+  "kicker": "Austria · Italy · 2032",
+  "text": "Longest rail link underground",
+  "accent_line": 0,
+  "size": 115
+ },
+ {
+  "scene": "time",
+  "say": "Innsbruck to Fortezza: eighty minutes today, twenty-five from twenty thirty-two.",
+  "cap": "Innsbruck to Fortezza: 80 min today, 25 from 2032.",
+  "type": "shift",
+  "before": {
+   "when": "Today",
+   "what": "80 min"
+  },
+  "after": {
+   "when": "From 2032",
+   "what": "25 min"
+  }
+ },
+ {
+  "scene": "idea",
+  "say": "The mountains stop being a wall.",
+  "cap": "The mountains stop being a wall.",
+  "type": "title",
+  "kicker": "The bigger idea",
+  "text": "The Alps stop being a wall",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

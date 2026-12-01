@@ -249,7 +249,7 @@ def sc_bars(img, d, p, t, dur):
         bw = (860 - 0) * it["value"] / mx * k
         d.rounded_rectangle([110, y + 70, 110 + max(bw, 24), y + 150], 14, fill=col)
         d.text((110 + max(bw, 24) + 20 if bw < 600 else 110 + bw - 20, y + 110),
-               f"{it['value'] * k:,.0f}{p.get('unit','')}", font=font(48, 900),
+               f"{it['value'] * k:,.{p.get('decimals', 0)}f}{p.get('unit','')}", font=font(48, 900),
                fill=WHITE if bw < 600 else BG1, anchor="lm" if bw < 600 else "rm")
         y += 240
 

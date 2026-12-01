@@ -1,0 +1,74 @@
+[
+ {
+  "scene": "hook",
+  "say": "Five hundred kilometres in about two hours. Part of it under the sea.",
+  "cap": "500 km in about 2 hours. Part of it under the sea.",
+  "type": "title",
+  "theme": "graphite",
+  "kicker": "India · bullet train",
+  "text": "500 km in about 2 hours",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "length",
+  "say": "India's first bullet train: Mumbai to Ahmedabad, five hundred and eight kilometres.",
+  "cap": "India's first bullet train: Mumbai to Ahmedabad, 508 km.",
+  "type": "counter",
+  "label": "Mumbai → Ahmedabad",
+  "value": 508,
+  "unit": "km",
+  "bar": true,
+  "sub": "12 stations"
+ },
+ {
+  "scene": "speed",
+  "say": "Designed to run at three hundred and twenty kilometres an hour.",
+  "cap": "Designed to run at 320 km/h.",
+  "type": "counter",
+  "label": "Operating speed",
+  "value": 320,
+  "unit": "km/h"
+ },
+ {
+  "scene": "undersea",
+  "say": "Near Mumbai it dives into a twenty-one kilometre tunnel. Seven kilometres of it run under Thane Creek.",
+  "cap": "Near Mumbai it dives into a 21 km tunnel. 7 km run under Thane Creek.",
+  "type": "title",
+  "kicker": "India's first undersea rail tunnel",
+  "text": "7 km under the sea",
+  "accent_line": 0,
+  "size": 130
+ },
+ {
+  "scene": "today",
+  "say": "Today the fastest train takes over five hours. The bullet train: about two.",
+  "cap": "Today the fastest train takes 5+ hours. The bullet train: about 2.",
+  "type": "shift",
+  "before": {
+   "when": "Today",
+   "what": "5+ hours"
+  },
+  "after": {
+   "when": "Bullet train",
+   "what": "~2 hours"
+  }
+ },
+ {
+  "scene": "idea",
+  "say": "Here's the real idea. When two cities are two hours apart, they start to behave like one economy.",
+  "cap": "The real idea: two cities, two hours apart, start to behave like one economy.",
+  "type": "title",
+  "kicker": "The bigger idea",
+  "text": "Two cities, one economy",
+  "accent_line": 1,
+  "size": 115
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

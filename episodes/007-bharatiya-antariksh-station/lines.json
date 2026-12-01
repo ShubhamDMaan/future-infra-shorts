@@ -1,0 +1,83 @@
+[
+ {
+  "scene": "hook",
+  "say": "By twenty thirty-five, India plans to have its own home in orbit.",
+  "cap": "By 2035, India plans to have its own home in orbit.",
+  "type": "title",
+  "theme": "graphite",
+  "kicker": "India · 2035",
+  "text": "India's own space station",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "name",
+  "say": "It's called the Bharatiya Antariksh Station. The first module is targeted for twenty twenty-eight.",
+  "cap": "The Bharatiya Antariksh Station. First module targeted for 2028.",
+  "type": "title",
+  "kicker": "First module · 2028",
+  "text": "Bharatiya Antariksh Station",
+  "accent_line": 1,
+  "size": 110
+ },
+ {
+  "scene": "modules",
+  "say": "By twenty thirty-five, ISRO plans five modules, joined together in low Earth orbit.",
+  "cap": "By 2035, ISRO plans 5 modules joined in low Earth orbit.",
+  "type": "counter",
+  "label": "Planned modules by 2035",
+  "value": 5,
+  "unit": "modules"
+ },
+ {
+  "scene": "club",
+  "say": "Today only two crewed stations orbit Earth: the International Space Station, and China's Tiangong.",
+  "cap": "Today only 2 crewed stations orbit Earth: the ISS and China's Tiangong.",
+  "type": "title",
+  "kicker": "Crewed stations in orbit today",
+  "text": "Only two: ISS and Tiangong",
+  "accent_line": 1,
+  "size": 110
+ },
+ {
+  "scene": "shift",
+  "say": "In twenty twenty-five, an Indian astronaut flew to the ISS as a guest. The next step is hosting.",
+  "cap": "In 2025, an Indian astronaut flew to the ISS as a guest. Next step: hosting.",
+  "type": "shift",
+  "before": {
+   "when": "2025",
+   "what": "Guest"
+  },
+  "after": {
+   "when": "2035 plan",
+   "what": "Host"
+  }
+ },
+ {
+  "scene": "idea",
+  "say": "Imagine twenty forty: a student in Bengaluru designs an experiment, and it flies to an Indian lab in orbit.",
+  "cap": "Imagine 2040: a Bengaluru student's experiment flies to an Indian lab in orbit.",
+  "type": "title",
+  "kicker": "Imagine 2040",
+  "text": "An Indian lab in orbit",
+  "accent_line": 1,
+  "size": 100
+ },
+ {
+  "scene": "moon",
+  "say": "And it's a stepping stone. India's stated goal: an Indian on the Moon by twenty forty.",
+  "cap": "A stepping stone. India's goal: an Indian on the Moon by 2040.",
+  "type": "title",
+  "kicker": "Next goal",
+  "text": "An Indian on the Moon by 2040",
+  "accent_line": 1,
+  "size": 110
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]
