@@ -19,10 +19,32 @@ Every Short must feel made, not stamped out. Within each day's three and against
   time with a real point of view; never reuse lines or hooks.
 - **Scenes**: vary the order and mix of scene types; don't open with the same scene type as the last Short.
 
-## Learn from the numbers (every run)
-Before choosing topics, read the channel's stats with Windsor `get_data` (call `get_fields` first; per-video
-views, average view duration / percentage viewed, likes, subscribers gained). Note which topics, hooks, themes and
-lengths do best; lean ~60% into what works, ~30% adjacent, ~10% experiments. Log learnings in `episodes/NOTES.md`.
+## Analyse EVERY Short's performance (every run, before making new ones)
+Video ids come from the YouTube URLs in `episodes/LOG.md`. Use Windsor `get_data`, connector `youtube`
+(call `get_fields` first), with `date_from` = the Short's publish date and `date_to` = today:
+
+1. **Core metrics, one row per Short**: `video`, `views`, `engaged_views`, `average_view_duration`,
+   `average_view_percentage`, `likes`, `comments`, `shares`, `subscribers_gained`, `subscribers_lost`.
+   Read all Shorts together (filter `video` in [...ids]).
+2. **Retention curve, per Short** (filter `video` eq id): `elapsed_video_time_ratio`, `audience_watch_ratio`,
+   `relative_retention_performance`. Record retention at 0.05 (hook), 0.5 and 1.0, and the point of the
+   biggest drop. Map that point to the line in that Short's `lines.json` playing then.
+3. **Where views came from**: `video`, `traffic_source`, `views` (Shorts feed vs search vs external).
+
+Checkpoints: analyse each Short at ~24 h, ~72 h and ~7 days after it went public (all three are mandatory),
+and append one row per Short per checkpoint to `episodes/performance.csv`:
+`date,checkpoint,nnn_slug,video_id,topic,format,theme,voice,length_s,hook_line,views,engaged_views,avg_view_pct,
+ret_hook,ret_mid,ret_end,biggest_drop_at,drop_line,likes,comments,shares,subs_gained,subs_lost,top_traffic,verdict`
+
+`verdict` is one short diagnosis per Short, e.g. "hook failed (ret_hook 48%) — opener too abstract",
+"strong hold, weak payoff — viewers left at the comparison scene", "feed pushed it — winner, make a sequel".
+Benchmarks for Shorts: ret_hook ≥ 70%, avg_view_pct ≥ 80% (≥ 100% means loops), engaged/views ≥ 60%,
+subs per 1,000 views ≥ 2.
+
+Then update `episodes/NOTES.md`: what wins and loses by topic, format, hook type, theme, voice, length and
+time slot, with the evidence. Lean ~60% into what works, ~30% adjacent, ~10% experiments. A Short that
+clearly outperforms gets a follow-up ("part 2", a rival project, the same hook pattern) within 3 days.
+Every Monday also write a weekly summary at the top of NOTES.md: top and bottom 3 Shorts and why.
 Hooks that work on Shorts: a striking number or "impossible" claim in the first 2 seconds; under 35 s total;
 an ending that loops back into the start.
 
