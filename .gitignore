@@ -1,0 +1,6 @@
+engine/kokoro.onnx
+engine/voices.bin
+episodes/*/audio/
+episodes/*/build/
+episodes/*/short.mp4
+__pycache__/
