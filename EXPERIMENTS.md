@@ -51,3 +51,5 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
+| E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | running — judge 2026-12-05 | — |
+| E02 length | ~20 s (004, 17 s) · ~30–38 s (controls) · ~45 s (007, 48 s) | 4 | running — needs 1 more Short per level | — |
