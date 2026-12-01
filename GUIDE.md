@@ -6,7 +6,28 @@ lower tier is 500 subs + 3M views) before 1 Jan 2027 — thresholds double on 1 
 Brand: faceless, animated diagrams, Montserrat, white logo watermark top right, AI voiceover, word-highlight
 captions. 25–45 seconds. Keep the current engine and layout.
 
-## 0. Each run makes 6 Shorts, scheduled for 07:30, 10:30, 13:30, 16:30, 19:30 and 22:00 IST the same day
+## Editorial principles (same as the Future Infrastructure LinkedIn page — never compromise)
+- Voice: a scientist and visionary who wants to change the world by sharing exciting, new, challenging ideas;
+  a storyteller building a community, responsibly.
+- Every Short leads with a FUTURE IDEA (what this project makes possible, what world it hints at), not trivia or
+  a bare statistic. Spark curiosity: thought experiments ("imagine 2040…", "what if every city…") anchored in a
+  real, verified project.
+- Unique thinking: a fresh angle or a non-obvious "so what" in every script — never a generic fact list.
+- Rigour: only verified facts, attributed in the description; label anything imagined as imagined.
+- Audience: global and Indian (engineers, planners, students, founders, policymakers, curious people).
+- Quality beats volume: if a Short isn't genuinely good, don't post it.
+
+## Volume is the editor's call (adaptive, 2–8 Shorts a day)
+Decide each day's count from the evidence, within 2–8:
+- Go UP by 1–2 when the last 3 days' Shorts held quality (avg_view_pct and ret_hook at or above channel average,
+  no rushed scripts) AND the previous run finished comfortably with no usage-limit stop.
+- Go DOWN by 1–2 (or hold) when per-Short views or retention fall as volume rises (dilution), when the previous run
+  hit or neared a usage limit, when good fresh topics are scarce, or after any YouTube spam/restriction warning
+  (then drop to 3 and stay there a week).
+- Record the day's count and the reason in NOTES.md.
+- Slots: spread the day's Shorts evenly between 07:30 and 22:00 IST.
+
+## 0. Each run makes the day's Shorts (default 6), scheduled for 07:30, 10:30, 13:30, 16:30, 19:30 and 22:00 IST the same day
 Work in batch: pick all 6 topics, research them, write all 6 scripts, then voice, render and upload.
 Upload all six as `privacy_status` "private" with `publish_at` set to those times (ISO 8601 with +05:30);
 YouTube makes each public at its time. If a slot time has already passed, upload that one as public now.
