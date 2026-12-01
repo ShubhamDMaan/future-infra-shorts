@@ -19,6 +19,19 @@ MUTED = (140, 160, 185)
 SEA = (18, 70, 110)
 ROCK = (46, 42, 40)
 
+THEMES = {
+    "navy":     dict(BG1=(7, 14, 28),   BG2=(12, 30, 54),  CYAN=(61, 214, 245), AMBER=(255, 181, 71)),
+    "graphite": dict(BG1=(16, 17, 19),  BG2=(34, 36, 40),  CYAN=(190, 242, 100), AMBER=(56, 189, 248)),
+    "forest":   dict(BG1=(6, 24, 20),   BG2=(14, 48, 40),  CYAN=(110, 231, 183), AMBER=(253, 224, 71)),
+    "rust":     dict(BG1=(30, 12, 8),   BG2=(58, 24, 14),  CYAN=(255, 140, 90), AMBER=(255, 214, 150)),
+    "steel":    dict(BG1=(14, 22, 34),  BG2=(36, 52, 72),  CYAN=(147, 197, 253), AMBER=(251, 113, 133)),
+}
+def apply_theme(name):
+    g = globals()
+    for k, v in THEMES.get(name, THEMES["navy"]).items():
+        g[k] = v
+    g["_bg"] = None
+
 FD = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/"
 def _mont(size, wght=800):
     f = ImageFont.truetype(FD + "Montserrat[wght].ttf", size)
@@ -54,9 +67,9 @@ def background():
         img = Image.fromarray(arr.astype(np.uint8), "RGB")
         d = ImageDraw.Draw(img)
         for x in range(0, W, 90):
-            d.line([(x, 0), (x, H)], fill=(255, 255, 255, 0) and (20, 36, 60), width=1)
+            d.line([(x, 0), (x, H)], fill=mix(BG2, (255, 255, 255), 0.06), width=1)
         for yy in range(0, H, 90):
-            d.line([(0, yy), (W, yy)], fill=(20, 36, 60), width=1)
+            d.line([(0, yy), (W, yy)], fill=mix(BG2, (255, 255, 255), 0.06), width=1)
         _bg = img
     return _bg.copy()
 
@@ -231,7 +244,7 @@ def sc_bars(img, d, p, t, dur):
     y = 520
     for n, it in enumerate(items):
         k = ease((t - 0.25 * n) / 1.0)
-        col = AMBER if it.get("hi") else (70, 110, 150)
+        col = AMBER if it.get("hi") else mix(BG2, (255, 255, 255), 0.28)
         d.text((110, y), it["name"], font=font(46, 700), fill=WHITE)
         bw = (860 - 0) * it["value"] / mx * k
         d.rounded_rectangle([110, y + 70, 110 + max(bw, 24), y + 150], 14, fill=col)
@@ -350,6 +363,7 @@ def main():
         LOGO = load_logo(sys.argv[sys.argv.index("--logo") + 1])
     only_frames = "--frames" in sys.argv
     scenes = json.load(open(os.path.join(ep, "lines.json")))
+    apply_theme(scenes[0].get("theme", "navy"))
     durs = json.load(open(os.path.join(ep, "audio", "durs.json")))
     lens = [dd + PAD for dd in durs]
     total = sum(lens)
