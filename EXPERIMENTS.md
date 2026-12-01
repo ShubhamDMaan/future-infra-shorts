@@ -1,14 +1,14 @@
 # Experiment system
 
 Goal: find, as fast as possible, what gets this channel more views, watch time and subscribers.
-Budget: Claude Pro plan, shared with an 8-runs-a-day LinkedIn task. ONE run a day, 3 Shorts per run,
+Budget: Claude Pro plan, shared with an 8-runs-a-day LinkedIn task. ONE run a day, 6 Shorts per run,
 plus cheap in-run experiments that cost almost nothing (title edits, compilations). Never add runs.
 
-## Daily design: 1 control + 2 variants
-- **Control** = the current best recipe (see "Current best recipe" below; start: record-breaker format,
+## Daily design: 2 controls + 4 variants (6 Shorts)
+- **Controls (2)** = the current best recipe (see "Current best recipe" below; start: record-breaker format,
   number hook in the first 2 s, 30–38 s, navy).
-- **Variant A / B** = the control with **exactly one variable changed** — the next untested variable from the
-  backlog. Same variable for both variants on a day when it has two levels (e.g. length 20 s vs 45 s).
+- **Variants (4)** = the control with **exactly one variable changed**. Run TWO experiments a day, two Shorts
+  each (the next two untested variables in the backlog), so each level gets 2 Shorts of evidence per day.
 - Topics still differ (never repeat a project); keep topic category comparable when possible.
 - Write the experiment id in the Short's LOG line and in `performance.csv` column `experiment`
   (e.g. `E03-length:20s`, `control`).

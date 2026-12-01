@@ -6,8 +6,9 @@ lower tier is 500 subs + 3M views) before 1 Jan 2027 — thresholds double on 1 
 Brand: faceless, animated diagrams, Montserrat, white logo watermark top right, AI voiceover, word-highlight
 captions. 25–45 seconds. Keep the current engine and layout.
 
-## 0. Each run makes 3 Shorts, scheduled for 09:00, 14:00 and 20:00 IST the same day
-Upload all three as `privacy_status` "private" with `publish_at` set to those times (ISO 8601 with +05:30);
+## 0. Each run makes 6 Shorts, scheduled for 07:30, 10:30, 13:30, 16:30, 19:30 and 22:00 IST the same day
+Work in batch: pick all 6 topics, research them, write all 6 scripts, then voice, render and upload.
+Upload all six as `privacy_status` "private" with `publish_at` set to those times (ISO 8601 with +05:30);
 YouTube makes each public at its time. If a slot time has already passed, upload that one as public now.
 
 ## Experiments
@@ -15,14 +16,14 @@ Follow `EXPERIMENTS.md`: each day = 1 control + 2 variants changing one variable
 a weekly long-form compilation every Sunday.
 
 ## Keep each run cheap (Pro plan, shared with LinkedIn automation)
-- At most ~4 web searches per Short; reuse one strong source where possible.
+- At most ~3 web searches per Short; reuse one strong source where possible.
 - Look at ONE contact sheet of key frames per Short (combine key*.png into a single small image), not each frame.
 - Read analytics in as few get_data calls as possible (all videos in one call per report type).
 - Keep NOTES.md concise; keep the final report short.
 - If the run hits a usage limit, stop cleanly after the Shorts already finished; report what was skipped.
 
 ## Avoid "inauthentic / mass-produced" content (YouTube can refuse monetization for template videos)
-Every Short must feel made, not stamped out. Within each day's three and against the last 6 Shorts:
+Every Short must feel made, not stamped out. Within each day's six and against the last 6 Shorts:
 - **Theme**: set `"theme"` on line 1 — navy, graphite, forest, rust or steel. Never the same theme twice in a row.
 - **Voice**: rotate `am_michael` 1.08, `bm_george` 1.05, `am_fenrir` 1.08, `af_heart` 1.05.
 - **Format**: rotate the angle — record-breaker, "what if / imagine 2040", versus (two projects compared),
