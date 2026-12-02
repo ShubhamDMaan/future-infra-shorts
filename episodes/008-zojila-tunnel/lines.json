@@ -1,0 +1,76 @@
+[
+ {
+  "scene": "hook",
+  "say": "A Himalayan crossing that takes more than three hours is about to take fifteen minutes.",
+  "cap": "A Himalayan crossing that takes 3+ hours is about to take 15 minutes.",
+  "type": "title",
+  "theme": "forest",
+  "kicker": "Ladakh · 2028",
+  "text": "3 hours → 15 minutes",
+  "accent_line": 1,
+  "size": 130
+ },
+ {
+  "scene": "length",
+  "say": "In June, India broke through a thirteen point one five kilometre tunnel, high under the Zojila pass.",
+  "cap": "In June 2026, India broke through a 13.15 km tunnel high under the Zojila pass.",
+  "type": "counter",
+  "value": 13.15,
+  "decimals": 2,
+  "unit": "km",
+  "label": "Zojila main tunnel",
+  "bar": true,
+  "sub": "11,578 ft above sea level"
+ },
+ {
+  "scene": "shift",
+  "say": "Today, winter snow shuts the pass. From twenty twenty-eight, the road stays open all year.",
+  "cap": "Today, winter snow shuts the pass. From 2028, the road stays open all year.",
+  "type": "shift",
+  "before": {
+   "when": "Today",
+   "what": "Snowed shut"
+  },
+  "after": {
+   "when": "2028",
+   "what": "All year"
+  }
+ },
+ {
+  "scene": "record",
+  "say": "When it opens, it becomes Asia's longest two-way road tunnel.",
+  "cap": "When it opens: Asia's longest bi-directional road tunnel.",
+  "type": "title",
+  "kicker": "On completion",
+  "text": "Asia's longest two-way road tunnel",
+  "accent_line": 1,
+  "size": 105
+ },
+ {
+  "scene": "idea",
+  "say": "Now imagine Ladakh in January: doctors, students and fresh food crossing as easily as in June.",
+  "cap": "Imagine Ladakh in January: doctors, students and fresh food crossing like it's June.",
+  "type": "title",
+  "kicker": "Imagine 2030",
+  "text": "A region that never gets cut off",
+  "accent_line": 1,
+  "size": 100
+ },
+ {
+  "scene": "point",
+  "say": "The real infrastructure isn't the tunnel. It's time, given back to a whole region.",
+  "cap": "The real infrastructure isn't the tunnel. It's time, given back to a region.",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Infrastructure = time",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

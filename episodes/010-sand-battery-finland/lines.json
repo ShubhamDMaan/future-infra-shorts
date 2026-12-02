@@ -1,0 +1,87 @@
+[
+ {
+  "scene": "hook",
+  "say": "This giant battery has no lithium. It's full of crushed stone.",
+  "cap": "This giant battery has no lithium. It's full of crushed stone.",
+  "type": "title",
+  "style": "sketch",
+  "kicker": "Finland · 2025",
+  "text": "A battery made of stone",
+  "accent_line": 1,
+  "size": 130,
+  "icon": "battery",
+  "mood": "wow"
+ },
+ {
+  "scene": "cap",
+  "say": "In Pornainen, Finland, it stores one hundred megawatt-hours of heat.",
+  "cap": "In Pornainen, Finland, it stores 100 MWh of heat.",
+  "type": "counter",
+  "value": 100,
+  "unit": "MWh",
+  "label": "Heat stored",
+  "icon": "battery",
+  "mood": "talk"
+ },
+ {
+  "scene": "stuff",
+  "say": "Inside: two thousand tonnes of crushed soapstone, in a silo twelve metres tall.",
+  "cap": "Inside: 2,000 tonnes of crushed soapstone, in a silo 12 m tall.",
+  "type": "icons",
+  "title": "What's inside",
+  "items": [
+   {
+    "icon": "factory",
+    "label": "2,000 t soapstone"
+   },
+   {
+    "icon": "city",
+    "label": "12 m tall"
+   }
+  ]
+ },
+ {
+  "scene": "how",
+  "say": "Cheap wind and solar power heat the stone. Days later, that heat warms the town's homes.",
+  "cap": "Cheap wind & solar heat the stone. Later, that heat warms the town.",
+  "type": "versus",
+  "left": {
+   "icon": "turbine",
+   "label": "Charge"
+  },
+  "right": {
+   "icon": "city",
+   "label": "Warm homes"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "co2",
+  "say": "Oil is phased out, and heating emissions fall by nearly seventy percent.",
+  "cap": "Oil phased out. Heating emissions fall by nearly 70%.",
+  "type": "counter",
+  "value": 70,
+  "unit": "%",
+  "label": "Less CO2 from heating",
+  "mood": "happy"
+ },
+ {
+  "scene": "idea",
+  "say": "Imagine every cold city with a stone battery, soaking up cheap summer wind for winter.",
+  "cap": "Imagine every cold city with a stone battery, saving cheap wind for winter.",
+  "type": "title",
+  "kicker": "Imagine 2040",
+  "text": "Every cold city, a stone battery",
+  "accent_line": 1,
+  "size": 105,
+  "icon": "turbine",
+  "mood": "think"
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

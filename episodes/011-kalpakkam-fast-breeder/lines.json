@@ -1,0 +1,88 @@
+[
+ {
+  "scene": "hook",
+  "say": "India just switched on a reactor that makes more fuel than it uses.",
+  "cap": "India just switched on a reactor that makes more fuel than it uses.",
+  "type": "title",
+  "style": "sketch",
+  "kicker": "Kalpakkam · April 2026",
+  "text": "More fuel out than in",
+  "accent_line": 1,
+  "size": 130,
+  "icon": "bolt",
+  "mood": "wow"
+ },
+ {
+  "scene": "name",
+  "say": "The five hundred megawatt Prototype Fast Breeder Reactor reached first criticality on April sixth.",
+  "cap": "The 500 MWe Prototype Fast Breeder Reactor went critical on 6 April 2026.",
+  "type": "counter",
+  "value": 500,
+  "unit": "MWe",
+  "label": "Prototype Fast Breeder Reactor",
+  "icon": "factory",
+  "mood": "talk"
+ },
+ {
+  "scene": "tech",
+  "say": "It's cooled by liquid sodium, not water, and burns uranium-plutonium fuel.",
+  "cap": "Cooled by liquid sodium, not water. Fuel: uranium-plutonium (MOX).",
+  "type": "icons",
+  "title": "Not your usual reactor",
+  "items": [
+   {
+    "icon": "drop",
+    "label": "Liquid sodium"
+   },
+   {
+    "icon": "bolt",
+    "label": "MOX fuel"
+   }
+  ]
+ },
+ {
+  "scene": "breed",
+  "say": "Around the core, a blanket of uranium two-thirty-eight turns into fresh fuel.",
+  "cap": "Around the core, a uranium-238 blanket turns into fresh fuel.",
+  "type": "shift",
+  "before": {
+   "when": "In",
+   "what": "U-238 blanket"
+  },
+  "after": {
+   "when": "Out",
+   "what": "New fuel"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "thorium",
+  "say": "Later, that blanket can hold thorium, which becomes uranium two-thirty-three: stage three of India's plan.",
+  "cap": "Later the blanket can hold thorium, which becomes uranium-233: stage 3 of India's plan.",
+  "type": "title",
+  "kicker": "The next step",
+  "text": "Thorium becomes Uranium-233",
+  "accent_line": 1,
+  "size": 105,
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "say": "Imagine a country powering its cities from thorium, a fuel the world mostly ignored.",
+  "cap": "Imagine a country powering its cities with thorium, a fuel the world mostly ignored.",
+  "type": "title",
+  "kicker": "Imagine 2050",
+  "text": "Cities powered by thorium",
+  "accent_line": 1,
+  "size": 110,
+  "icon": "city",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

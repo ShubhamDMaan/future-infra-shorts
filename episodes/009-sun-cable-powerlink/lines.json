@@ -1,0 +1,49 @@
+[
+ {
+  "scene": "hook",
+  "say": "Four thousand three hundred kilometres of cable, to sell Australian sunshine to Singapore.",
+  "cap": "4,300 km of cable, to sell Australian sunshine to Singapore.",
+  "type": "counter",
+  "theme": "rust",
+  "value": 4300,
+  "unit": "km",
+  "label": "Australia → Singapore subsea cable",
+  "bar": true
+ },
+ {
+  "scene": "farm",
+  "say": "Up to twenty gigawatts of solar, plus up to forty-two gigawatt-hours of batteries, in Australia's outback.",
+  "cap": "Up to 20 GW of solar + up to 42 GWh of batteries in Australia's outback.",
+  "type": "counter",
+  "value": 20,
+  "unit": "GW",
+  "label": "Solar in the outback",
+  "sub": "+ up to 42 GWh of batteries"
+ },
+ {
+  "scene": "share",
+  "say": "Enough for up to fifteen percent of Singapore's electricity.",
+  "cap": "Up to 15% of Singapore's electricity.",
+  "type": "counter",
+  "value": 15,
+  "unit": "%",
+  "label": "Of Singapore's power"
+ },
+ {
+  "scene": "idea",
+  "say": "The future idea: sunlight becomes an export, shipped by wire.",
+  "cap": "The future idea: sunlight becomes an export, shipped by wire.",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Sunshine, exported",
+  "accent_line": 1,
+  "size": 125
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]
