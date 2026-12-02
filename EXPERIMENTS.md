@@ -52,5 +52,6 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
-| E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | running — judge 2026-12-05 | — |
-| E02 length | ~20 s (004, 17 s) · ~30–38 s (controls) · ~45 s (007, 48 s) | 4 | running — needs 1 more Short per level | — |
+| E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | running — 24 h data missed (Windsor quota); judge 2026-12-05 | — |
+| E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s) | 5 | running — ~45 s needs 1 more Short | — |
+| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) | 4 | running — first sketch Shorts 2026-12-03; judge at 72 h | — |

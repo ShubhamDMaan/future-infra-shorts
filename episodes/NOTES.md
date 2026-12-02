@@ -11,3 +11,14 @@
   Indian share: 3/6 (bullet train, Khavda, BAS).
   Engine: bars scene now accepts `decimals` (needed for 1.5 Mt).
 - Next run: first 24 h checkpoint for 001–007; finish E02 (one more ~20 s and ~45 s); start E03 loop ending.
+- 2026-12-03 (run 05:18 IST): ANALYTICS BLOCKED — Windsor get_data returned "daily YouTube API quota of Windsor.ai is used
+  up" (resets midnight PT = 13:30 IST), twice. 001–007 have NO 24 h data; logged as 24h-missed in performance.csv.
+  Uploads (execute_action) still worked. Windsor is on a TRIAL plan (force_refresh unavailable) — owner should check
+  it hasn't expired. Next run: read 001–011 together (001–007 at ~72 h, 008–011 at ~24 h).
+  Volume: 4 (down from 6) — no performance evidence to justify 6, and the analytics quota failure risked a backlog.
+  Not a spam/restriction signal. Run finished comfortably (~10 min, 4 web searches + 1 fetch, no limit warnings).
+  Made 008–011: control (Zojila, classic), E02 20s (Sun Cable, 25 s, classic), E13 sketch ×2 (sand battery, PFBR) —
+  first sketch-style Shorts on the channel. Styles 2 classic / 2 sketch. Indian 2/4 (Zojila, PFBR).
+  Slots for 4/day: 07:30, 12:20, 17:10, 22:00.
+  Engine gotcha: sketch fonts (Caveat/PatrickHand) can't draw "→" — it renders as a box. Use words in sketch Shorts.
+- Next run: analytics first; if data arrives, decide E01 (hook) and E02; one more ~45 s Short for E02; E03 loop ending.

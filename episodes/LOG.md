@@ -7,3 +7,7 @@
 - 2026-12-02 · 005-khavda-30gw · 16:30 IST · rust · am_michael · record-breaker · E01-hook:question · https://www.youtube.com/watch?v=hNDIdglx2k0
 - 2026-12-02 · 006-fehmarnbelt-tunnel · 19:30 IST · navy · bm_george · record-breaker · control · https://www.youtube.com/watch?v=---gU_sgVXI
 - 2026-12-02 · 007-bharatiya-antariksh-station · 22:00 IST · graphite · bm_george · imagine 2040 · E02-length:45s (48 s) · https://www.youtube.com/watch?v=FWBH223wIBs
+- 2026-12-03 · 008-zojila-tunnel · 07:30 IST · classic · forest · am_michael · record-breaker · control · https://www.youtube.com/watch?v=LXOVDjjQc_U
+- 2026-12-03 · 010-sand-battery-finland · 12:20 IST · sketch · paper · am_michael · record-breaker + imagine · E13-style:sketch · https://www.youtube.com/watch?v=ADNKkTnXA4g
+- 2026-12-03 · 009-sun-cable-powerlink · 17:10 IST · classic · rust · bm_george · record-breaker · E02-length:20s (25 s) · https://www.youtube.com/watch?v=R-_lucwj6fk
+- 2026-12-03 · 011-kalpakkam-fast-breeder · 22:00 IST · sketch · paper · bm_george · "impossible" claim · E13-style:sketch · https://www.youtube.com/watch?v=nwQAvVX9z5c
