@@ -1,0 +1,105 @@
+[
+ {
+  "scene": "hook",
+  "say": "Norway is digging the deepest road tunnel on Earth.",
+  "cap": "Norway is digging the deepest road tunnel on Earth.",
+  "type": "title",
+  "kicker": "Norway, 2033",
+  "text": "The deepest road tunnel on Earth",
+  "accent_line": 1,
+  "size": 130,
+  "style": "sketch",
+  "icon": "tunnel"
+ },
+ {
+  "scene": "length",
+  "say": "It's called Rogfast. Twenty-seven kilometres long, running under two fjords.",
+  "cap": "It's called Rogfast. 27 km long, running under two fjords.",
+  "type": "counter",
+  "label": "Rogfast · length",
+  "value": 27,
+  "unit": "km",
+  "bar": true,
+  "sub": "Under two fjords",
+  "icon": "car"
+ },
+ {
+  "scene": "depth",
+  "say": "At its lowest point, you'll be driving three hundred and ninety-two metres below sea level.",
+  "cap": "At its lowest point, you'll be driving 392 m below sea level.",
+  "type": "profile",
+  "depth": 392,
+  "label": "Below sea level"
+ },
+ {
+  "scene": "compare",
+  "say": "That's deeper than Japan's Seikan tunnel, and more than three times deeper than the Channel Tunnel.",
+  "cap": "Deeper than Japan's Seikan tunnel, and 3x deeper than the Channel Tunnel.",
+  "type": "bars",
+  "title": "Max depth below sea",
+  "unit": " m",
+  "items": [
+   {
+    "name": "Rogfast (Norway)",
+    "value": 392,
+    "hi": true
+   },
+   {
+    "name": "Seikan (Japan)",
+    "value": 240
+   },
+   {
+    "name": "Channel Tunnel",
+    "value": 115
+   }
+  ]
+ },
+ {
+  "scene": "tubes",
+  "say": "Two tubes, two lanes each, drilled and blasted through solid rock.",
+  "cap": "Two tubes, two lanes each, drilled and blasted through solid rock.",
+  "type": "tubes",
+  "title": "Twin tubes",
+  "tubes": 2,
+  "lanes": 2,
+  "sub": "Drilled & blasted through rock"
+ },
+ {
+  "scene": "roundabout",
+  "say": "And deep under the sea, there's a roundabout, with a branch up to the island of Kvit-soy.",
+  "cap": "And deep under the sea, there's a roundabout, branching to the island of Kvitsøy.",
+  "type": "icons",
+  "title": "An undersea roundabout",
+  "items": [
+   {
+    "icon": "road",
+    "label": "Main tunnel"
+   },
+   {
+    "icon": "car",
+    "label": "Exit to Kvitsøy"
+   }
+  ]
+ },
+ {
+  "scene": "ferry",
+  "say": "Today, this crossing means a ferry. From twenty thirty-three, you just drive.",
+  "cap": "Today, this crossing means a ferry. From 2033, you just drive.",
+  "type": "versus",
+  "left": {
+   "icon": "ferry",
+   "label": "Today"
+  },
+  "right": {
+   "icon": "car",
+   "label": "From 2033"
+  }
+ },
+ {
+  "scene": "cta",
+  "say": "Follow for a new megaproject every day.",
+  "cap": "Follow for a new megaproject every day.",
+  "type": "cta",
+  "text": "A new megaproject every day"
+ }
+]

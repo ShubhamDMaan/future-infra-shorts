@@ -27,6 +27,7 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E09 | posting slot | 09:00 · 14:00 · 20:00 IST (already rotates; compare across days) |
 | E10 | CTA | "follow for daily megaprojects" vs a comment question ("Would you drive it?") |
 | E11 | series branding | "Megaproject #N" in kicker vs none |
+| E13 | visual style | classic diagrams vs sketch (doodles + Bolt) — and each new style as it's built |
 | E12 | first frame | headline on screen at 0 s vs number counter at 0 s |
 
 ## Free experiments (no new video needed)

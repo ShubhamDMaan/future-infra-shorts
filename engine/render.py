@@ -356,6 +356,26 @@ def ambient(seconds, sr=44100):
     sig = sig / np.abs(sig).max() * 0.08 * fade
     return sig.astype(np.float32), sr
 
+def plucky(seconds, sr=44100):
+    """Light, playful bed for the sketch style: soft plucked notes on a C-major pentatonic loop."""
+    n = int(seconds * sr)
+    out = np.zeros(n, np.float32)
+    notes = [261.63, 329.63, 392.0, 440.0, 392.0, 329.63, 293.66, 392.0]
+    step = 0.32
+    i = 0
+    tt = np.arange(int(0.9 * sr)) / sr
+    while i * step < seconds:
+        f = notes[i % len(notes)] * (0.5 if i % 8 in (0, 4) else 1)
+        tone = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt)) * np.exp(-tt * 6)
+        s0 = int(i * step * sr)
+        e = min(n, s0 + len(tone))
+        out[s0:e] += tone[:e - s0].astype(np.float32)
+        i += 1
+    t = np.arange(n) / sr
+    fade = np.minimum(1, np.minimum(t / 1.0, (seconds - t) / 1.5))
+    out = out / (np.abs(out).max() + 1e-6) * 0.06 * fade
+    return out.astype(np.float32), sr
+
 def main():
     global LOGO
     ep = sys.argv[1]
@@ -368,6 +388,15 @@ def main():
     lens = [dd + PAD for dd in durs]
     total = sum(lens)
     work = os.path.join(ep, "build"); os.makedirs(work, exist_ok=True)
+    if scenes[0].get("style") == "sketch":
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import doodle
+        logo = sys.argv[sys.argv.index("--logo") + 1] if "--logo" in sys.argv else None
+        if logo and os.path.basename(logo) == "logo_white.png":
+            logo = os.path.join(os.path.dirname(logo), "logo_dark.png")
+        doodle.run(ep, scenes, lens, only_frames, logo, ff_scene,
+                   lambda parts, lens_, total_: finish(ep, work, parts, lens_, total_, bed_style="sketch"))
+        return
     if only_frames:
         g = 0
         for i, (sc, L) in enumerate(zip(scenes, lens)):
@@ -389,6 +418,9 @@ def main():
         parts.append(path)
         g += n / FPS
         print("scene", i, "done", flush=True)
+    finish(ep, work, parts, lens, total)
+
+def finish(ep, work, parts, lens, total, bed_style="ambient"):
     with open(os.path.join(work, "list.txt"), "w") as fh:
         for pth in parts:
             fh.write(f"file '{os.path.abspath(pth)}'\n")
@@ -404,7 +436,7 @@ def main():
         voice.append(np.concatenate([a, pad]))
     voice = np.concatenate(voice)
     sf.write(os.path.join(work, "voice.wav"), voice, sr)
-    bed, bsr = ambient(len(voice) / sr)
+    bed, bsr = (plucky if bed_style == "sketch" else ambient)(len(voice) / sr)
     sf.write(os.path.join(work, "bed.wav"), bed, bsr)
     tmp = os.path.join(ep, "short.tmp.mp4")
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video.mp4"),

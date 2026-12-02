@@ -43,6 +43,22 @@ a weekly long-form compilation every Sunday.
 - Keep NOTES.md concise; keep the final report short.
 - If the run hits a usage limit, stop cleanly after the Shorts already finished; report what was skipped.
 
+## Visual styles — never look like a template
+Two styles exist; more should be added over time.
+- **classic**: animated diagrams on dark backgrounds (`theme` rotates). Default engine.
+- **sketch**: hand-drawn doodles on notebook paper, boiling ink lines, highlighter captions, and **Bolt** — the
+  channel's mascot (teal body, orange hard hat) who talks in sync with the voice, points at the diagrams, waves at
+  the end. Turn on with `"style": "sketch"` on line 1. Extra scene types: `icons` (1–3 doodles with labels) and
+  `versus` (left vs right doodle); any scene can add `"icon"` and Bolt's `"mood"` (talk, wow, think, happy).
+  Doodle icons: train, tunnel, turbine, solar, bridge, rocket, city, globe, factory, ship, ferry, car, dam,
+  satellite, pipe, bolt, plane, tree, drop, battery, road. See the docstring in `engine/doodle.py`.
+- Mix styles every day (never all Shorts in one style); E13 in EXPERIMENTS.md measures which wins.
+- **Keep inventing**: about once a week, when a run has spare usage, add ONE new style or a big upgrade (ideas:
+  blueprint drafting table, chalkboard lecture, paper cut-out/collage, isometric mini-city, a second character
+  who argues with Bolt, comic panels with speech bubbles). Build it as a new module like `doodle.py`, test on
+  key frames, then use it in a few Shorts and let the data judge. Bolt is the channel's recurring character —
+  keep him consistent so viewers recognise him.
+
 ## Avoid "inauthentic / mass-produced" content (YouTube can refuse monetization for template videos)
 Every Short must feel made, not stamped out. Within each day's six and against the last 6 Shorts:
 - **Theme**: set `"theme"` on line 1 — navy, graphite, forest, rust or steel. Never the same theme twice in a row.
