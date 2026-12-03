@@ -36,3 +36,23 @@
   012-medog-mega-dam still NOT uploaded. Run rule until uploads work: try ONE upload first (012); if it is
   rate-limited, make at most 2 new Shorts, commit them, and stop — don't pile up a backlog. Treat as a possible
   restriction: cap volume at 3/day for a week once uploads resume.
+- 2026-12-04 (run 05:18 IST): ANALYTICS WORKED (quota fine). Rows only for 001, 001-dup, 002, 003; 004–011 returned no rows
+  (0 views or ~48 h Analytics lag) — recheck all next run. Channel subs still 0 (no subs_gained on any Short).
+  Totals: 149 views, 42 engaged. 97% of views from the SHORTS feed — the feed IS testing us; we lose people at the start.
+  KEY FINDING 1 — hooks: engaged/views only 26% (Rogfast dup, 93 views) and 29% (bullet train, 49 views) vs ≥60% benchmark.
+  ~3 in 4 viewers swiped in the first seconds = the old fade-from-black classic hook. Confirms the recipe-v2 engine fix.
+  KEY FINDING 2 — line 2: among viewers who stayed, the biggest drop was at LINE 2 in both, which was a name/spec line
+  ("It's called Rogfast. 27 km…", "India's first bullet train: Mumbai to Ahmedabad, 508 km"). −35–40% there.
+  New rule (GUIDE retention rule 10): line 2 must ESCALATE the hook (a twist, stakes or "so…"), never name + spec sheet.
+  KEY FINDING 3 — endings: both curves fall to 7–8% at the CTA card; v2 loop endings should fix this (check on 012+).
+  Odd: the duplicate Rogfast upload (MTjmi4k-P9E, 93 views) beat the original (2 views) — the feed gives each upload
+  its own test; don't read anything into it, and never re-upload deliberately (spam risk).
+  UPLOADS STILL BLOCKED: upload_video "YouTube rate-limited" twice more this run (05:21, 05:25 IST) — 6 tries over ~17 h.
+  Followed the run rule: made 2 Shorts and stopped. Volume today: 2 made, 0 published (reason: upload block; queue of 3
+  is exactly one capped day). Run finished comfortably (~12 min, 2 web searches + 1 fetch agent, no usage warnings).
+  Made 013-shinku-la-tunnel (sketch, af_heart, 26 s, Indian) and 014-snowy-2-water-battery (classic navy, am_michael,
+  32 s). Both apply the line-2 rule and loop endings. Each queued Short now has episodes/NNN/upload.json with title,
+  description, tags — next run just sets publish_at and uploads.
+- NEXT RUN: (1) try upload 012 first; if it works, upload 012, 013, 014 at 3 slots (07:30, 14:45, 22:00) and make
+  0–1 new (cap 3/day for a week). If still blocked, make NO new Shorts — the queue is full; spend the run on analytics
+  only. (2) Read 001–011 again (004–011 should have data now), map drops to lines, judge E01/E02 at 72 h.

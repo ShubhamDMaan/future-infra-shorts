@@ -24,6 +24,9 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 8. Style mix: sketch + Bolt is the default (distinctive, character-led) until E13 data says otherwise; classic
    at most a third of the day, and only with a strong visual (counter, bars, profile, shift), not title-only scenes.
 9. Sketch fonts can't draw "→": use words.
+10. LINE 2 ESCALATES, never a name + spec line (added 2026-12-04 from data: 001 and 002 lost 35–40% of the viewers
+    who stayed past the hook exactly at a line 2 of "It's called X. N km…"). Line 2 = a twist, the stakes or "so…".
+11. Queued Shorts keep their metadata in episodes/NNN/upload.json so a later run can upload without rewriting.
 
 ## Metadata checklist for every upload (added 2026-12-04)
 - Title: < 50 chars before " #Shorts", curiosity gap, the searchable name or place in it where natural.
