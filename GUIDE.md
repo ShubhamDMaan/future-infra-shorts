@@ -6,6 +6,25 @@ lower tier is 500 subs + 3M views) before 1 Jan 2027 — thresholds double on 1 
 Brand: faceless, animated diagrams, Montserrat, white logo watermark top right, AI voiceover, word-highlight
 captions. 25–45 seconds. Keep the current engine and layout.
 
+## RETENTION RULES (added 2026-12-03 after zero traction — these override older defaults below)
+Diagnosis: the old classic Shorts opened on a near-black frame (title faded in over 0.5 s) and were mostly text on a
+dark gradient — a "voice over text" template that loses swipers in the first second. Fixed in the engine; keep it so.
+1. Frame 0 must be a finished, striking image: the engine now skips the hook's intro animation (HOOK_HEAD) — never
+   reintroduce fades from black.
+2. Constant motion and sound: the engine adds a punch-in at every cut, a slow push-in, an impact on frame 0,
+   whooshes on cuts and a tick when numbers land. Don't remove them.
+3. Hook line = a curiosity gap or tension in under 3 s ("…upstream of India", "makes more fuel than it uses"),
+   never a project name or date first. The name comes later, if at all.
+4. NO end card / "Follow for…" CTA scene: it hands viewers a swipe point and kills loops. End on a LOOP line that
+   flows grammatically back into line 1 (see 012). Put the comment question in the description instead.
+5. Length 22–32 s, 6–7 lines.
+6. Tension and stakes beat neutral facts: who wins, who loses, what changes for ordinary people, India vs the
+   world. Stay factual and fair on geopolitics.
+7. Titles: under 50 characters, a curiosity gap, not a summary; India-relevant angle where true.
+8. Style mix: sketch + Bolt is the default (distinctive, character-led) until E13 data says otherwise; classic
+   at most a third of the day, and only with a strong visual (counter, bars, profile, shift), not title-only scenes.
+9. Sketch fonts can't draw "→": use words.
+
 ## Editorial principles (same as the Future Infrastructure LinkedIn page — never compromise)
 - Voice: a scientist and visionary who wants to change the world by sharing exciting, new, challenging ideas;
   a storyteller building a community, responsibly.

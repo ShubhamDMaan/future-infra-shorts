@@ -46,12 +46,15 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 - Winners update "Current best recipe" immediately. Keep a results table below.
 
 ## Current best recipe
-- format: record-breaker · hook: big number · length: 30–38 s · voice: am_michael 1.08 · theme: rotate
-  (until E06 decides) · CTA: follow line
+- (2026-12-03, editor's call after zero traction, before data) style: sketch + Bolt · hook: curiosity gap/tension
+  in < 3 s, finished image at frame 0 · length: 22–32 s · ending: loop line, no CTA card (E03 adopted as default;
+  re-test a CTA ending later) · engine motion + SFX on · voice: rotate · title: curiosity gap < 50 chars.
+  Shorts before 012 used the old recipe (fade-in hook, CTA card, no SFX): compare old vs new as "E14 recipe v2".
 
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
 | E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | running — 24 h data missed (Windsor quota); judge 2026-12-05 | — |
 | E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s) | 5 | running — ~45 s needs 1 more Short | — |
+| E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 1 | running | — |
 | E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) | 4 | running — first sketch Shorts 2026-12-03; judge at 72 h | — |

@@ -22,3 +22,8 @@
   Slots for 4/day: 07:30, 12:20, 17:10, 22:00.
   Engine gotcha: sketch fonts (Caveat/PatrickHand) can't draw "→" — it renders as a box. Use words in sketch Shorts.
 - Next run: analytics first; if data arrives, decide E01 (hook) and E02; one more ~45 s Short for E02; E03 loop ending.
+- 2026-12-03 12:45 IST (owner live: "zero subscribers, step up your game"): diagnosed classic hook frame 0 as near-black
+  (fade-in) + text-on-gradient look. Engine upgraded (frame-0 hook, camera punch/push, SFX). New retention rules in
+  GUIDE.md, recipe v2 in EXPERIMENTS.md. Made 012-medog-mega-dam (sketch, am_fenrir, loop ending, 31 s) — upload
+  rate-limited twice by YouTube; NOT UPLOADED. Next run: upload 012 first (as a normal slot), then the day's Shorts.
+  Next run must read analytics for 001–011 (quota resets 13:30 IST) and look at where viewers drop.
