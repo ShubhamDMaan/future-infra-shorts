@@ -490,11 +490,12 @@ def sc_cta(img, d, p, t, dur):
 SCENES = dict(title=sc_title, counter=sc_counter, bars=sc_bars, profile=sc_profile, tubes=sc_tubes,
               shift=sc_shift, icons=sc_icons, versus=sc_versus, cta=sc_cta)
 
-def frame(sc, t, dur, g, total, mouth):
+def frame(sc, t, dur, g, total, mouth, ta=None):
+    ta = t if ta is None else ta
     img = paper().convert("RGBA")
     d = ImageDraw.Draw(img)
     chrome(img, d, (g + t) / total, t)
-    b = SCENES[sc["type"]](img, d, sc, t, dur) or {}
+    b = SCENES[sc["type"]](img, d, sc, ta, dur) or {}
     d = ImageDraw.Draw(img)
     if b:
         bolt(d, b["cx"], b["cy"], b["s"], t + g, mouth, sc.get("mood", b.get("mood", "talk")), b.get("point"), b.get("wave", False))
@@ -527,7 +528,8 @@ def run(ep, scenes, lens, only_frames, logo, ff_scene, finish):
             frame(sc, f / FPS, L, g, total, env[f]).save(os.path.join(work, f"key{i:02d}.png"))
         else:
             path = os.path.join(work, f"s{i:02d}.mp4")
-            ff_scene(path, (frame(sc, f / FPS, L, g, total, env[f]) for f in range(n)))
+            head = 1.5 if i == 0 else 0.0   # hook fully drawn on the very first frame
+            ff_scene(path, (frame(sc, f / FPS, L, g, total, env[f], f / FPS + head) for f in range(n)))
             parts.append(path)
             print("scene", i, "done", flush=True)
         g += n / FPS

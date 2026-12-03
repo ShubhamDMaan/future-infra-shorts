@@ -1,0 +1,98 @@
+[
+ {
+  "scene": "hook",
+  "say": "China has started building the biggest hydropower project on Earth.",
+  "cap": "China has started building the biggest hydropower project on Earth.",
+  "type": "title",
+  "style": "sketch",
+  "kicker": "Tibet · started July 2025",
+  "text": "The biggest dam project on Earth",
+  "accent_line": 1,
+  "size": 120,
+  "icon": "dam",
+  "mood": "wow"
+ },
+ {
+  "scene": "x3",
+  "say": "It could make about three times as much energy as the Three Gorges dam.",
+  "cap": "About 3x the energy of the Three Gorges dam.",
+  "type": "counter",
+  "value": 3,
+  "unit": "x",
+  "label": "Energy vs Three Gorges",
+  "icon": "bolt",
+  "mood": "wow"
+ },
+ {
+  "scene": "drop",
+  "say": "The trick: here the river falls almost two thousand metres in just fifty kilometres.",
+  "cap": "The trick: the river falls almost 2,000 m in just 50 km.",
+  "type": "icons",
+  "title": "The Great Bend",
+  "items": [
+   {
+    "icon": "drop",
+    "label": "~2,000 m fall"
+   },
+   {
+    "icon": "road",
+    "label": "in 50 km"
+   }
+  ]
+ },
+ {
+  "scene": "design",
+  "say": "So not one wall, but five power stations, fed by tunnels through a mountain.",
+  "cap": "Not one wall: 5 power stations, fed by tunnels through a mountain.",
+  "type": "icons",
+  "title": "Five stations",
+  "items": [
+   {
+    "icon": "tunnel",
+    "label": "Tunnels"
+   },
+   {
+    "icon": "factory",
+    "label": "5 stations"
+   }
+  ]
+ },
+ {
+  "scene": "down",
+  "say": "Clean power for China. But downstream are India and Bangladesh, and both have raised concerns.",
+  "cap": "Clean power for China. Downstream, India and Bangladesh have raised concerns.",
+  "type": "versus",
+  "left": {
+   "icon": "bolt",
+   "label": "Upstream"
+  },
+  "right": {
+   "icon": "city",
+   "label": "Downstream"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "q",
+  "say": "The future question: who controls a river that crosses borders?",
+  "cap": "The future question: who controls a river that crosses borders?",
+  "type": "title",
+  "kicker": "The big question",
+  "text": "Who owns a river?",
+  "accent_line": 1,
+  "size": 130,
+  "mood": "think"
+ },
+ {
+  "scene": "loop",
+  "say": "Because on the river India calls the Brahmaputra...",
+  "cap": "Because on the river India calls the Brahmaputra...",
+  "type": "title",
+  "kicker": "Yarlung Tsangpo = Brahmaputra",
+  "text": "The Brahmaputra",
+  "accent_line": 0,
+  "size": 130,
+  "icon": "drop",
+  "mood": "talk"
+ }
+]

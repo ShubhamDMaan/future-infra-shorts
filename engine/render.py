@@ -329,19 +329,32 @@ def frame(sc, t, dur, gstart, gtotal):
     img = photo_bg(sc["bg"], t, dur, sc.get("_i", 0)) if sc.get("bg") else background()
     d = ImageDraw.Draw(img)
     chrome(img, d, (gstart + t) / gtotal)
-    SCENES[sc["type"]](img, d, sc, t, dur)
+    ta = t + HOOK_HEAD if sc.get("_i") == 0 else t   # hook frame fully drawn at 0 s (no fade from black)
+    SCENES[sc["type"]](img, d, sc, ta, dur)
     if sc.get("cap"):
         captions(d, sc["cap"], t, dur)
     # fade in from previous scene (first 4 frames)
     return img
+
+HOOK_HEAD = 0.9  # seconds of intro animation skipped on scene 0
+
+def camera(im, f):
+    """Constant motion: punch-in at each cut (1.07 -> 1.0 in ~0.3 s) then a slow push-in."""
+    t = f / FPS
+    z = 1.0 + 0.07 * math.exp(-t * 10) + min(0.045, 0.012 * t)
+    if z <= 1.001:
+        return im
+    cw, ch = W / z, H / z
+    x0, y0 = (W - cw) / 2, (H - ch) / 2
+    return im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 
 def ff_scene(path, frames_iter):
     tmp = path[:-4] + ".tmp.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset",
                           "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-    for im in frames_iter:
-        p.stdin.write(im.tobytes())
+    for f, im in enumerate(frames_iter):
+        p.stdin.write(camera(im, f).tobytes())
     p.stdin.close()
     assert p.wait() == 0
     os.replace(tmp, path)
@@ -376,6 +389,38 @@ def plucky(seconds, sr=44100):
     out = out / (np.abs(out).max() + 1e-6) * 0.06 * fade
     return out.astype(np.float32), sr
 
+SCENE_TYPES = []
+
+def sfx_track(lens, seconds, sr=44100):
+    """Sound design: impact on the hook, whoosh into every cut, a bright tick when a number lands."""
+    n = int(seconds * sr); out = np.zeros(n, np.float32); rng = np.random.default_rng(7)
+    def add(sig, at):
+        s0 = int(at * sr); e = min(n, s0 + len(sig))
+        if s0 < n: out[s0:e] += sig[:e - s0]
+    def whoosh(L=0.38):
+        m = int(L * sr); x = rng.normal(0, 1, m).astype(np.float32)
+        k = np.ones(24, np.float32) / 24; x = np.convolve(x, k, "same")      # soften to an air rush
+        tt = np.linspace(0, 1, m); env = (np.sin(np.pi * tt ** 0.6)) ** 2
+        return (x * env * 0.9).astype(np.float32)
+    def impact():
+        m = int(0.7 * sr); tt = np.arange(m) / sr
+        f = 48 + 40 * np.exp(-tt * 20)
+        boom = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 5)
+        click = rng.normal(0, 1, m) * np.exp(-tt * 80) * 0.4
+        return ((boom + click) * 0.9).astype(np.float32)
+    def tick():
+        m = int(0.35 * sr); tt = np.arange(m) / sr
+        return ((np.sin(2 * np.pi * 1320 * tt) + 0.5 * np.sin(2 * np.pi * 1980 * tt)) * np.exp(-tt * 14) * 0.35).astype(np.float32)
+    add(impact(), 0.0)
+    g = 0.0
+    for i, L in enumerate(lens):
+        if i > 0:
+            add(whoosh(), max(0, g - 0.18))
+        if i < len(SCENE_TYPES) and SCENE_TYPES[i] in ("counter", "bars") and i > 0:
+            add(tick(), g + 0.55)
+        g += L
+    return out * 0.22, sr
+
 def main():
     global LOGO
     ep = sys.argv[1]
@@ -383,6 +428,7 @@ def main():
         LOGO = load_logo(sys.argv[sys.argv.index("--logo") + 1])
     only_frames = "--frames" in sys.argv
     scenes = json.load(open(os.path.join(ep, "lines.json")))
+    SCENE_TYPES[:] = [sc_["type"] for sc_ in scenes]
     apply_theme(scenes[0].get("theme", "navy"))
     durs = json.load(open(os.path.join(ep, "audio", "durs.json")))
     lens = [dd + PAD for dd in durs]
@@ -437,6 +483,8 @@ def finish(ep, work, parts, lens, total, bed_style="ambient"):
     voice = np.concatenate(voice)
     sf.write(os.path.join(work, "voice.wav"), voice, sr)
     bed, bsr = (plucky if bed_style == "sketch" else ambient)(len(voice) / sr)
+    fx, _ = sfx_track(lens, len(bed) / bsr, bsr)
+    bed = bed + fx[:len(bed)]
     sf.write(os.path.join(work, "bed.wav"), bed, bsr)
     tmp = os.path.join(ep, "short.tmp.mp4")
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "video.mp4"),
