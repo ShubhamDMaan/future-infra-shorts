@@ -1,0 +1,78 @@
+[
+ {
+  "scene": "hook",
+  "theme": "navy",
+  "type": "counter",
+  "say": "Australia is turning two mountain reservoirs into a battery that could power three million homes for a week.",
+  "cap": "Australia is turning two mountain reservoirs into a battery for 3 million homes, for a week.",
+  "value": 350,
+  "unit": "GWh",
+  "label": "Energy stored as water",
+  "sub": "~3 million homes for a week",
+  "bar": true
+ },
+ {
+  "scene": "cost",
+  "type": "bars",
+  "say": "The catch: it was announced at two billion dollars. The latest estimate is over twenty-two billion.",
+  "cap": "The catch: announced at A$2 billion. Latest estimate: over A$22 billion.",
+  "title": "Price tag, A$ billion",
+  "unit": "",
+  "items": [
+   {
+    "name": "2017",
+    "value": 2
+   },
+   {
+    "name": "2023",
+    "value": 12
+   },
+   {
+    "name": "2026",
+    "value": 22,
+    "hi": true
+   }
+  ]
+ },
+ {
+  "scene": "how",
+  "type": "title",
+  "say": "The trick: pump water uphill when power is cheap. Let it fall through turbines when it's not.",
+  "cap": "The trick: pump water uphill when power is cheap. Let it fall through turbines when it's not.",
+  "kicker": "The trick",
+  "text": "Pump it up. Let it fall.",
+  "accent_line": 1,
+  "size": 115,
+  "sub": "Sun + wind in. Power out at night."
+ },
+ {
+  "scene": "mw",
+  "type": "counter",
+  "say": "Two thousand two hundred megawatts, on demand, by twenty twenty-nine.",
+  "cap": "2,200 MW on demand, by 2029.",
+  "value": 2200,
+  "unit": "MW",
+  "label": "Snowy 2.0 output",
+  "sub": "Full commissioning: 2029"
+ },
+ {
+  "scene": "q",
+  "type": "title",
+  "say": "So the real question: what is a week of stored power worth, to a grid with no coal left?",
+  "cap": "So the real question: what is a week of stored power worth, to a grid with no coal left?",
+  "kicker": "The big question",
+  "text": "What is a week of power worth?",
+  "accent_line": 1,
+  "size": 105
+ },
+ {
+  "scene": "loop",
+  "type": "title",
+  "say": "That's the bet. And that's why...",
+  "cap": "That's the bet. And that's why...",
+  "kicker": "Snowy 2.0",
+  "text": "A battery made of mountains",
+  "accent_line": 1,
+  "size": 110
+ }
+]
