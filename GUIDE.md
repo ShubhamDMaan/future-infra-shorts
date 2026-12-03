@@ -25,6 +25,20 @@ dark gradient — a "voice over text" template that loses swipers in the first s
    at most a third of the day, and only with a strong visual (counter, bars, profile, shift), not title-only scenes.
 9. Sketch fonts can't draw "→": use words.
 
+## Metadata checklist for every upload (added 2026-12-04)
+- Title: < 50 chars before " #Shorts", curiosity gap, the searchable name or place in it where natural.
+- Description line 1: "<searchable name> explained: …" — the words people actually type (project, place, "world's biggest…").
+- Indian topics: a Hindi (Devanagari) line with the project/place name, plus 1 Hindi tag.
+- A 💬 comment question (opinion, not quiz), then sources, then the 🔔 subscribe line
+  ("Subscribe to Future Infrastructure: one future-changing project every day, from India and the world.").
+- Hashtags: 5 + #FutureInfrastructure #Shorts. The FIRST THREE show above the title, so lead with broad ones that
+  have audiences (#India for Indian topics, #Engineering, #Megaprojects, #ClimateTech, #Space), then specific ones.
+  Never more than ~8 total.
+- Tags (~12–15): 3–4 search phrases ("world's longest…", "<project> <place>"), project names, Hindi tag for India,
+  then: megaprojects, engineering, infrastructure, future infrastructure, shorts (+ India).
+- category_id "28". Note: hashtags and tags mainly help search and topic matching; the Shorts feed is driven by
+  retention, so this never replaces the RETENTION RULES above.
+
 ## Editorial principles (same as the Future Infrastructure LinkedIn page — never compromise)
 - Voice: a scientist and visionary who wants to change the world by sharing exciting, new, challenging ideas;
   a storyteller building a community, responsibly.

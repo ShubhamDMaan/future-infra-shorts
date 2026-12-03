@@ -27,3 +27,12 @@
   GUIDE.md, recipe v2 in EXPERIMENTS.md. Made 012-medog-mega-dam (sketch, am_fenrir, loop ending, 31 s) — upload
   rate-limited twice by YouTube; NOT UPLOADED. Next run: upload 012 first (as a normal slot), then the day's Shorts.
   Next run must read analytics for 001–011 (quota resets 13:30 IST) and look at where viewers drop.
+- 2026-12-04 02:20 IST (owner live, asked for hashtags/SEO): all 11 Shorts (001–011) got new descriptions (searchable
+  first line, Hindi line for Indian topics, comment question, subscribe line, broad-first hashtags) and expanded tags
+  via update_video_details — titles unchanged (keeps the 72 h re-title test clean). Metadata checklist now in GUIDE.md.
+  UPLOADS BLOCKED: upload_video has returned "YouTube rate-limited the upload" on every try since 2026-12-03 12:40 IST
+  (4 tries over ~14 h), while metadata updates work. Likely a channel-level upload cap (new/unverified channel; 13 uploads
+  in 2 days incl. a duplicate Rogfast MTjmi4k-P9E) — owner asked to verify the channel and check Studio.
+  012-medog-mega-dam still NOT uploaded. Run rule until uploads work: try ONE upload first (012); if it is
+  rate-limited, make at most 2 new Shorts, commit them, and stop — don't pile up a backlog. Treat as a possible
+  restriction: cap volume at 3/day for a week once uploads resume.
