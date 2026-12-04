@@ -60,3 +60,6 @@
   resets at midnight Pacific Time." So the block is (at least now) Windsor's SHARED upload quota, not our channel.
   Lesson: upload right after 13:30 IST (midnight PT), when the shared quota is fresh — not at 05:18 IST when it's
   likely exhausted. Follow-up scheduled 13:40 IST today to upload 012–014.
+- 2026-12-04 13:41 IST: UPLOADS WORK AGAIN right after Windsor's reset — 012 public now, 013 at 17:30, 014 at 21:30 IST,
+  all first try. Confirms the block was Windsor's shared daily capacity, used up by the time our 05:18 IST run started.
+  Rule until the daily run moves: queue Shorts in the morning run and upload them just after 13:30 IST.

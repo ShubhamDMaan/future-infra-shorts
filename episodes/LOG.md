@@ -11,3 +11,6 @@
 - 2026-12-03 · 010-sand-battery-finland · 12:20 IST · sketch · paper · am_michael · record-breaker + imagine · E13-style:sketch · https://www.youtube.com/watch?v=ADNKkTnXA4g
 - 2026-12-03 · 009-sun-cable-powerlink · 17:10 IST · classic · rust · bm_george · record-breaker · E02-length:20s (25 s) · https://www.youtube.com/watch?v=R-_lucwj6fk
 - 2026-12-03 · 011-kalpakkam-fast-breeder · 22:00 IST · sketch · paper · bm_george · "impossible" claim · E13-style:sketch · https://www.youtube.com/watch?v=nwQAvVX9z5c
+- 2026-12-04 · 012-medog-mega-dam · 13:41 IST (public on upload) · sketch · paper · am_fenrir · tension/geopolitics + loop · E14-recipe:v2 · https://www.youtube.com/watch?v=tXK9tTE93K0
+- 2026-12-04 · 013-shinku-la-tunnel · 17:30 IST · sketch · paper · af_heart · problem→solution + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=pFDskH227T4
+- 2026-12-04 · 014-snowy-2-water-battery · 21:30 IST · classic · navy · am_michael · cost tension + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=evSlyEpLF1M
