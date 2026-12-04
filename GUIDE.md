@@ -33,7 +33,7 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 - Description line 1: "<searchable name> explained: …" — the words people actually type (project, place, "world's biggest…").
 - Indian topics: a Hindi (Devanagari) line with the project/place name, plus 1 Hindi tag.
 - A 💬 comment question (opinion, not quiz), then sources, then the 🔔 subscribe line
-  ("Subscribe to Future Infrastructure: one future-changing project every day, from India and the world.").
+  ("🔔 Follow Future Infrastructure for more such future concepts, from India and the world.").
 - Hashtags (OWNER RULE, 2026-12-04): the description's LAST line is 5–7 hashtags: FIRST the country/place
   the Short is about (#Australia, #India, #China, #Norway…; two if two countries matter), then 3–4 specific to the
   content (#PumpedHydro #EnergyStorage #Ladakh #Tunnel…), then #FutureInfrastructure, and ALWAYS #Shorts LAST.
@@ -151,7 +151,8 @@ an ending that loops back into the start.
 - `bars`: `title`, `unit`, `items` [{name, value, hi}]
 - `tubes`: `title`, `tubes`, `lanes`, `sub`
 - `shift`: `before` {when, what}, `after` {when, what}
-- `cta`: `text` — always the last line: "Follow for a new megaproject every day."
+- `cta`: spoken line (OWNER WORDING 2026-12-04): "Follow Future Infrastructure for more such future concepts."
+  Never "a new megaproject every day". Engine end cards default to this wording; leave `text` unset.
 Line 1 is a hook (under 4 s). Use varied scene types; at least one numeric scene.
 
 ## 3. Build
@@ -171,6 +172,6 @@ Commit `episodes/NNN-slug/lines.json` and `videos/NNN-slug.mp4` (not audio/build
 Then Windsor `execute_action` connector `youtube`, account `143070`, action `upload_video`:
 - `video_url`: `https://raw.githubusercontent.com/ShubhamDMaan/future-infra-shorts/main/videos/NNN-slug.mp4`
 - `title`: hooky, under 70 chars, ends with ` #Shorts`
-- `description`: 2–3 sentence summary with the key facts, then "Follow Future Infrastructure for a new megaproject every day.", then 5–7 hashtags
+- `description`: 2–3 sentence summary with the key facts, then the 🔔 subscribe line from the metadata checklist, then the hashtags
 - `tags`, `category_id` "28", `made_for_kids` false, `privacy_status` "private", `publish_at` slot time (see step 0)
 Append a line per Short to `episodes/LOG.md`: date, NNN-slug, slot time, theme, voice, format, YouTube URL. Commit and push.

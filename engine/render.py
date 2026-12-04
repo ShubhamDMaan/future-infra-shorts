@@ -294,7 +294,8 @@ def sc_shift(img, d, p, t, dur):
 def sc_cta(img, d, p, t, dur):
     k = ease(t / 0.5)
     text_c(d, (W / 2, 620), "FOLLOW", font(150, 900), mix(BG1, WHITE, k))
-    text_c(d, (W / 2, 770), p.get("text", "A new megaproject every day").upper(), font(46, 700), mix(BG1, CYAN, k))
+    text_c(d, (W / 2, 760), "FUTURE INFRASTRUCTURE", font(64, 900), mix(BG1, CYAN, k))
+    text_c(d, (W / 2, 840), p.get("text", "for more such future concepts"), font(46, 600), mix(BG1, WHITE, k))
     pulse = 1 + 0.06 * math.sin(t * 6)
     r = 70 * pulse
     cx, cy = W / 2, 960

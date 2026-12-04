@@ -477,8 +477,8 @@ def sc_versus(img, d, p, t, dur):
 
 def sc_cta(img, d, p, t, dur):
     k = ease(t / 0.5)
-    headline(img, d, "Follow for more!", 430, t, 130, accent=0)
-    text_c(d, (W / 2, 580), p.get("text", "A new megaproject every day"), PEN(54), MUTED)
+    headline(img, d, "Follow Future Infrastructure", 400, t, 110, accent=1)
+    text_c(d, (W / 2, 590), p.get("text", "for more such future concepts"), PEN(54), MUTED)
     # stamp-like subscribe button
     bx0, by0, bx1, by1 = W / 2 - 230, 680, W / 2 + 230, 800
     d.rounded_rectangle([bx0, by0 + 6, bx1, by1 + 6], 30, fill=(200, 60, 50))
