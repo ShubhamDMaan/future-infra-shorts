@@ -34,9 +34,10 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 - Indian topics: a Hindi (Devanagari) line with the project/place name, plus 1 Hindi tag.
 - A 💬 comment question (opinion, not quiz), then sources, then the 🔔 subscribe line
   ("Subscribe to Future Infrastructure: one future-changing project every day, from India and the world.").
-- Hashtags: 5 + #FutureInfrastructure #Shorts. The FIRST THREE show above the title, so lead with broad ones that
-  have audiences (#India for Indian topics, #Engineering, #Megaprojects, #ClimateTech, #Space), then specific ones.
-  Never more than ~8 total.
+- Hashtags (OWNER RULE, 2026-12-04): the description's LAST line is 5–7 hashtags: FIRST the country/place
+  the Short is about (#Australia, #India, #China, #Norway…; two if two countries matter), then 3–4 specific to the
+  content (#PumpedHydro #EnergyStorage #Ladakh #Tunnel…), then #FutureInfrastructure, and ALWAYS #Shorts LAST.
+  Never only #Shorts. The first three show above the title, so the country tag leads. Never more than ~8 total.
 - Tags (~12–15): 3–4 search phrases ("world's longest…", "<project> <place>"), project names, Hindi tag for India,
   then: megaprojects, engineering, infrastructure, future infrastructure, shorts (+ India).
 - category_id "28". Note: hashtags and tags mainly help search and topic matching; the Shorts feed is driven by
