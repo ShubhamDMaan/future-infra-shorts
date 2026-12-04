@@ -53,10 +53,13 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 - (2026-12-04, from data) + line 2 escalates the hook (twist/stakes), never a name + spec line. Baseline to beat:
   engaged/views 29%, ret at end 8%.
 
+- (2026-12-05, from data) hook = a question or problem→solution tension (003 pattern) over a bare big number;
+  complete ending + spoken follow line (owner rule). Searchable "<name> explained:" first line (search drove Khavda).
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
-| E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | 48 h: 002 49 views/29% engaged, 003 5 views, 005/006 no rows — not judgeable; all old-recipe hooks lose ~70% at once | judge 2026-12-05 |
-| E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s) | 5 | running — ~45 s needs 1 more Short | — |
+| E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | 72 h: question avg_view_pct 72.6 / 58.4 vs number 31.5 / n.a.; engaged 59% / 40% vs 32% / 0%. Question wins by >10 pts on avg viewed across 2 Shorts (views small: 22/10 vs 105/1) | 2026-12-05: QUESTION / curiosity hook adopted (provisional, re-test at higher views) |
+| E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s; 017 45 s) | 6 | 72 h: 17 s Brenner only 9% engaged — short length doesn't rescue a weak hook; 007 dead (never tested) | no clear difference yet |
 | E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 3 queued | old-recipe baseline: engaged/views 26–29%, end retention 7–8% (001-dup, 002). v2 Shorts 012–014 not yet uploaded (YouTube upload block) | — |
-| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) | 4 | running — first sketch Shorts 2026-12-03; judge at 72 h | — |
+| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) vs cinema (016, 017) | 6 | 48 h: sketch 010 58% engaged vs classic 008 33%; 009/011 ~0 views; cinema no data yet | — |

@@ -67,3 +67,30 @@
   (engine/cinema.py, pycairo: glow, particles, shaded objects, kinetic type; renders ~70 s per 38 s Short). First use:
   016 ITER (France + India/L&T angle), posted public. Owner also set: complete endings + spoken follow line (no
   "because…" loops). Default style mix from now: cinema as the lead style; sketch/classic as minority controls (E13).
+- 2026-12-05 (run 05:18 IST, Sat): ANALYTICS read (one core call, one traffic call, 2 retention curves) before Windsor's
+  YouTube quota ran out mid-run (title read failed at ~05:45 IST). Channel: ~245 views total across 16 Shorts, 0 subs.
+  KEY FINDING 4 — question/problem→solution hooks hold: 003 Northern Lights (question hook) 59% engaged, 72.6% avg viewed,
+  69% still watching at the midpoint, 38% at the end — far above every number-hook control (002: 32% engaged, 21% mid).
+  Khavda (005, question) 40% engaged / 58% avg. E01 decided provisionally: question/curiosity hook beats a bare number.
+  KEY FINDING 5 — SEARCH works for named Indian projects: Khavda got 8 of 10 views from YouTube search. Keep the
+  "<name> explained:" first line and Hindi lines.
+  KEY FINDING 6 — sketch first read: 010 sand battery 58% engaged (vs 9–33% for classic Shorts of the same days) but
+  avg 40% — hook holds, middle sags. Too few views to call E13.
+  Brenner (004, 17 s) shows a short Short does NOT fix a weak hook: 9% engaged even though the feed tested it (39 views).
+  YouTube revised the duplicate Rogfast (MTjmi4k-P9E) down from 93 to 36 views — likely duplicate filtering. Never re-upload.
+  No rows yet: 009, 012–014 (48 h Analytics lag), 016 (<24 h). 015 was owner-uploaded with no id in LOG — owner to add it.
+  Re-title tests due for 001, 006, 007 (all ≤3 views at 72 h) — NOT done: Windsor quota gone. Do them next run.
+  Volume: 3 (cap rule from 12-04: max 3/day for a week after the upload block; also only ~1 good topic per Short budget).
+  Made 017 Stegra green steel (cinema, bm_george, 45 s, + India steel angle), 018 Ken-Betwa river link (sketch,
+  af_heart, 37 s, Indian), 019 Tuas robot port (classic steel, am_michael, 42 s, India transshipment angle).
+  Styles: 1 cinema / 1 sketch / 1 classic. Indian focus 1/3 full + India angle in the other 2.
+  NEW: cinema scene types `furnace` (coal smoke → hydrogen vapour swap) and `gauge` (glowing arc counter, generic).
+  Lengths ran 37–45 s because of the owner's complete ending + spoken follow line; watch whether that costs end retention.
+  UPLOADS BLOCKED AGAIN: "Windsor's daily YouTube upload capacity is used up" at 05:40 IST — same as 12-03/12-04 mornings.
+  017–019 are committed with upload.json (publish_at unset) — NOT on YouTube. Did not schedule an extra run (task rule).
+  STRUCTURAL PROBLEM: the 05:18 IST run time always lands after Windsor's shared quota is spent; it resets 13:30 IST.
+  Owner asked to move the daily run to ~13:45 IST. Until then each run must FIRST try uploading every queued Short.
+  Run finished comfortably (6 web searches + 1 fetch agent, 3 renders in parallel, no usage warnings).
+- NEXT RUN: (1) upload queue first: 017, 018, 019 (then today's), slots spread to 22:00 or public-now if past.
+  (2) If the queue can't upload, make NO new Shorts (queue is a full day). (3) Re-title 001/006/007. (4) Read
+  012–014 and 016 (first v2 and cinema data). (5) Follow up 003's winning pattern (question hook + problem→solution).

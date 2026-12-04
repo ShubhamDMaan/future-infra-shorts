@@ -16,3 +16,6 @@
 - 2026-12-04 · 014-snowy-2-water-battery · 21:30 IST · classic · navy · am_michael · cost tension + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=evSlyEpLF1M
 - 2026-12-04 · 015-chuo-maglev-river · owner uploads manually · sketch · paper · bm_george · tension + follow ending · manual · (owner)
 - 2026-12-04 · 016-iter-star-in-a-box · 22:05 IST (public on upload) · cinema (NEW STYLE) · space · am_fenrir · imagine/future idea + follow ending · E13-style:cinema · https://www.youtube.com/watch?v=BG0ugLSsG9U
+- 2026-12-05 · 017-stegra-green-steel · QUEUED (Windsor upload capacity used up) · cinema (new furnace + gauge scenes) · space · bm_george · tension + India angle + follow ending · E13-style:cinema · not uploaded
+- 2026-12-05 · 018-ken-betwa-river-link · QUEUED (Windsor upload capacity used up) · sketch · paper · af_heart · tension/stakes + follow ending · E13-style:sketch · not uploaded
+- 2026-12-05 · 019-tuas-robot-port · QUEUED (Windsor upload capacity used up) · classic · steel · am_michael · record-breaker + India angle + follow ending · E13-style:classic (control) · not uploaded
