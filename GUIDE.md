@@ -15,8 +15,9 @@ dark gradient — a "voice over text" template that loses swipers in the first s
    whooshes on cuts and a tick when numbers land. Don't remove them.
 3. Hook line = a curiosity gap or tension in under 3 s ("…upstream of India", "makes more fuel than it uses"),
    never a project name or date first. The name comes later, if at all.
-4. NO end card / "Follow for…" CTA scene: it hands viewers a swipe point and kills loops. End on a LOOP line that
-   flows grammatically back into line 1 (see 012). Put the comment question in the description instead.
+4. ENDING (OWNER RULE 2026-12-04, overrides the earlier loop-only rule): the owner found the "because…" loop ending
+   looks incomplete. Every Short ends on a complete thought, then the spoken cta line "Follow Future Infrastructure
+   for more such future concepts." (cta scene). Keep the comment question in the description.
 5. Length 22–32 s, 6–7 lines.
 6. Tension and stakes beat neutral facts: who wins, who loses, what changes for ordinary people, India vs the
    world. Stay factual and fair on geopolitics.
