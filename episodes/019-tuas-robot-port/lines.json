@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "hook",
+  "theme": "steel",
+  "type": "counter",
+  "say": "Singapore is building a port for sixty-five million containers a year, run almost without people on the quay.",
+  "cap": "Singapore is building a port for 65 million containers a year, run almost without people on the quay.",
+  "value": 65,
+  "unit": "M TEU",
+  "label": "Tuas Port, when complete",
+  "sub": "world's largest fully automated terminal",
+  "bar": true
+ },
+ {
+  "scene": "robots",
+  "type": "title",
+  "say": "No drivers in the yard. Driverless vehicles and remote-run cranes move every box.",
+  "cap": "No drivers in the yard. Driverless vehicles and remote-run cranes move every box.",
+  "kicker": "The twist",
+  "text": "Nobody at the wheel",
+  "accent_line": 1,
+  "size": 112,
+  "sub": "Driverless vehicles + remote cranes"
+ },
+ {
+  "scene": "size",
+  "type": "bars",
+  "say": "That one port, alone, would beat all of Singapore's port traffic today.",
+  "cap": "That one port, alone, would beat all of Singapore's port traffic today.",
+  "title": "Containers a year, million TEU",
+  "unit": "",
+  "items": [
+   {
+    "name": "Singapore, 2024",
+    "value": 41
+   },
+   {
+    "name": "Tuas, 2040s",
+    "value": 65,
+    "hi": true
+   }
+  ]
+ },
+ {
+  "scene": "move",
+  "type": "shift",
+  "say": "And the old city terminals close and move out to Tuas, freeing the downtown waterfront.",
+  "cap": "And the old city terminals close and move out to Tuas, freeing the downtown waterfront.",
+  "before": {
+   "when": "Today",
+   "what": "City ports"
+  },
+  "after": {
+   "when": "2040s",
+   "what": "All at Tuas"
+  }
+ },
+ {
+  "scene": "india",
+  "type": "title",
+  "say": "For India, this is the rival: much of India's cargo is still switched to bigger ships in Singapore and Colombo.",
+  "cap": "For India, this is the rival: much of India's cargo is still switched to bigger ships in Singapore and Colombo.",
+  "kicker": "Why India should care",
+  "text": "India's cargo, someone else's port",
+  "accent_line": 1,
+  "size": 96
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: a port that runs like a data centre, and a city that gets its coastline back.",
+  "cap": "The future idea: a port that runs like a data centre, and a city that gets its coastline back.",
+  "kicker": "The big idea",
+  "text": "A port that runs like a data centre",
+  "accent_line": 1,
+  "size": 100
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

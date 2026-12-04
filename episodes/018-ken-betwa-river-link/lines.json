@@ -1,0 +1,90 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India is about to pour one river into another.",
+  "cap": "India is about to pour one river into another.",
+  "kicker": "Bundelkhand · MP + UP",
+  "text": "Moving a river",
+  "accent_line": 1,
+  "size": 124,
+  "icon": "drop",
+  "mood": "wow"
+ },
+ {
+  "scene": "stakes",
+  "type": "versus",
+  "say": "So a drought-hit region gets water, and part of a tiger reserve goes under it.",
+  "cap": "So a drought-hit region gets water, and part of a tiger reserve goes under it.",
+  "left": {
+   "icon": "drop",
+   "label": "Water for Bundelkhand"
+  },
+  "right": {
+   "icon": "tree",
+   "label": "Panna forest flooded"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "farms",
+  "type": "counter",
+  "say": "The plan: water about ten and a half lakh hectares of farmland every year.",
+  "cap": "The plan: irrigate about 10.6 lakh hectares of farmland every year.",
+  "value": 10.62,
+  "decimals": 2,
+  "unit": "lakh ha",
+  "label": "Farmland irrigated / year",
+  "sub": "plus drinking water for ~62 lakh people",
+  "icon": "drop",
+  "mood": "talk"
+ },
+ {
+  "scene": "cost",
+  "type": "counter",
+  "say": "The price: about forty-four thousand six hundred crore rupees, and four thousand hectares of the reserve's core forest.",
+  "cap": "The price: ~Rs 44,605 crore, and ~4,141 hectares of the tiger reserve's core forest.",
+  "value": 4141,
+  "unit": "ha",
+  "label": "Panna core area submerged",
+  "sub": "project cost ~Rs 44,605 crore",
+  "icon": "tree",
+  "mood": "think"
+ },
+ {
+  "scene": "first",
+  "type": "icons",
+  "say": "It's the first of thirty planned river links. The only one actually being built.",
+  "cap": "It's the first of 30 planned river links. The only one actually being built.",
+  "title": "1 of 30 river links",
+  "items": [
+   {
+    "icon": "dam",
+    "label": "Daudhan dam"
+   },
+   {
+    "icon": "pipe",
+    "label": "Link canal"
+   }
+  ],
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: a country that rewires its rivers like a power grid. Whether that saves Bundelkhand or costs too much, this project decides.",
+  "cap": "The future idea: a country that rewires its rivers like a power grid. Whether that saves Bundelkhand or costs too much, this project decides.",
+  "kicker": "The big idea",
+  "text": "Rivers, rewired",
+  "accent_line": 1,
+  "size": 124,
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "furnace",
+  "phase": "coal",
+  "say": "Almost every steel beam on Earth was made by burning coal. A town in Sweden is trying to end that.",
+  "cap": "Almost every steel beam on Earth was made by burning coal. A town in Sweden is trying to end that.",
+  "kicker": "Boden, Sweden",
+  "head": "Steel without *coal*?"
+ },
+ {
+  "scene": "swap",
+  "type": "furnace",
+  "phase": "swap",
+  "say": "Swap the coal for hydrogen, and the chimney breathes out water instead of carbon dioxide.",
+  "cap": "Swap the coal for hydrogen, and the chimney breathes out water instead of CO2.",
+  "kicker": "The swap",
+  "head": "Same steel. *Different* *smoke*."
+ },
+ {
+  "scene": "cut",
+  "type": "gauge",
+  "value": 95,
+  "max": 100,
+  "unit": "% less CO₂",
+  "col": "cyan",
+  "say": "The company, Stegra, says that cuts emissions by up to ninety-five percent.",
+  "cap": "The company, Stegra, says that cuts emissions by up to 95%.",
+  "label": "Stegra's claim",
+  "sub": "vs coal-based steel, \"up to\""
+ },
+ {
+  "scene": "catch",
+  "type": "gauge",
+  "value": 10,
+  "max": 12,
+  "unit": "bn SEK more",
+  "col": "pink",
+  "prefix": "≥ ",
+  "say": "But the bet is wobbling. Steel is now due in twenty twenty-seven, and it needs at least ten billion kronor more.",
+  "cap": "But the bet is wobbling. Steel is now due in 2027, and it needs at least 10 billion kronor more.",
+  "label": "The catch",
+  "sub": "Extra funding needed (Oct 2026)"
+ },
+ {
+  "scene": "india",
+  "type": "earth",
+  "say": "Why India should watch: it's the world's second biggest steel maker, and it still runs mostly on coal.",
+  "cap": "Why India should watch: it's the world's No. 2 steel maker, and it still runs mostly on coal.",
+  "kicker": "Why India should watch",
+  "head": "India: the world's *No.* *2* steelmaker"
+ },
+ {
+  "scene": "idea",
+  "type": "furnace",
+  "phase": "h2",
+  "say": "The future idea: if Boden works, every sunny, windy country can make clean steel. If it fails, the world waits years longer.",
+  "cap": "The future idea: if Boden works, every sunny, windy country can make clean steel. If it fails, the world waits years longer.",
+  "kicker": "The big idea",
+  "head": "Sun + wind = *clean* *steel*"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

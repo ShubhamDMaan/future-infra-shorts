@@ -10,6 +10,9 @@ Scene types (plus the usual say/cap):
   timeline: {"head": "...", "items": [{"year": "2006", "label": "..."}], "hi": 2}
   earth:    {"head": "...", "kicker": "..."}            planet turning, ocean shimmer, cities lighting up
   cta:      {}                                          follow card
+  furnace:  {"phase": "coal"|"swap"|"h2", "head": "...", "kicker": "..."}  steel furnace; smoke vs hydrogen vapour
+  gauge:    {"value": 95, "max": 100, "unit": "%", "label": "...", "sub": "...", "col": "cyan", "decimals": 0}
+            big number in a glowing arc gauge (generic counter for any topic)
 Any scene: "kicker" (small caps label), "head" (big headline; words wrapped in *stars* are amber).
 pip install pycairo
 """
@@ -411,8 +414,84 @@ def sc_cta(c, p, t, dur):
         text(c, "SUBSCRIBE", 0, 18, 46, (1, 1, 1), 1.0, spacing=2)
         c.restore()
 
+def sc_furnace(c, p, t, dur):
+    """Steel furnace. phase: 'coal' (grey CO2 smoke), 'swap' (coal -> hydrogen mid-scene), 'h2' (cyan, water vapour)."""
+    ph = p.get("phase", "swap")
+    m = {"coal": 0.0, "h2": 1.0}.get(ph, ease((t - dur * 0.35) / 0.9))
+    cx, base = W / 2, 1180
+    # shaft (trapezoid tower) with heat gradient
+    g = cairo.LinearGradient(cx - 200, 0, cx + 200, 0)
+    g.add_color_stop_rgb(0, 0.12, 0.14, 0.2); g.add_color_stop_rgb(0.5, 0.3, 0.33, 0.42); g.add_color_stop_rgb(1, 0.1, 0.12, 0.18)
+    c.set_source(g)
+    c.move_to(cx - 210, base); c.line_to(cx - 130, 640); c.line_to(cx + 130, 640); c.line_to(cx + 210, base); c.close_path(); c.fill()
+    c.set_source_rgb(0.2, 0.22, 0.3); c.rectangle(cx - 60, 470, 120, 175); c.fill()      # chimney
+    for k in range(5):                                                                   # rivet bands
+        y = 700 + k * 95
+        c.set_source_rgba(1, 1, 1, 0.08); c.set_line_width(4)
+        c.move_to(cx - 140 - k * 15, y); c.line_to(cx + 140 + k * 15, y); c.stroke()
+    # molten core window
+    hot = (1.0, 0.45 + 0.25 * m, 0.1 + 0.1 * m)
+    glow(c, cx, 1000, 190 + 12 * math.sin(t * 6), hot, 0.75)
+    c.set_source_rgba(1, 0.85, 0.45, 0.95); rounded(c, cx - 70, 950, 140, 100, 20); c.fill()
+    # molten steel pour + ladle
+    pour = 0.5 + 0.5 * math.sin(t * 8)
+    c.set_source_rgba(1, 0.6, 0.15, 0.9); c.set_line_width(14 + 4 * pour)
+    c.move_to(cx + 70, 1050); c.curve_to(cx + 170, 1070, cx + 230, 1110, cx + 250, 1190); c.stroke()
+    glow(c, cx + 270, 1210, 90, (1, 0.5, 0.1), 0.6)
+    c.set_source_rgb(0.25, 0.27, 0.34); c.move_to(cx + 180, 1190); c.line_to(cx + 360, 1190)
+    c.line_to(cx + 330, 1260); c.line_to(cx + 210, 1260); c.close_path(); c.fill()
+    # exhaust: smoke (coal) crossfades into vapour + droplets (hydrogen)
+    for i in range(26):
+        u = (i / 26 + t * 0.22) % 1
+        x = cx + math.sin(u * 7 + i) * (20 + 140 * u) + 60 * u
+        y = 460 - u * 330
+        r = 30 + 90 * u
+        if m < 1:
+            c.set_source_rgba(0.42, 0.42, 0.45, 0.55 * (1 - u) * (1 - m)); c.arc(x, y, r, 0, 6.283); c.fill()
+        if m > 0:
+            glow(c, x, y, r * 0.8, CYAN, 0.55 * (1 - u) * m)
+    # input label (left) and output label (right)
+    a = ease(t / 0.4)
+    lab_in = "COAL" if m < 0.5 else "HYDROGEN"
+    lab_out = "CO₂" if m < 0.5 else "WATER"
+    col = STEEL if m < 0.5 else CYAN
+    flick = abs(m - 0.5) * 2 if 0 < m < 1 else 1
+    text(c, "IN", 150, 820, 30, MUTED, a, spacing=3)
+    text(c, lab_in, 150, 880, 52, col, a * flick)
+    text(c, "OUT", W - 150, 300, 30, MUTED, a, spacing=3)
+    text(c, lab_out, W - 150, 360, 60, (0.75, 0.75, 0.78) if m < 0.5 else CYAN, a * flick)
+    if p.get("kicker"): kicker(c, p["kicker"], 250, t)
+    if p.get("head"): headline(c, p["head"], 1320 if p.get("head_low") else 1320, t, 88)
+
+def sc_gauge(c, p, t, dur):
+    """Big kinetic number inside a glowing arc gauge. value, unit, label, sub, max (default 100), col ('amber'|'cyan'|'pink')."""
+    col = {"cyan": CYAN, "pink": PINK, "amber": AMBER}.get(p.get("col", "amber"), AMBER)
+    cx, cy, R = W / 2, 860, 330
+    frac = clamp(p["value"] / p.get("max", 100)) * ease(t / 1.4)
+    c.set_line_width(46); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_source_rgba(1, 1, 1, 0.08); c.arc(cx, cy, R, math.pi * 0.75, math.pi * 2.25); c.stroke()
+    a0, a1 = math.pi * 0.75, math.pi * 0.75 + math.pi * 1.5 * frac
+    if frac > 0.002:
+        for w_, al in ((90, 0.12), (66, 0.25), (46, 1.0)):
+            c.set_line_width(w_); c.set_source_rgba(*col, al); c.arc(cx, cy, R, a0, a1); c.stroke()
+        glow(c, cx + R * math.cos(a1), cy + R * math.sin(a1), 70, col, 0.9)
+    c.set_line_cap(cairo.LINE_CAP_BUTT)
+    for k in range(13):                                          # ticks
+        ang = math.pi * 0.75 + math.pi * 1.5 * k / 12
+        c.set_source_rgba(1, 1, 1, 0.25); c.set_line_width(4)
+        c.move_to(cx + (R - 70) * math.cos(ang), cy + (R - 70) * math.sin(ang))
+        c.line_to(cx + (R - 50) * math.cos(ang), cy + (R - 50) * math.sin(ang)); c.stroke()
+    v = count(p["value"], t, 1.4)
+    s = (p.get("prefix", "") + (f"{v:,.{p.get('decimals', 0)}f}"))
+    text(c, s, cx, cy + 50, 190 if len(s) < 4 else 150, WHITE, ease(t / 0.3))
+    text(c, p.get("unit", ""), cx, cy + 140, 60, col, ease(t / 0.3))
+    if p.get("label"): kicker(c, p["label"], 300, t)
+    if p.get("sub"):
+        a = ease((t - 1.2) / 0.5)
+        text(c, p["sub"], W / 2, 1290, 52, WHITE, a)
+
 SCENES = dict(sun=sc_sun, torus=sc_torus, flow=sc_flow, scale=sc_scale, timeline=sc_timeline,
-              earth=sc_earth, cta=sc_cta)
+              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge)
 
 def frame(sc, t, dur, g, total):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
