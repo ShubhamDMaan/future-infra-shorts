@@ -435,6 +435,13 @@ def main():
     lens = [dd + PAD for dd in durs]
     total = sum(lens)
     work = os.path.join(ep, "build"); os.makedirs(work, exist_ok=True)
+    if scenes[0].get("style") == "cinema":
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cinema
+        logo = sys.argv[sys.argv.index("--logo") + 1] if "--logo" in sys.argv else None
+        cinema.run(ep, scenes, lens, only_frames, logo, ff_scene,
+                   lambda parts, lens_, total_: finish(ep, work, parts, lens_, total_))
+        return
     if scenes[0].get("style") == "sketch":
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import doodle

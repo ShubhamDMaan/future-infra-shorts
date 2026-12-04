@@ -1,0 +1,85 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "sun",
+  "say": "The world is building a star, inside a machine in France.",
+  "cap": "The world is building a star, inside a machine in France.",
+  "kicker": "ITER · Cadarache, France",
+  "head": "A *star*, built on Earth"
+ },
+ {
+  "scene": "plasma",
+  "type": "torus",
+  "say": "Inside this ring, gas will be heated to a hundred and fifty million degrees. Ten times hotter than the core of the Sun.",
+  "cap": "Inside this ring, gas will be heated to 150 million degrees. 10x hotter than the core of the Sun.",
+  "value": 150000000,
+  "unit": "°C",
+  "label": "Plasma temperature",
+  "sub": "10x the Sun's core"
+ },
+ {
+  "scene": "gain",
+  "type": "flow",
+  "say": "The goal: put in fifty megawatts of heat, and get five hundred megawatts of fusion power out.",
+  "cap": "The goal: put in 50 MW of heat, get 500 MW of fusion power out.",
+  "kicker": "The goal",
+  "head": "Ten times *more* out than in",
+  "left": {
+   "value": 50,
+   "label": "MW in"
+  },
+  "right": {
+   "value": 500,
+   "label": "MW out"
+  }
+ },
+ {
+  "scene": "india",
+  "type": "scale",
+  "say": "And the giant steel flask around it all? Built in India, by L and T, in Gujarat.",
+  "cap": "And the giant steel flask around it all? Built in India, by L&T, in Gujarat.",
+  "kicker": "The cryostat",
+  "head": "The biggest steel *vacuum* *vessel* ever built",
+  "measure": "~29 m",
+  "tag": "Made in India · L&T, Hazira",
+  "flag": "india"
+ },
+ {
+  "scene": "when",
+  "type": "timeline",
+  "say": "India joined in two thousand six. Real fusion fuel is planned for twenty thirty-nine.",
+  "cap": "India joined in 2006. Real fusion fuel is planned for 2039.",
+  "kicker": "The road",
+  "head": "A *30-year* bet",
+  "items": [
+   {
+    "year": "2006",
+    "label": "India|joins"
+   },
+   {
+    "year": "2034",
+    "label": "First|operations"
+   },
+   {
+    "year": "2039",
+    "label": "Full fusion|fuel (D-T)"
+   }
+  ],
+  "hi": 2
+ },
+ {
+  "scene": "idea",
+  "type": "earth",
+  "say": "The future idea: fuel from seawater, and power with no smoke. We stop burning things, and start making stars.",
+  "cap": "The future idea: fuel from seawater, power with no smoke. We stop burning things and start making stars.",
+  "kicker": "The big idea",
+  "head": "From burning fire to *making* *stars*"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]
