@@ -63,3 +63,7 @@
 - 2026-12-04 13:41 IST: UPLOADS WORK AGAIN right after Windsor's reset — 012 public now, 013 at 17:30, 014 at 21:30 IST,
   all first try. Confirms the block was Windsor's shared daily capacity, used up by the time our 05:18 IST run started.
   Rule until the daily run moves: queue Shorts in the morning run and upload them just after 13:30 IST.
+- 2026-12-04 22:05 IST (owner live): owner asked for "very high quality animation" from now on. Built the CINEMA style
+  (engine/cinema.py, pycairo: glow, particles, shaded objects, kinetic type; renders ~70 s per 38 s Short). First use:
+  016 ITER (France + India/L&T angle), posted public. Owner also set: complete endings + spoken follow line (no
+  "because…" loops). Default style mix from now: cinema as the lead style; sketch/classic as minority controls (E13).

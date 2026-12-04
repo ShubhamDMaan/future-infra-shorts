@@ -14,3 +14,5 @@
 - 2026-12-04 · 012-medog-mega-dam · 13:41 IST (public on upload) · sketch · paper · am_fenrir · tension/geopolitics + loop · E14-recipe:v2 · https://www.youtube.com/watch?v=tXK9tTE93K0
 - 2026-12-04 · 013-shinku-la-tunnel · 17:30 IST · sketch · paper · af_heart · problem→solution + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=pFDskH227T4
 - 2026-12-04 · 014-snowy-2-water-battery · 21:30 IST · classic · navy · am_michael · cost tension + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=evSlyEpLF1M
+- 2026-12-04 · 015-chuo-maglev-river · owner uploads manually · sketch · paper · bm_george · tension + follow ending · manual · (owner)
+- 2026-12-04 · 016-iter-star-in-a-box · 22:05 IST (public on upload) · cinema (NEW STYLE) · space · am_fenrir · imagine/future idea + follow ending · E13-style:cinema · https://www.youtube.com/watch?v=BG0ugLSsG9U
