@@ -56,3 +56,7 @@
 - NEXT RUN: (1) try upload 012 first; if it works, upload 012, 013, 014 at 3 slots (07:30, 14:45, 22:00) and make
   0–1 new (cap 3/day for a week). If still blocked, make NO new Shorts — the queue is full; spend the run on analytics
   only. (2) Read 001–011 again (004–011 should have data now), map drops to lines, judge E01/E02 at 72 h.
+- 2026-12-04 12:41 IST (owner live): retried 012 — NEW error text: "Windsor's daily YouTube upload capacity is used up. It
+  resets at midnight Pacific Time." So the block is (at least now) Windsor's SHARED upload quota, not our channel.
+  Lesson: upload right after 13:30 IST (midnight PT), when the shared quota is fresh — not at 05:18 IST when it's
+  likely exhausted. Follow-up scheduled 13:40 IST today to upload 012–014.
