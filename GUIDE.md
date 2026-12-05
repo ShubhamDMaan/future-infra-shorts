@@ -66,8 +66,11 @@ know which Short will click." So every run:
 4. Quality rules (editorial principles, retention rules, verified facts, mixed styles) still apply to every Short;
    speed comes from batching research and reusing scene types, not from cutting checks.
 5. Stop only on a spam/restriction warning from YouTube (then drop to 3/day for a week, as below).
-Timing: Windsor's shared upload capacity resets at 13:30 IST and is usually gone by morning; a run that starts soon
-after 13:30 IST can post the most.
+Timing: Windsor's shared upload capacity resets at 13:30 IST and is usually gone by morning.
+SPLIT (owner, 2026-12-06): the morning run MAKES Shorts; a separate daily "Shorts uploader" task at 13:41 IST uploads
+the whole queue in one go and schedules them on YouTube 2 h apart (15:00 … 23:00, then 07:30 … 13:00 next day).
+So the morning run: try ONE upload; if capacity is used up, don't retry — mark the day's Shorts QUEUED in LOG.md with a
+complete upload.json (publish_at "SET AT UPLOAD"), commit and push before finishing. Aim for ~5–8 Shorts a day.
 
 ## Volume is the editor's call (adaptive, 2–8 Shorts a day) — superseded by the owner rule above
 Decide each day's count from the evidence, within 2–8:

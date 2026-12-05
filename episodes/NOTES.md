@@ -99,3 +99,4 @@
   upload capacity is used up" — so capacity is gone for the whole PT day well before our run. Tried to move the daily
   run to 13:42 IST; editing the scheduled task was not permitted from the session — owner must change the time in the
   app. Queue: 017, 018, 019 (upload first, next window).
+- 2026-12-06 01:50 IST (owner live): created the daily 'Shorts uploader' scheduled task at 13:41 IST — uploads every QUEUED Short just after Windsor's reset and schedules them 2 h apart. Morning run now only makes + queues Shorts.
