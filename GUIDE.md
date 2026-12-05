@@ -55,7 +55,21 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 - Audience: global and Indian (engineers, planners, students, founders, policymakers, curious people).
 - Quality beats volume: if a Short isn't genuinely good, don't post it.
 
-## Volume is the editor's call (adaptive, 2–8 Shorts a day)
+## OWNER RULE 2026-12-06 — MAXIMUM VOLUME (overrides the adaptive rules and any "cap 3/day" note below)
+The owner wants volume: "post however many the API allows, every day, till we reach the limiting point — we never
+know which Short will click." So every run:
+1. Upload EVERY queued Short first (LOG lines marked QUEUED; metadata in episodes/NNN/upload.json).
+2. Then keep making new Shorts and uploading each one as soon as it is rendered, until Windsor/YouTube returns an
+   upload-limit error or the run nears the Claude usage limit. Aim for 8+ when uploads work. No 3/day cap.
+3. If uploads are blocked ("Windsor's daily YouTube upload capacity is used up"), still make a full day of Shorts
+   (~4–6) and queue them, so the next window with upload capacity can post a big batch. Never stop posting days.
+4. Quality rules (editorial principles, retention rules, verified facts, mixed styles) still apply to every Short;
+   speed comes from batching research and reusing scene types, not from cutting checks.
+5. Stop only on a spam/restriction warning from YouTube (then drop to 3/day for a week, as below).
+Timing: Windsor's shared upload capacity resets at 13:30 IST and is usually gone by morning; a run that starts soon
+after 13:30 IST can post the most.
+
+## Volume is the editor's call (adaptive, 2–8 Shorts a day) — superseded by the owner rule above
 Decide each day's count from the evidence, within 2–8:
 - Go UP by 1–2 when the last 3 days' Shorts held quality (avg_view_pct and ret_hook at or above channel average,
   no rushed scripts) AND the previous run finished comfortably with no usage-limit stop.

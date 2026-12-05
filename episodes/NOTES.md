@@ -94,3 +94,8 @@
 - NEXT RUN: (1) upload queue first: 017, 018, 019 (then today's), slots spread to 22:00 or public-now if past.
   (2) If the queue can't upload, make NO new Shorts (queue is a full day). (3) Re-title 001/006/007. (4) Read
   012–014 and 016 (first v2 and cinema data). (5) Follow up 003's winning pattern (question hook + problem→solution).
+- 2026-12-06 01:45 IST (owner live): owner wants MAXIMUM VOLUME — "post however many the API allows, every day". The
+  3/day cap is lifted (GUIDE.md "OWNER RULE 2026-12-06"). Retried 017 at 01:45 IST: still "Windsor's daily YouTube
+  upload capacity is used up" — so capacity is gone for the whole PT day well before our run. Tried to move the daily
+  run to 13:42 IST; editing the scheduled task was not permitted from the session — owner must change the time in the
+  app. Queue: 017, 018, 019 (upload first, next window).
