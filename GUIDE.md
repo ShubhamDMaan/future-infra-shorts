@@ -30,7 +30,11 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 11. Queued Shorts keep their metadata in episodes/NNN/upload.json so a later run can upload without rewriting.
 
 ## Metadata checklist for every upload (added 2026-12-04)
-- Title: < 50 chars before " #Shorts", curiosity gap, the searchable name or place in it where natural.
+- Title: < 50 chars of hook, curiosity gap, the searchable name or place in it where natural, THEN 2 hashtags + #Shorts:
+  "<hook> #<Country> #<Topic> #Shorts" (e.g. "India is pouring one river into another #India #RiverLinking #Shorts").
+  OWNER RULE (2026-12-06): a title must NEVER carry only #Shorts. Reason: when a title has any hashtag, YouTube
+  HIDES the description hashtags above the title, so a title ending in just " #Shorts" makes viewers see only
+  #Shorts. Keep the whole title under 100 characters.
 - Description line 1: "<searchable name> explained: …" — the words people actually type (project, place, "world's biggest…").
 - Indian topics: a Hindi (Devanagari) line with the project/place name, plus 1 Hindi tag.
 - A 💬 comment question (opinion, not quiz), then sources, then the 🔔 subscribe line
@@ -38,7 +42,7 @@ dark gradient — a "voice over text" template that loses swipers in the first s
 - Hashtags (OWNER RULE, 2026-12-04): the description's LAST line is 5–7 hashtags: FIRST the country/place
   the Short is about (#Australia, #India, #China, #Norway…; two if two countries matter), then 3–4 specific to the
   content (#PumpedHydro #EnergyStorage #Ladakh #Tunnel…), then #FutureInfrastructure, and ALWAYS #Shorts LAST.
-  Never only #Shorts. The first three show above the title, so the country tag leads. Never more than ~8 total.
+  Never only #Shorts. (Description hashtags still help search, but viewers see the TITLE hashtags, see Title rule.) Never more than ~8 total.
 - Tags (~12–15): 3–4 search phrases ("world's longest…", "<project> <place>"), project names, Hindi tag for India,
   then: megaprojects, engineering, infrastructure, future infrastructure, shorts (+ India).
 - category_id "28". Note: hashtags and tags mainly help search and topic matching; the Shorts feed is driven by
@@ -194,7 +198,7 @@ Check: duration 25–58 s, text inside the frame, nothing overlapping.
 Commit `episodes/NNN-slug/lines.json` and `videos/NNN-slug.mp4` (not audio/build/model files), push to `main`.
 Then Windsor `execute_action` connector `youtube`, account `143070`, action `upload_video`:
 - `video_url`: `https://raw.githubusercontent.com/ShubhamDMaan/future-infra-shorts/main/videos/NNN-slug.mp4`
-- `title`: hooky, under 70 chars, ends with ` #Shorts`
+- `title`: hooky hook (<50 chars) + ` #<Country> #<Topic> #Shorts` — never only #Shorts; under 100 chars total
 - `description`: 2–3 sentence summary with the key facts, then the 🔔 subscribe line from the metadata checklist, then the hashtags
 - `tags`, `category_id` "28", `made_for_kids` false, `privacy_status` "private", `publish_at` slot time (see step 0)
 Append a line per Short to `episodes/LOG.md`: date, NNN-slug, slot time, theme, voice, format, YouTube URL. Commit and push.

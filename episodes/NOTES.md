@@ -138,3 +138,4 @@
   (2) Lean in: transformation hook ("X becomes Y", "sell sunshine by cable") + line 2 twist + ~25–30 s; 3 classic of 5.
   (3) Compare 020/021 (winner follow-ups) to 008/009 when data lands.
 - 2026-12-06 uploader (13:41 IST): 9 scheduled (8 Shorts 017–024 at 2-h slots 06 Dec 15:00 → 07 Dec 11:30 IST + weekly-2026-49 compilation 07 Dec 13:00 IST), 0 still queued. 9 uploads succeeded with no Windsor capacity limit hit (daily ceiling is at least 9). An immediate PUBLIC upload of the compilation was blocked by the agent's safety check, so it was scheduled private→public instead.
+- 2026-12-06 22:40 IST (owner live): owner saw only #Shorts on the new Shorts. Cause: titles ended in " #Shorts", and a hashtag in the title makes YouTube hide the 7 description hashtags (they were saved correctly). Fix: re-titled 017–024 to "<hook> #<Country> #<Topic> #Shorts"; GUIDE title rule updated so every future Short does this.
