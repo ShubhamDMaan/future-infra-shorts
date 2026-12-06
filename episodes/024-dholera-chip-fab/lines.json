@@ -1,0 +1,70 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India buys almost all its chips from abroad. A field in Gujarat is meant to change that.",
+  "cap": "India buys almost all its chips from abroad. A field in Gujarat is meant to change that.",
+  "kicker": "Dholera, Gujarat",
+  "text": "India's own chips",
+  "accent_line": 1,
+  "size": 120,
+  "icon": "factory",
+  "mood": "wow"
+ },
+ {
+  "scene": "slip",
+  "type": "versus",
+  "say": "But the date just slipped. First chips were due by the end of twenty twenty-six. Now, mid twenty twenty-eight.",
+  "cap": "But the date just slipped. First chips were due by end-2026. Now: mid-2028.",
+  "left": {
+   "icon": "factory",
+   "label": "Plan: end-2026"
+  },
+  "right": {
+   "icon": "factory",
+   "label": "Now: mid-2028"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "bet",
+  "type": "counter",
+  "say": "The bet: about ninety-one thousand crore rupees, built by Tata with Taiwan's PSMC.",
+  "cap": "The bet: about Rs 91,000 crore, built by Tata with Taiwan's PSMC.",
+  "value": 91000,
+  "unit": "Rs cr",
+  "label": "Tata's Dholera fab",
+  "sub": "about $11 billion",
+  "icon": "factory",
+  "mood": "talk"
+ },
+ {
+  "scene": "scale",
+  "type": "counter",
+  "say": "At full speed, up to fifty thousand silicon wafers a month, each one cut into many chips.",
+  "cap": "At full speed: up to 50,000 silicon wafers a month, each cut into many chips.",
+  "value": 50000,
+  "unit": "/mo",
+  "label": "wafers, at full capacity",
+  "icon": "satellite",
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: a country that makes the brains of its own cars, phones and satellites. It starts on older ninety nanometre chips. Every chip nation started there.",
+  "cap": "The future idea: a country that makes the brains of its own cars, phones and satellites. It starts on older 90 nm chips. Every chip nation started there.",
+  "kicker": "The big idea",
+  "text": "Made-in-India brains",
+  "accent_line": 1,
+  "size": 112,
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

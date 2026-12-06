@@ -1,0 +1,65 @@
+[
+ {
+  "scene": "hook",
+  "theme": "graphite",
+  "type": "counter",
+  "say": "Britain was offered Sahara sunshine, down a cable about four thousand kilometres long.",
+  "cap": "Britain was offered Sahara sunshine, down a cable about 4,000 km long.",
+  "value": 4000,
+  "unit": "km",
+  "label": "Morocco to UK, undersea",
+  "sub": "Xlinks, about 2,500 miles",
+  "bar": true
+ },
+ {
+  "scene": "no",
+  "type": "title",
+  "say": "Britain said no. And a twenty-five billion pound plan got stuck.",
+  "cap": "Britain said no. And a £25 billion plan got stuck.",
+  "kicker": "The twist",
+  "text": "Britain said no",
+  "accent_line": 1,
+  "size": 124,
+  "sub": "blocked by the UK energy secretary, 2025"
+ },
+ {
+  "scene": "share",
+  "type": "counter",
+  "say": "It promised up to eight percent of Britain's electricity, from Moroccan sun and wind.",
+  "cap": "It promised up to 8% of Britain's electricity, from Moroccan sun and wind.",
+  "value": 8,
+  "unit": "%",
+  "label": "of UK power, claimed",
+  "sub": "solar + wind + batteries in Morocco"
+ },
+ {
+  "scene": "now",
+  "type": "shift",
+  "say": "Now its cable factory in Scotland is on hold, and the backers may look to Germany instead.",
+  "cap": "Now its cable factory in Scotland is on hold, and the backers may look to Germany instead.",
+  "before": {
+   "when": "The plan",
+   "what": "Morocco to UK"
+  },
+  "after": {
+   "when": "Now",
+   "what": "Germany?"
+  }
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea is still alive: deserts as power stations for cold, cloudy countries. The real question is who trusts a cable that long.",
+  "cap": "The future idea is still alive: deserts as power stations for cold, cloudy countries. The real question: who trusts a cable that long?",
+  "kicker": "The big idea",
+  "text": "Deserts that power nations",
+  "accent_line": 1,
+  "size": 104
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

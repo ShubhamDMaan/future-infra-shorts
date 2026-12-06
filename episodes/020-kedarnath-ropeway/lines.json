@@ -1,0 +1,65 @@
+[
+ {
+  "scene": "hook",
+  "theme": "rust",
+  "type": "counter",
+  "say": "A nine-hour climb to Kedarnath is about to take thirty-six minutes.",
+  "cap": "A 9-hour climb to Kedarnath is about to take 36 minutes.",
+  "value": 36,
+  "unit": "min",
+  "label": "Sonprayag to Kedarnath",
+  "sub": "today: 8 to 9 hours uphill",
+  "bar": true
+ },
+ {
+  "scene": "twist",
+  "type": "title",
+  "say": "No road can do it. So India is stringing a cable car up the Himalaya.",
+  "cap": "No road can do it. So India is stringing a cable car up the Himalaya.",
+  "kicker": "The twist",
+  "text": "A cable car to the temple",
+  "accent_line": 1,
+  "size": 108,
+  "sub": "12.9 km ropeway, approved March 2025"
+ },
+ {
+  "scene": "shift",
+  "type": "shift",
+  "say": "Today: a sixteen kilometre trek on foot, pony or palanquin. Tomorrow: a gondola gliding above it.",
+  "cap": "Today: a 16 km trek on foot, pony or palanquin. Tomorrow: a gondola gliding above it.",
+  "before": {
+   "when": "Today",
+   "what": "8-9 h on foot"
+  },
+  "after": {
+   "when": "Ropeway",
+   "what": "~36 min"
+  }
+ },
+ {
+  "scene": "people",
+  "type": "counter",
+  "say": "Up to eighteen thousand people a day, for a shrine that draws about twenty lakh pilgrims a season.",
+  "cap": "Up to 18,000 people a day, for a shrine that draws ~20 lakh pilgrims a season.",
+  "value": 18000,
+  "unit": "/day",
+  "label": "Ropeway capacity",
+  "sub": "about Rs 4,081 crore, built as a PPP"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: a holy mountain that the old and the sick can reach as easily as the young, if the fragile Himalaya can carry it.",
+  "cap": "The future idea: a holy mountain the old and the sick can reach as easily as the young, if the fragile Himalaya can carry it.",
+  "kicker": "The big idea",
+  "text": "The mountain, for everyone",
+  "accent_line": 1,
+  "size": 104
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

@@ -13,6 +13,8 @@ Scene types (plus the usual say/cap):
   furnace:  {"phase": "coal"|"swap"|"h2", "head": "...", "kicker": "..."}  steel furnace; smoke vs hydrogen vapour
   gauge:    {"value": 95, "max": 100, "unit": "%", "label": "...", "sub": "...", "col": "cyan", "decimals": 0}
             big number in a glowing arc gauge (generic counter for any topic)
+  drill:    {"phase": "drill"|"loop", "head": "...", "kicker": "...", "depth": "label"}  geothermal cross-section:
+            well drills down and sideways through hot rock; "loop" shows water in, steam up, turbine spinning
 Any scene: "kicker" (small caps label), "head" (big headline; words wrapped in *stars* are amber).
 pip install pycairo
 """
@@ -490,8 +492,86 @@ def sc_gauge(c, p, t, dur):
         a = ease((t - 1.2) / 0.5)
         text(c, p["sub"], W / 2, 1290, 52, WHITE, a)
 
+def sc_drill(c, p, t, dur):
+    """Geothermal cross-section: strata, a well that drills down then turns sideways through glowing hot rock,
+    cold water pumped in (cyan) and steam rising back (white/amber) to a surface turbine.
+    p: head, kicker, depth ("~2.5 km" label, optional), phase "drill" (animate drilling) | "loop" (show flow)."""
+    loop = p.get("phase", "drill") == "loop"
+    top, bot = 760, 1560
+    layers = [(0.20, 0.17, 0.14), (0.26, 0.20, 0.15), (0.31, 0.21, 0.14), (0.42, 0.18, 0.10), (0.62, 0.20, 0.06)]
+    lh = (bot - top) / len(layers)
+    for i, col in enumerate(layers):
+        y = top + i * lh
+        c.set_source_rgb(*col); c.move_to(0, y)
+        for x in range(0, W + 60, 60):
+            c.line_to(x, y + 10 * math.sin(x / 140 + i * 1.7))
+        c.line_to(W, H); c.line_to(0, H); c.close_path(); c.fill()
+    heat = 0.6 + 0.4 * math.sin(t * 2.4)
+    glow(c, W / 2, bot - 60, 420, (1.0, 0.35, 0.05), 0.45 * heat)
+    for k in range(18):                                          # heat shimmer specks in hot rock
+        u = (k * 0.37 + t * 0.15) % 1
+        glow(c, 80 + (k * 97) % (W - 160), bot - 30 - u * 220, 10, AMBER, 0.6 * (1 - u))
+    c.set_source_rgb(0.12, 0.2, 0.12); c.rectangle(0, top - 14, W, 16); c.fill()      # grass line
+    # surface plant: turbine hall + rig
+    c.set_source_rgb(0.75, 0.78, 0.85); rounded(c, 120, top - 120, 220, 110, 10); c.fill()
+    c.set_source_rgb(0.2, 0.22, 0.3); c.arc(230, top - 66, 34, 0, 6.283); c.fill()
+    c.save(); c.translate(230, top - 66); c.rotate(t * (6 if loop else 2))
+    c.set_source_rgb(0.9, 0.92, 1); c.set_line_width(6)
+    for k in range(4):
+        c.move_to(0, 0); c.line_to(30 * math.cos(k * 1.57), 30 * math.sin(k * 1.57)); c.stroke()
+    c.restore()
+    rx = 760
+    c.set_source_rgb(0.85, 0.6, 0.2); c.set_line_width(7)
+    c.move_to(rx - 50, top - 10); c.line_to(rx, top - 230); c.line_to(rx + 50, top - 10); c.stroke()
+    c.move_to(rx - 30, top - 90); c.line_to(rx + 30, top - 90); c.stroke()
+    # well path: down from rig, curve, horizontal through hot rock toward the left, back up near the plant
+    path = [(rx, top)] + [(rx, top + 600 * u) for u in (0.5, 1.0)]
+    turn_y = top + 600
+    horiz = [(rx - 40 - 380 * u, turn_y + 40 * math.sin(u * 3.14)) for u in (0.25, 0.5, 0.75, 1.0)]
+    pts = path + horiz
+    prog = 1.0 if loop else ease(t / (dur * 0.7))
+    segs = len(pts) - 1
+    c.set_line_width(14); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_source_rgba(0.85, 0.88, 0.95, 0.95)
+    c.move_to(*pts[0]); last = pts[0]
+    for i in range(segs):
+        f = clamp(prog * segs - i)
+        if f <= 0: break
+        x = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f; y = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f
+        c.line_to(x, y); last = (x, y)
+    c.stroke()
+    glow(c, last[0], last[1], 60, AMBER, 0.9)
+    if not loop:
+        c.set_source_rgb(1, 0.85, 0.4); c.arc(last[0], last[1], 12 + 3 * math.sin(t * 30), 0, 6.283); c.fill()
+    else:
+        # producer well back up to the turbine
+        c.set_source_rgba(1.0, 0.7, 0.3, 0.9); c.set_line_width(14)
+        c.move_to(pts[-1][0], pts[-1][1]); c.curve_to(300, turn_y - 40, 240, top + 200, 240, top); c.stroke()
+        for i in range(16):                                      # cold water down (cyan)
+            u = (i / 16 + t * 0.35) % 1
+            k = u * segs; j = min(int(k), segs - 1); f = k - j
+            x = pts[j][0] + (pts[j + 1][0] - pts[j][0]) * f; y = pts[j][1] + (pts[j + 1][1] - pts[j][1]) * f
+            glow(c, x, y, 18, CYAN, 0.9)
+        for i in range(16):                                      # steam up (amber->white)
+            u = (i / 16 + t * 0.45) % 1
+            x0, y0 = pts[-1]
+            bx = (1 - u) ** 3 * x0 + 3 * (1 - u) ** 2 * u * 300 + 3 * (1 - u) * u * u * 240 + u ** 3 * 240
+            by = (1 - u) ** 3 * y0 + 3 * (1 - u) ** 2 * u * (turn_y - 40) + 3 * (1 - u) * u * u * (top + 200) + u ** 3 * top
+            glow(c, bx, by, 20, AMBER if u < 0.6 else WHITE, 0.9)
+        for i in range(10):                                      # steam plume over the plant
+            u = (i / 10 + t * 0.3) % 1
+            glow(c, 230 + math.sin(u * 6 + i) * 40, top - 140 - u * 260, 30 + 50 * u, WHITE, 0.35 * (1 - u))
+        text(c, "WATER IN", rx + 120, top + 120, 34, CYAN, 1.0, spacing=2)
+        text(c, "STEAM UP", 470, top + 300, 34, AMBER, 1.0, spacing=2)
+    if p.get("depth"):
+        a = ease((t - 0.8) / 0.5)
+        text(c, p["depth"], W - 150, turn_y + 10, 50, AMBER, a)
+    text(c, "HOT ROCK", 560, turn_y - 60, 40, (1, 0.8, 0.5), 0.9, spacing=4)
+    if p.get("kicker"): kicker(c, p["kicker"], 250, t)
+    headline(c, p.get("head", ""), 420, t, 92)
+
 SCENES = dict(sun=sc_sun, torus=sc_torus, flow=sc_flow, scale=sc_scale, timeline=sc_timeline,
-              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge)
+              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge, drill=sc_drill)
 
 def frame(sc, t, dur, g, total):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)

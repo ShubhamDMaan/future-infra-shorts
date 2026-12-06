@@ -1,0 +1,69 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "drill",
+  "phase": "drill",
+  "say": "Oil drillers have found something new to drill for. Heat.",
+  "cap": "Oil drillers have found something new to drill for. Heat.",
+  "kicker": "Utah, USA",
+  "head": "Drilling for *heat*"
+ },
+ {
+  "scene": "works",
+  "type": "gauge",
+  "value": 33,
+  "max": 100,
+  "unit": "MW on the grid",
+  "col": "amber",
+  "say": "And it works. This autumn, Fervo's Cape Station in Utah started selling power from its first thirty-three megawatt block.",
+  "cap": "And it works. This autumn, Fervo's Cape Station in Utah started selling power from its first 33 MW block.",
+  "label": "Cape Station, block 1",
+  "sub": "commercial power, October 2026"
+ },
+ {
+  "scene": "how",
+  "type": "drill",
+  "phase": "loop",
+  "say": "The trick: drill down, turn sideways through hot rock, pump water in, and steam comes back up to spin turbines.",
+  "cap": "The trick: drill down, turn sideways through hot rock, pump water in, and steam comes back up to spin turbines.",
+  "kicker": "How it works",
+  "head": "Water in. *Steam* *out.*"
+ },
+ {
+  "scene": "next",
+  "type": "timeline",
+  "say": "About a hundred megawatts by January. Four hundred more planned for twenty twenty-eight.",
+  "cap": "About 100 MW by January. 400 MW more planned for 2028.",
+  "head": "Then it *scales*",
+  "items": [
+   {
+    "year": "2026",
+    "label": "33 MW|first block"
+   },
+   {
+    "year": "2027",
+    "label": "~100 MW|Phase I"
+   },
+   {
+    "year": "2028",
+    "label": "+400 MW|Phase II"
+   }
+  ],
+  "hi": 2
+ },
+ {
+  "scene": "idea",
+  "type": "earth",
+  "say": "The future idea: clean power that runs day and night, anywhere the rock is hot enough, not just near volcanoes.",
+  "cap": "The future idea: clean power that runs day and night, anywhere the rock is hot enough, not just near volcanoes.",
+  "kicker": "The big idea",
+  "head": "Power that *never* *sleeps*"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

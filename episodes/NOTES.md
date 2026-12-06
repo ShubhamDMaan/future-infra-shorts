@@ -100,3 +100,40 @@
   run to 13:42 IST; editing the scheduled task was not permitted from the session — owner must change the time in the
   app. Queue: 017, 018, 019 (upload first, next window).
 - 2026-12-06 01:50 IST (owner live): created the daily 'Shorts uploader' scheduled task at 13:41 IST — uploads every QUEUED Short just after Windsor's reset and schedules them 2 h apart. Morning run now only makes + queues Shorts.
+- 2026-12-06 (run 05:18 IST, Sun): ANALYTICS read (1 core call for all 16 ids, 1 traffic call, 2 retention curves) before
+  Windsor's YouTube quota ran out again (~05:30 IST; the channel-total read failed). Channel: ~1,714 views across all
+  Shorts (sum of per-video rows), FIRST 2 SUBSCRIBERS (both from 009 Sun Cable). Trial plan reads only 30 days back.
+  KEY FINDING 7 — THE FEED PICKED TWO WINNERS, both classic, both 12-03: 009 Sun Cable 966 views (935 from SHORTS feed,
+  +2 subs) and 008 Zojila 317 views (303 feed). Both hooks are a CONCRETE TRANSFORMATION in one sentence: "sell
+  Australian sunshine to Singapore by cable", "a 3-hour crossing becomes 15 minutes". Both short (25 s / ~30 s).
+  KEY FINDING 8 — line-2 rule confirmed a 3rd and 4th time: both curves hold ~100% through the hook, then lose ~30–35
+  points exactly at a spec line 2 ("Up to 20 GW … 42 GWh", "broke through a 13.15 km tunnel"). End retention 7–10% at
+  the old CTA card. If those two had a twist line 2 they would likely have scaled further.
+  E13 at 72 h: classic 008/009 (317/966 views) vs sketch 010/011 (36/9). Classic wins on views across 2 Shorts — but
+  confounded by hooks (both classic Shorts had the stronger transformation hooks). Provisional: lean classic for the
+  winning-hook pattern; keep sketch + cinema in the mix until 012–019 data lands.
+  Brenner (004) climbed to 173 views (58% avg, 17 s) — late feed test; still 20% engaged. 001–007: 7-day checkpoint on 12-09.
+  No rows yet for 012–014, 016 (Analytics lag ~48 h+): read them next run at 72 h.
+  RE-TITLE TESTS STILL NOT DONE (Windsor quota gone by 05:30 IST every morning). Apply in any session after 13:30 IST
+  (update_video_details, title only), then log here:
+    m4O4w7dpT4A 001 Rogfast → "Norway's road under the seabed #Shorts"
+    ---gU_sgVXI 006 Fehmarnbelt → "Germany to Denmark in 7 minutes, under the sea #Shorts"
+    FWBH223wIBs 007 BAS → "India's own space station: what changes? #Shorts"
+    nwQAvVX9z5c 011 PFBR → "India's reactor that makes more fuel than it burns #Shorts"
+  FOLLOW-UPS of the winners (within 3 days, as the guide asks): 020 Kedarnath ropeway (Zojila's time-shift pattern,
+  Indian) and 021 Xlinks Morocco–UK (Sun Cable's "desert sunshine by cable" pattern, with the twist "Britain said no").
+  Volume today: 5 made + Sunday compilation. Reason: owner max-volume rule (5–8/day); uploads blocked at 05:20 IST
+  ("Windsor's daily YouTube upload capacity is used up") so everything is QUEUED for the 13:41 IST uploader — queue is
+  now 017–024 (8 Shorts) + weekly-2026-49 compilation. 5 rather than 8 to keep this run inside Pro usage (2 controls on
+  the winning recipe, 3 style variants) and because 8 Shorts is already a full uploader batch.
+  Made 020 Kedarnath ropeway (classic rust, bm_george, 37 s, Indian), 021 Xlinks Sahara sunshine (classic graphite,
+  am_fenrir, 33 s), 022 Fervo hot rock (cinema, am_michael, 36 s — NEW cinema scene `drill`, geothermal cross-section
+  with water in / steam up), 023 Lynetteholm island (sketch, af_heart, 34 s, Mumbai angle), 024 Dholera chip fab
+  (sketch, bm_george, 42 s, Indian). Styles 2 classic / 1 cinema / 2 sketch. Indian 2/5 (+ Mumbai angle in 023).
+  Engine: classic counter and shift scenes now auto-shrink text to fit the frame (4,000 km / 18,000 / long shift labels
+  were clipping). Run used 6 web searches + 1 fetch agent, 5 renders in parallel, no usage warnings.
+  STRUCTURAL: analytics and re-titles need Windsor's YouTube quota, which is gone by our 05:18 IST run (resets 13:30 IST).
+  Owner: consider letting the 13:41 uploader also do the re-title queue above, or moving this run after 13:30 IST.
+- NEXT RUN: (1) analytics: 012–014, 016 at 72 h; 017+ at 24 h if the uploader posted them; 001–007 at 7 days (12-09).
+  (2) Lean in: transformation hook ("X becomes Y", "sell sunshine by cable") + line 2 twist + ~25–30 s; 3 classic of 5.
+  (3) Compare 020/021 (winner follow-ups) to 008/009 when data lands.

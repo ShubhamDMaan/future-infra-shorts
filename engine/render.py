@@ -182,11 +182,15 @@ def sc_counter(img, d, p, t, dur):
     s = (f"{v:,.{p.get('decimals', 0)}f}")
     if p.get("label"):
         text_c(d, (W / 2, 470), p["label"].upper(), font(44, 700), CYAN)
-    numf = font(260, 900)
     unit = p.get("unit", "")
-    nw = d.textlength(s, font=numf)
-    uf = font(110, 800)
-    uw = d.textlength(unit, font=uf) + (20 if unit else 0)
+    fs = 260                                   # auto-shrink so number + unit stay inside the frame
+    while True:
+        numf = font(fs, 900); uf = font(int(fs * 110 / 260), 800)
+        full = f"{p['value']:,.{p.get('decimals', 0)}f}"
+        nw = d.textlength(s, font=numf)
+        uw = d.textlength(unit, font=uf) + (20 if unit else 0)
+        if d.textlength(full, font=numf) + uw <= 940 or fs <= 140: break
+        fs -= 10
     x = (W - nw - uw) / 2
     d.text((x, 780), s, font=numf, fill=AMBER, anchor="lm")
     if unit:
@@ -283,13 +287,20 @@ def sc_shift(img, d, p, t, dur):
     k2 = ease((t - dur * 0.45) / 0.5)
     text_c(d, (W / 2, 470), a["when"].upper(), font(44, 700), mix(BG1, MUTED, k1))
     f1 = font(110, 900)
+    for fs in range(110, 60, -6):
+        f1 = font(fs, 900)
+        if d.textlength(a["what"].upper(), font=f1) <= 940: break
     text_c(d, (W / 2, 590), a["what"].upper(), f1, mix(BG1, WHITE, k1))
     if k2 > 0:
         lw = d.textlength(a["what"].upper(), font=f1)
         d.line([(W / 2 - lw / 2 * k2, 595), (W / 2 + lw / 2 * k2, 595)], fill=AMBER, width=12)
     d.polygon([(W / 2 - 40, 720), (W / 2 + 40, 720), (W / 2, 790)], fill=mix(BG1, CYAN, k2))
     text_c(d, (W / 2, 880), b["when"].upper(), font(60, 800), mix(BG1, CYAN, k2))
-    text_c(d, (W / 2 + (1 - k2) * 80, 1020), b["what"].upper(), font(130, 900), mix(BG1, AMBER, k2))
+    f2 = font(130, 900)
+    for fs in range(130, 60, -6):
+        f2 = font(fs, 900)
+        if d.textlength(b["what"].upper(), font=f2) <= 940: break
+    text_c(d, (W / 2 + (1 - k2) * 80, 1020), b["what"].upper(), f2, mix(BG1, AMBER, k2))
 
 def sc_cta(img, d, p, t, dur):
     k = ease(t / 0.5)

@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "Copenhagen is building new land in the sea, to stop the sea.",
+  "cap": "Copenhagen is building new land in the sea, to stop the sea.",
+  "kicker": "Copenhagen, Denmark",
+  "text": "Land against the sea",
+  "accent_line": 1,
+  "size": 120,
+  "icon": "city",
+  "mood": "wow"
+ },
+ {
+  "scene": "both",
+  "type": "versus",
+  "say": "So the island is a storm wall, and a neighbourhood: thirty-five thousand people will live on it.",
+  "cap": "So the island is a storm wall, and a neighbourhood: 35,000 people will live on it.",
+  "left": {
+   "icon": "drop",
+   "label": "Storm barrier"
+  },
+  "right": {
+   "icon": "city",
+   "label": "Home for 35,000"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "About two hundred and seventy-five hectares of new land, for about twenty billion Danish kroner.",
+  "cap": "About 275 hectares of new land, for about 20 billion Danish kroner.",
+  "value": 275,
+  "unit": "ha",
+  "label": "Lynetteholm",
+  "sub": "about DKK 20 billion",
+  "icon": "road",
+  "mood": "talk"
+ },
+ {
+  "scene": "catch",
+  "type": "title",
+  "say": "The catch: green groups warn it could change how water flows into the Baltic. The EU refused to stop it.",
+  "cap": "The catch: green groups warn it could change how water flows into the Baltic. The EU refused to stop it.",
+  "kicker": "The catch",
+  "text": "Who pays: the Baltic?",
+  "accent_line": 1,
+  "size": 112,
+  "icon": "drop",
+  "mood": "think"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "Mumbai joined seven islands with landfill to make room. Copenhagen is doing it to stay dry. Full move-in: twenty seventy.",
+  "cap": "Mumbai joined 7 islands with landfill to make room. Copenhagen is doing it to stay dry. Full move-in: 2070.",
+  "kicker": "The big idea",
+  "text": "Cities that grow into the sea",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "city",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

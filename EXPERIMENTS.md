@@ -56,10 +56,16 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 - (2026-12-05, from data) hook = a question or problem→solution tension (003 pattern) over a bare big number;
   complete ending + spoken follow line (owner rule). Searchable "<name> explained:" first line (search drove Khavda).
 
+- (2026-12-06, from data) the feed scaled the two Shorts whose hook is a CONCRETE TRANSFORMATION in one sentence
+  (009 "sell Australian sunshine to Singapore by cable" 966 views +2 subs; 008 "3 hours becomes 15 minutes" 317 views),
+  both ~25–30 s, both classic with a counter at frame 0. Both lost ~30 pts at a spec line 2 — the line-2 twist rule is
+  now the single biggest fix. Recipe: transformation hook + counter at frame 0 + twist line 2 + 25–32 s + follow line.
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
 | E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | 72 h: question avg_view_pct 72.6 / 58.4 vs number 31.5 / n.a.; engaged 59% / 40% vs 32% / 0%. Question wins by >10 pts on avg viewed across 2 Shorts (views small: 22/10 vs 105/1) | 2026-12-05: QUESTION / curiosity hook adopted (provisional, re-test at higher views) |
 | E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s; 017 45 s) | 6 | 72 h: 17 s Brenner only 9% engaged — short length doesn't rescue a weak hook; 007 dead (never tested) | no clear difference yet |
 | E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 3 queued | old-recipe baseline: engaged/views 26–29%, end retention 7–8% (001-dup, 002). v2 Shorts 012–014 not yet uploaded (YouTube upload block) | — |
-| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) vs cinema (016, 017) | 6 | 48 h: sketch 010 58% engaged vs classic 008 33%; 009/011 ~0 views; cinema no data yet | — |
+| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) vs cinema (016, 017, 022) | 7 | 72 h: classic 317 / 966 views vs sketch 36 / 9; avg viewed classic 52 / 46 vs sketch 34 / 70. Classic wins views >25% across 2 Shorts, but the classic pair also had the stronger hooks (confound). Cinema: no data yet | 2026-12-06: provisional — classic leads; re-judge with 012–019 (sketch/classic/cinema on recipe v2) |
+| E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals | 2 queued | — | — |

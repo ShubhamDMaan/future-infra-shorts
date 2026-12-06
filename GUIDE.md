@@ -104,7 +104,8 @@ Two styles exist; more should be added over time.
 - **cinema** (added 2026-12-04, owner asked for very high quality animation): full animated vector scenes in
   `engine/cinema.py` (pycairo: `pip install --break-system-packages pycairo`) — glowing light, particles, shaded 3D-ish
   objects, kinetic type. `"style": "cinema"` on line 1. Scene types: sun, torus, flow, scale, timeline, earth, cta
-  (see its docstring). Add new scene types per topic; this is the flagship style.
+  (see its docstring), plus furnace, gauge and drill (geothermal cross-section, added 2026-12-06). Add new scene types
+  per topic; this is the flagship style.
 - **sketch**: hand-drawn doodles on notebook paper, boiling ink lines, highlighter captions, and **Bolt** — the
   channel's mascot (teal body, orange hard hat) who talks in sync with the voice, points at the diagrams, waves at
   the end. Turn on with `"style": "sketch"` on line 1. Extra scene types: `icons` (1–3 doodles with labels) and
