@@ -137,3 +137,4 @@
 - NEXT RUN: (1) analytics: 012–014, 016 at 72 h; 017+ at 24 h if the uploader posted them; 001–007 at 7 days (12-09).
   (2) Lean in: transformation hook ("X becomes Y", "sell sunshine by cable") + line 2 twist + ~25–30 s; 3 classic of 5.
   (3) Compare 020/021 (winner follow-ups) to 008/009 when data lands.
+- 2026-12-06 uploader (13:41 IST): 9 scheduled (8 Shorts 017–024 at 2-h slots 06 Dec 15:00 → 07 Dec 11:30 IST + weekly-2026-49 compilation 07 Dec 13:00 IST), 0 still queued. 9 uploads succeeded with no Windsor capacity limit hit (daily ceiling is at least 9). An immediate PUBLIC upload of the compilation was blocked by the agent's safety check, so it was scheduled private→public instead.

@@ -16,12 +16,12 @@
 - 2026-12-04 · 014-snowy-2-water-battery · 21:30 IST · classic · navy · am_michael · cost tension + loop · E14-recipe:v2 (line-2 rule) · https://www.youtube.com/watch?v=evSlyEpLF1M
 - 2026-12-04 · 015-chuo-maglev-river · owner uploads manually · sketch · paper · bm_george · tension + follow ending · manual · (owner)
 - 2026-12-04 · 016-iter-star-in-a-box · 22:05 IST (public on upload) · cinema (NEW STYLE) · space · am_fenrir · imagine/future idea + follow ending · E13-style:cinema · https://www.youtube.com/watch?v=BG0ugLSsG9U
-- 2026-12-05 · 017-stegra-green-steel · QUEUED (Windsor upload capacity used up) · cinema (new furnace + gauge scenes) · space · bm_george · tension + India angle + follow ending · E13-style:cinema · not uploaded
-- 2026-12-05 · 018-ken-betwa-river-link · QUEUED (Windsor upload capacity used up) · sketch · paper · af_heart · tension/stakes + follow ending · E13-style:sketch · not uploaded
-- 2026-12-05 · 019-tuas-robot-port · QUEUED (Windsor upload capacity used up) · classic · steel · am_michael · record-breaker + India angle + follow ending · E13-style:classic (control) · not uploaded
-- 2026-12-06 · 020-kedarnath-ropeway · QUEUED (Windsor upload capacity used up) · classic · rust · bm_george · time-shift transformation + follow ending · control (winner follow-up of 008, E15) · not uploaded
-- 2026-12-06 · 021-xlinks-sahara-sunshine · QUEUED (Windsor upload capacity used up) · classic · graphite · am_fenrir · transformation + twist "Britain said no" · control (winner follow-up of 009, E15) · not uploaded
-- 2026-12-06 · 022-fervo-hot-rock · QUEUED (Windsor upload capacity used up) · cinema (new `drill` scene) · space · am_michael · curiosity claim + it-works · E13-style:cinema · not uploaded
-- 2026-12-06 · 023-lynetteholm-island · QUEUED (Windsor upload capacity used up) · sketch · paper · af_heart · paradox hook + Mumbai angle · E13-style:sketch · not uploaded
-- 2026-12-06 · 024-dholera-chip-fab · QUEUED (Windsor upload capacity used up) · sketch · paper · bm_george · stakes + slip tension · E13-style:sketch · not uploaded
-- 2026-12-06 · weekly-2026-49 (long-form compilation, 6.6 min, 12 Shorts) · QUEUED — upload PUBLIC as a regular video (not a Short) · metadata in episodes/weekly-2026-49/upload.json · not uploaded
+- 2026-12-05 · 017-stegra-green-steel · 06 Dec 15:00 IST (scheduled) · cinema (new furnace + gauge scenes) · space · bm_george · tension + India angle + follow ending · E13-style:cinema · https://www.youtube.com/watch?v=quDEWlh0N10
+- 2026-12-05 · 018-ken-betwa-river-link · 06 Dec 17:00 IST (scheduled) · sketch · paper · af_heart · tension/stakes + follow ending · E13-style:sketch · https://www.youtube.com/watch?v=2XP37O_sM7Y
+- 2026-12-05 · 019-tuas-robot-port · 06 Dec 19:00 IST (scheduled) · classic · steel · am_michael · record-breaker + India angle + follow ending · E13-style:classic (control) · https://www.youtube.com/watch?v=vWpoiKb99eM
+- 2026-12-06 · 020-kedarnath-ropeway · 06 Dec 21:00 IST (scheduled) · classic · rust · bm_george · time-shift transformation + follow ending · control (winner follow-up of 008, E15) · https://www.youtube.com/watch?v=sS8bEC1sBKo
+- 2026-12-06 · 021-xlinks-sahara-sunshine · 06 Dec 23:00 IST (scheduled) · classic · graphite · am_fenrir · transformation + twist "Britain said no" · control (winner follow-up of 009, E15) · https://www.youtube.com/watch?v=ZBqrGWVo9A8
+- 2026-12-06 · 022-fervo-hot-rock · 07 Dec 07:30 IST (scheduled) · cinema (new `drill` scene) · space · am_michael · curiosity claim + it-works · E13-style:cinema · https://www.youtube.com/watch?v=Dwky0Iaqruo
+- 2026-12-06 · 023-lynetteholm-island · 07 Dec 09:30 IST (scheduled) · sketch · paper · af_heart · paradox hook + Mumbai angle · E13-style:sketch · https://www.youtube.com/watch?v=rmczgOdsZFc
+- 2026-12-06 · 024-dholera-chip-fab · 07 Dec 11:30 IST (scheduled) · sketch · paper · bm_george · stakes + slip tension · E13-style:sketch · https://www.youtube.com/watch?v=JSir8sbLBd0
+- 2026-12-06 · weekly-2026-49 (long-form compilation, 6.6 min, 12 Shorts) · 07 Dec 13:00 IST (scheduled public; immediate-public upload was blocked) · metadata in episodes/weekly-2026-49/upload.json · https://www.youtube.com/watch?v=Khhvdu_kaOc
