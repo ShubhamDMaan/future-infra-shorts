@@ -25,8 +25,8 @@
 - 2026-12-06 · 023-lynetteholm-island · 07 Dec 09:30 IST (scheduled) · sketch · paper · af_heart · paradox hook + Mumbai angle · E13-style:sketch · https://www.youtube.com/watch?v=rmczgOdsZFc
 - 2026-12-06 · 024-dholera-chip-fab · 07 Dec 11:30 IST (scheduled) · sketch · paper · bm_george · stakes + slip tension · E13-style:sketch · https://www.youtube.com/watch?v=JSir8sbLBd0
 - 2026-12-06 · weekly-2026-49 (long-form compilation, 6.6 min, 12 Shorts) · 07 Dec 13:00 IST (scheduled public; immediate-public upload was blocked) · metadata in episodes/weekly-2026-49/upload.json · https://www.youtube.com/watch?v=Khhvdu_kaOc
-- 2026-12-07 · 025-delhi-mumbai-expressway · QUEUED (13:41 IST uploader sets slot) · classic · forest · am_michael · transformation hook (24 h → 12 h) + "so…" line 2 · control (recipe 12-06) · QUEUED
-- 2026-12-07 · 026-messina-bridge · QUEUED · sketch · paper · bm_george · stakes + twist (auditors blocked, law changed) · E13-style:sketch (same recipe) · QUEUED
-- 2026-12-07 · 027-helion-fusion-microsoft · QUEUED · cinema · space · am_fenrir · paradox hook (pre-ordered from a plant not built) + twist · E13-style:cinema (same recipe) · QUEUED
-- 2026-12-07 · 028-gibraltar-rail-tunnel · QUEUED · classic · steel · af_heart · transformation hook (Europe→Africa 30 min) + catch line 2 · control (recipe 12-06) · QUEUED
-- 2026-12-07 · 029-great-nicobar-port · QUEUED · sketch · paper · am_michael · stakes + "so…" line 2 (Colombo/Singapore → India) · E13-style:sketch (same recipe) · QUEUED
+- 2026-12-07 · 025-delhi-mumbai-expressway · 07 Dec 19:00 IST (scheduled) · E16-batch · classic · forest · am_michael · transformation hook (24 h → 12 h) + "so…" line 2 · control (recipe 12-06) · https://www.youtube.com/watch?v=IZ7ZAGeBqfQ
+- 2026-12-07 · 026-messina-bridge · 07 Dec 15:00 IST (scheduled) · E16-spaced · sketch · paper · bm_george · stakes + twist (auditors blocked, law changed) · E13-style:sketch (same recipe) · https://www.youtube.com/watch?v=VP7k94D3x0s
+- 2026-12-07 · 027-helion-fusion-microsoft · 07 Dec 19:00 IST (scheduled) · E16-batch · cinema · space · am_fenrir · paradox hook (pre-ordered from a plant not built) + twist · E13-style:cinema (same recipe) · https://www.youtube.com/watch?v=tFiRNMWstHg
+- 2026-12-07 · 028-gibraltar-rail-tunnel · 07 Dec 17:00 IST (scheduled) · E16-spaced · classic · steel · af_heart · transformation hook (Europe→Africa 30 min) + catch line 2 · control (recipe 12-06) · https://www.youtube.com/watch?v=euDToy1tLXQ
+- 2026-12-07 · 029-great-nicobar-port · 07 Dec 19:00 IST (scheduled) · E16-batch · sketch · paper · am_michael · stakes + "so…" line 2 (Colombo/Singapore → India) · E13-style:sketch (same recipe) · https://www.youtube.com/watch?v=jPqj6T1pjiU

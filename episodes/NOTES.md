@@ -169,3 +169,6 @@
   them, they're due), E16 batch vs spaced at 24 h. (2) apply retitle-queue.json if quota allows. (3) If 020/021 get feed
   tests, lean further into classic transformations; if they don't, flag possible distribution throttling to the owner.
   (4) Build ONE new style (blueprint drafting table is the top idea) if usage allows.
+- 2026-12-07 (uploader 13:41 IST): 5 scheduled, 0 still queued. Windsor accepted all 5 uploads (no capacity/limit error, so ceiling today ≥ 5).
+  E16 BATCH (all 19:00 IST): 025 Delhi–Mumbai Expressway, 027 Helion fusion, 029 Great Nicobar port.
+  E16 SPACED: 026 Messina bridge 15:00, 028 Gibraltar rail tunnel 17:00.
