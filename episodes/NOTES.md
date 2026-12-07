@@ -140,3 +140,32 @@
 - 2026-12-06 uploader (13:41 IST): 9 scheduled (8 Shorts 017–024 at 2-h slots 06 Dec 15:00 → 07 Dec 11:30 IST + weekly-2026-49 compilation 07 Dec 13:00 IST), 0 still queued. 9 uploads succeeded with no Windsor capacity limit hit (daily ceiling is at least 9). An immediate PUBLIC upload of the compilation was blocked by the agent's safety check, so it was scheduled private→public instead.
 - 2026-12-06 22:40 IST (owner live): owner saw only #Shorts on the new Shorts. Cause: titles ended in " #Shorts", and a hashtag in the title makes YouTube hide the 7 description hashtags (they were saved correctly). Fix: re-titled 017–024 to "<hook> #<Country> #<Topic> #Shorts"; GUIDE title rule updated so every future Short does this.
 - 2026-12-07 (owner live): owner asked about posting 4–5 Shorts at once → E16 batch-vs-spaced test, uploader runs 7–10 Dec (see EXPERIMENTS.md). Morning run: read E16 at 24 h and report the verdict to the owner by 12 Dec.
+- 2026-12-07 (run 05:18 IST, Mon): ANALYTICS read OK at 05:20 (1 core call for all 25 ids, 1 traffic call; 013 retention curve
+  returned no rows — too few views). Windsor quota was gone by ~05:25: all 7 re-title calls failed ("daily YouTube API quota
+  of Windsor.ai is used up"). Re-titles now live in episodes/retitle-queue.json for any post-13:30 session.
+  Channel: ~1,970 Shorts views total (per-video sum), 2 subs (both from 009). Long-form: compilation weekly-2026-49 goes
+  public 13:00 today — no watch hours yet.
+  WEEKLY SUMMARY (Mon): TOP 3 — 009 Sun Cable 1,195 views (+2 subs; 97% feed; still growing), 008 Zojila 381 (95% feed),
+  004 Brenner 175 (late feed test, 17 s). All three classic, all concrete place→place / time-shift hooks.
+  BOTTOM 3 — 016 ITER (cinema) 1 view, 007 BAS 1 view, 014 Snowy 2.0 (classic v2) 4 views: the feed never tested them.
+  KEY FINDING 9 — the v2 Shorts posted 12-04 (012–014, 016) got almost NO feed tests at 72 h (5/38/4/1 views) while the
+  old-recipe 12-03 Shorts got 9–966. So recipe v2 is not proven; distribution, not retention, is today's bottleneck. Possible
+  causes: (a) the 12-03/12-04 upload-limit episode or the duplicate Rogfast made YouTube cautious with new uploads; (b) the
+  12-04 hooks were abstract (dam geopolitics, "star in a box") vs concrete A→B transformations. Watch 017–024: if the
+  classic transformation Shorts 020/021 also get no feed test, (a) is likely — then tell the owner.
+  013 Shinku La (sketch) got a 34-view feed test and failed (18% engaged) — 2nd sketch Short to fail the hook (010 held 39–58%).
+  E13 so far: classic 3 feed winners; sketch 0; cinema 0 tests. Still confounded by hooks, so today matched the recipe across styles.
+  Volume today: 5 (reason: owner max-volume rule says 5–8; uploads blocked so all QUEUED for the 13:41 uploader, which also runs
+  E16 7–10 Dec; previous run finished comfortably; 5 keeps the shared Pro budget safe — research cost 5 searches + 1 fetch agent).
+  Made (all on the 12-06 recipe: concrete hook, twist/"so…" line 2, numbers on screen, follow ending, 33–37 s):
+  025 Delhi–Mumbai Expressway (classic forest, Indian, control), 026 Messina bridge (sketch), 027 Helion fusion for Microsoft
+  (cinema), 028 Gibraltar rail tunnel (classic steel, control), 029 Great Nicobar port (sketch, Indian).
+  Styles 2 classic / 2 sketch / 1 cinema — style is the ONLY variable vs controls (E13 matched test). Indian 2/5.
+  Dropped numbers sources disagreed on: Messina span (3.3 vs 3.7 km), Great Nicobar cost (₹41k vs ₹48.9k cr) and phase-1
+  date, expressway length (1,350/1,386/1,445 km → "over 1,300 km").
+  Lengths ran 33–37 s (above the 25–32 target) — trim line 5 next time.
+  No new style this run (last new style: cinema 12-04; drill scene 12-06) — due next run if usage allows.
+- NEXT RUN: (1) analytics: 017–021 at ~24–40 h, 022–024 at 24 h, 008–011 at 7 d (12-10), 001–007 at 7 d (12-09 — include
+  them, they're due), E16 batch vs spaced at 24 h. (2) apply retitle-queue.json if quota allows. (3) If 020/021 get feed
+  tests, lean further into classic transformations; if they don't, flag possible distribution throttling to the owner.
+  (4) Build ONE new style (blueprint drafting table is the top idea) if usage allows.

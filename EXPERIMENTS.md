@@ -61,12 +61,15 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
   both ~25–30 s, both classic with a counter at frame 0. Both lost ~30 pts at a spec line 2 — the line-2 twist rule is
   now the single biggest fix. Recipe: transformation hook + counter at frame 0 + twist line 2 + 25–32 s + follow line.
 
+- (2026-12-07) no change to the recipe: the 12-04 v2 Shorts got no feed tests, so there is no new evidence. Hold the
+  12-06 recipe; trim to ≤ 32 s (12-07 Shorts ran 33–37 s).
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
 | E01 hook type | big number (002, 006 controls) vs question (003, 005) | 4 | 72 h: question avg_view_pct 72.6 / 58.4 vs number 31.5 / n.a.; engaged 59% / 40% vs 32% / 0%. Question wins by >10 pts on avg viewed across 2 Shorts (views small: 22/10 vs 105/1) | 2026-12-05: QUESTION / curiosity hook adopted (provisional, re-test at higher views) |
 | E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s; 017 45 s) | 6 | 72 h: 17 s Brenner only 9% engaged — short length doesn't rescue a weak hook; 007 dead (never tested) | no clear difference yet |
-| E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 3 queued | old-recipe baseline: engaged/views 26–29%, end retention 7–8% (001-dup, 002). v2 Shorts 012–014 not yet uploaded (YouTube upload block) | — |
-| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011) vs cinema (016, 017, 022) | 7 | 72 h: classic 317 / 966 views vs sketch 36 / 9; avg viewed classic 52 / 46 vs sketch 34 / 70. Classic wins views >25% across 2 Shorts, but the classic pair also had the stronger hooks (confound). Cinema: no data yet | 2026-12-06: provisional — classic leads; re-judge with 012–019 (sketch/classic/cinema on recipe v2) |
+| E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 4 | 72 h: v2 012/013/014/016 = 5/38/4/1 views (feed barely tested them; 013's test failed, 18% engaged) vs old 008/009 = 317/966. Distribution, not retention, was the limit — maybe caution after the upload-limit episode, maybe abstract hooks | 2026-12-07: inconclusive; keep v2 engine (it can't hurt retention), judge again on 017–024 |
+| E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011, 013) vs cinema (016, 017, 022) | 8 + matched set 025–029 | 72 h: classic 317 / 966 views vs sketch 36 / 9; avg viewed classic 52 / 46 vs sketch 34 / 70. Classic wins views >25% across 2 Shorts, but the classic pair also had the stronger hooks (confound). Cinema: no data yet. 72 h 12-07: sketch 013 failed its feed test (18% engaged); cinema 016 never tested (1 view). Matched test 12-07: same recipe in classic 025/028, sketch 026/029, cinema 027 | 2026-12-06: provisional — classic leads; re-judge with 012–019 (sketch/classic/cinema on recipe v2) |
 | E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals | 2 queued | — | — |
 | E16 batch vs spaced posting (owner, 7 Dec) | Uploader runs 7–10 Dec: alternate Shorts go live together at 19:00 IST (E16-batch) vs spaced 2 h apart (E16-spaced). Compare 24 h views, avg % viewed and Shorts-feed share per group, matched on style where possible. If batch ≥ spaced, recommend to the owner 2 batches/day (e.g. 13:00 + 19:00); else keep spaced. Uploader returns to spaced from 11 Dec unless the owner chooses batch. | running | — | — |

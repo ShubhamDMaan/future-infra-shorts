@@ -1,0 +1,64 @@
+[
+ {
+  "scene": "hook",
+  "theme": "forest",
+  "type": "counter",
+  "say": "A twenty-four hour drive across India is becoming a twelve-hour one.",
+  "cap": "A 24-hour drive across India is becoming a 12-hour one.",
+  "value": 12,
+  "unit": "hours",
+  "label": "Delhi to Mumbai, by road",
+  "sub": "down from about 24 hours",
+  "bar": true
+ },
+ {
+  "scene": "so",
+  "type": "title",
+  "say": "So a truck that leaves Delhi at dawn could unload in Mumbai the same night.",
+  "cap": "So a truck that leaves Delhi at dawn could unload in Mumbai the same night.",
+  "kicker": "So…",
+  "text": "Dawn in Delhi, night in Mumbai",
+  "accent_line": 1,
+  "size": 112
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "It's the Delhi Mumbai Expressway: eight lanes, over thirteen hundred kilometres, a budget near one lakh crore rupees.",
+  "cap": "The Delhi–Mumbai Expressway: 8 lanes, over 1,300 km, a budget near ₹1 lakh crore.",
+  "value": 1300,
+  "unit": "km+",
+  "label": "Delhi–Mumbai Expressway",
+  "sub": "₹96,547 crore sanctioned"
+ },
+ {
+  "scene": "late",
+  "type": "shift",
+  "say": "Most of it already carries traffic. The last stretch towards Mumbai is now due in twenty twenty-eight, four years late.",
+  "cap": "Most of it already carries traffic. The last stretch towards Mumbai is due in 2028, four years late.",
+  "before": {
+   "when": "Today",
+   "what": "Partly open"
+  },
+  "after": {
+   "when": "March 2028",
+   "what": "Full route"
+  }
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: when freight moves twice as fast, factories stop crowding the ports and spread along the road.",
+  "cap": "The future idea: when freight moves twice as fast, factories spread along the road, not just by the ports.",
+  "kicker": "The big idea",
+  "text": "Factories along the road",
+  "accent_line": 1,
+  "size": 108
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

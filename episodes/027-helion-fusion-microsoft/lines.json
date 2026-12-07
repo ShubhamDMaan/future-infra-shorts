@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "sun",
+  "say": "Microsoft has signed up to buy power from a fusion plant that isn't built yet.",
+  "cap": "Microsoft has signed up to buy power from a fusion plant that isn't built yet.",
+  "kicker": "Washington, USA",
+  "head": "Star power, *pre-ordered*"
+ },
+ {
+  "scene": "twist",
+  "type": "flow",
+  "say": "And if it works, there's no steam and no turbine. The electricity comes straight out of the machine.",
+  "cap": "And if it works, there's no steam and no turbine. The electricity comes straight out of the machine.",
+  "head": "No steam. *No* *turbine.*",
+  "left": {
+   "value": 0,
+   "label": "turbines"
+  },
+  "right": {
+   "value": 50,
+   "label": "MW deal"
+  },
+  "sub": "pulsed fusion, direct electricity"
+ },
+ {
+  "scene": "what",
+  "type": "scale",
+  "say": "It's Helion's Orion plant in Malaga, Washington, built to burn deuterium and helium-three.",
+  "cap": "It's Helion's Orion plant in Malaga, Washington, built to burn deuterium and helium-3.",
+  "kicker": "Helion Energy",
+  "head": "Orion, *Malaga*",
+  "tag": "Deuterium + helium-3"
+ },
+ {
+  "scene": "when",
+  "type": "timeline",
+  "say": "The deal was signed in twenty twenty-three. Site work began in twenty twenty-five. Power is due in twenty twenty-eight.",
+  "cap": "Deal signed 2023. Site work began 2025. Power due 2028.",
+  "head": "The *countdown*",
+  "items": [
+   {
+    "year": "2023",
+    "label": "50 MW deal|Microsoft"
+   },
+   {
+    "year": "2025",
+    "label": "site work|begins"
+   },
+   {
+    "year": "2028",
+    "label": "power|planned"
+   }
+  ],
+  "hi": 2
+ },
+ {
+  "scene": "idea",
+  "type": "earth",
+  "say": "The catch: no one has ever made net electricity from fusion. If Helion does, data centres could run on the fuel of stars.",
+  "cap": "The catch: no one has ever made net electricity from fusion. If Helion does, data centres could run on the fuel of stars.",
+  "kicker": "The big idea",
+  "head": "Data centres on *star* *fuel*"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

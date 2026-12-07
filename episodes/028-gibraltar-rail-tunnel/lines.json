@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "hook",
+  "theme": "steel",
+  "type": "counter",
+  "say": "Europe to Africa by train, in about thirty minutes.",
+  "cap": "Europe to Africa by train, in about 30 minutes.",
+  "value": 30,
+  "unit": "min",
+  "label": "Spain to Morocco, by rail",
+  "sub": "under the Strait of Gibraltar",
+  "bar": true
+ },
+ {
+  "scene": "catch",
+  "type": "title",
+  "say": "But first it has to cross a seabed that shakes, under one of the windiest straits in Europe.",
+  "cap": "But first it has to cross a seabed that shakes, under one of the windiest straits in Europe.",
+  "kicker": "The catch",
+  "text": "Deep. Windy. Seismic.",
+  "accent_line": 1,
+  "size": 120
+ },
+ {
+  "scene": "deep",
+  "type": "profile",
+  "say": "The tunnel would dip more than four hundred and seventy metres below the sea.",
+  "cap": "The tunnel would dip more than 470 m below the sea.",
+  "depth": 470,
+  "label": "Gibraltar rail tunnel"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "About forty-two kilometres long, twenty-eight of them under the sea, for at least fifteen billion euros.",
+  "cap": "About 42 km long, 28 km under the sea, for at least €15 billion.",
+  "value": 42,
+  "unit": "km",
+  "label": "Spain–Morocco tunnel",
+  "sub": "28 km undersea · €15 bn+"
+ },
+ {
+  "scene": "when",
+  "type": "shift",
+  "say": "Spain's design is due by the end of this year. Digging could start in the twenty thirties.",
+  "cap": "Spain's design is due by the end of this year. Digging could start in the 2030s.",
+  "before": {
+   "when": "2026",
+   "what": "Design"
+  },
+  "after": {
+   "when": "2035–2040",
+   "what": "Construction"
+  }
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: two continents on one rail map. Would you ride from Madrid to Marrakech?",
+  "cap": "The future idea: two continents on one rail map. Would you ride from Madrid to Marrakech?",
+  "kicker": "The big idea",
+  "text": "Two continents, one rail map",
+  "accent_line": 1,
+  "size": 104
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

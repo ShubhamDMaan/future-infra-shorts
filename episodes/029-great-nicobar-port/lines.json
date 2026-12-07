@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India is building a mega port about forty nautical miles from one of the world's busiest shipping lanes.",
+  "cap": "India is building a mega port about 40 nautical miles from one of the world's busiest shipping lanes.",
+  "kicker": "Great Nicobar, India",
+  "text": "A port beside the superhighway",
+  "accent_line": 1,
+  "size": 108,
+  "icon": "ship",
+  "mood": "wow"
+ },
+ {
+  "scene": "so",
+  "type": "versus",
+  "say": "So ships that now switch cargo in Colombo or Singapore could switch it in India instead.",
+  "cap": "So ships that now switch cargo in Colombo or Singapore could switch it in India instead.",
+  "left": {
+   "icon": "ship",
+   "label": "Colombo / Singapore"
+  },
+  "right": {
+   "icon": "ship",
+   "label": "Great Nicobar"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "Phase one: four million containers a year. The final goal: sixteen million.",
+  "cap": "Phase 1: 4 million containers a year. Final goal: 16 million.",
+  "value": 16,
+  "unit": "M TEU",
+  "label": "a year, final goal",
+  "sub": "phase 1: 4 million TEU",
+  "icon": "ship",
+  "mood": "talk"
+ },
+ {
+  "scene": "catch",
+  "type": "title",
+  "say": "The catch: Galathea Bay has coral reefs, and it's a nesting beach for leatherbacks, the biggest turtles alive.",
+  "cap": "The catch: Galathea Bay has coral reefs, and it's a nesting beach for leatherbacks, the biggest turtles alive.",
+  "kicker": "The catch",
+  "text": "Turtles vs tankers",
+  "accent_line": 1,
+  "size": 120,
+  "icon": "drop",
+  "mood": "think"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: India stops being a stop on someone else's route, and becomes the junction.",
+  "cap": "The future idea: India stops being a stop on someone else's route, and becomes the junction.",
+  "kicker": "The big idea",
+  "text": "From a stop to a junction",
+  "accent_line": 1,
+  "size": 108,
+  "icon": "globe",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

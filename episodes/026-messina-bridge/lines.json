@@ -1,0 +1,73 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "Sicily has never been joined to mainland Europe by land. Italy says it will be, by twenty thirty-four.",
+  "cap": "Sicily has never been joined to mainland Europe by land. Italy says it will be, by 2034.",
+  "kicker": "Strait of Messina, Italy",
+  "text": "An island, joined by 2034",
+  "accent_line": 1,
+  "size": 116,
+  "icon": "bridge",
+  "mood": "wow"
+ },
+ {
+  "scene": "twist",
+  "type": "title",
+  "say": "But last year Italy's own auditors blocked it. So the government changed the law.",
+  "cap": "But last year Italy's own auditors blocked it. So the government changed the law.",
+  "kicker": "The twist",
+  "text": "Blocked, then revived",
+  "accent_line": 1,
+  "size": 116,
+  "icon": "bridge",
+  "mood": "think"
+ },
+ {
+  "scene": "cost",
+  "type": "counter",
+  "say": "The plan: the longest suspension span ever attempted, for about thirteen and a half billion euros.",
+  "cap": "The plan: the longest suspension span ever attempted, for about €13.5 billion.",
+  "value": 13.5,
+  "decimals": 1,
+  "unit": "€ bn",
+  "label": "Messina Strait Bridge",
+  "sub": "longest suspension span ever tried",
+  "icon": "bridge",
+  "mood": "talk"
+ },
+ {
+  "scene": "today",
+  "type": "versus",
+  "say": "Today, trains cross on ferries. The bridge would carry cars and trains together.",
+  "cap": "Today, trains cross on ferries. The bridge would carry cars and trains together.",
+  "left": {
+   "icon": "ferry",
+   "label": "Trains on ferries"
+  },
+  "right": {
+   "icon": "train",
+   "label": "Road + rail bridge"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The catch: an earthquake flattened Messina in nineteen-oh-eight. The future idea: a bridge built to sway, not snap.",
+  "cap": "The catch: an earthquake flattened Messina in 1908. The future idea: a bridge built to sway, not snap.",
+  "kicker": "The big idea",
+  "text": "Built to sway, not snap",
+  "accent_line": 1,
+  "size": 112,
+  "icon": "bridge",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]
