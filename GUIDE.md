@@ -70,6 +70,8 @@ know which Short will click." So every run:
 4. Quality rules (editorial principles, retention rules, verified facts, mixed styles) still apply to every Short;
    speed comes from batching research and reusing scene types, not from cutting checks.
 5. Stop only on a spam/restriction warning from YouTube (then drop to 3/day for a week, as below).
+UPLOAD LIMIT 2026-12-08: Windsor now says "daily YouTube upload limit for this team: 1 upload a day" (plan limit). While it
+holds, the channel can post 1 Short a day: make 1–2 a day, keep the queue ≤ ~3 days, and spend spare effort on quality and analysis.
 Timing: Windsor's shared upload capacity resets at 13:30 IST and is usually gone by morning.
 SPLIT (owner, 2026-12-06): the morning run MAKES Shorts; a separate daily "Shorts uploader" task at 13:41 IST uploads
 the whole queue in one go and schedules them on YouTube 2 h apart (15:00 … 23:00, then 07:30 … 13:00 next day).
@@ -110,6 +112,8 @@ Two styles exist; more should be added over time.
   objects, kinetic type. `"style": "cinema"` on line 1. Scene types: sun, torus, flow, scale, timeline, earth, cta
   (see its docstring), plus furnace, gauge and drill (geothermal cross-section, added 2026-12-06). Add new scene types
   per topic; this is the flagship style.
+- **blueprint** (added 2026-12-08): `"style": "blueprint"` on line 1 — the sketch scenes and Bolt, re-inked as white drafting
+  lines on blue grid paper with a title block and amber highlighter (grade in `engine/doodle.py`). Same scene specs as sketch.
 - **sketch**: hand-drawn doodles on notebook paper, boiling ink lines, highlighter captions, and **Bolt** — the
   channel's mascot (teal body, orange hard hat) who talks in sync with the voice, points at the diagrams, waves at
   the end. Turn on with `"style": "sketch"` on line 1. Extra scene types: `icons` (1–3 doodles with labels) and

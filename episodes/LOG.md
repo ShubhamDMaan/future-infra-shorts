@@ -30,3 +30,8 @@
 - 2026-12-07 · 027-helion-fusion-microsoft · 07 Dec 19:00 IST (scheduled) · E16-batch · cinema · space · am_fenrir · paradox hook (pre-ordered from a plant not built) + twist · E13-style:cinema (same recipe) · https://www.youtube.com/watch?v=tFiRNMWstHg
 - 2026-12-07 · 028-gibraltar-rail-tunnel · 07 Dec 17:00 IST (scheduled) · E16-spaced · classic · steel · af_heart · transformation hook (Europe→Africa 30 min) + catch line 2 · control (recipe 12-06) · https://www.youtube.com/watch?v=euDToy1tLXQ
 - 2026-12-07 · 029-great-nicobar-port · 07 Dec 19:00 IST (scheduled) · E16-batch · sketch · paper · am_michael · stakes + "so…" line 2 (Colombo/Singapore → India) · E13-style:sketch (same recipe) · https://www.youtube.com/watch?v=jPqj6T1pjiU
+- 2026-12-08 · 030-brahmaputra-underwater-tunnel · 08 Dec 07:30 IST (scheduled) · E16-spaced · classic · rust · bm_george · transformation hook (6 h → 20 min) + "the trick" line 2 · control (recipe 12-06) · https://www.youtube.com/watch?v=4uEFB9xhBZw
+- 2026-12-08 · 031-ladakh-13gw-sky-power · QUEUED (Windsor team limit: 1 upload/day) · sketch · paper · af_heart · transformation (Ladakh sun → Haryana lights) + "so…" line 2 · E13-style:sketch · QUEUED
+- 2026-12-08 · 032-kiruna-moving-town · QUEUED · blueprint (NEW STYLE) · blueprint · am_michael · paradox hook (a town that moves) + church twist line 2 · E13-style:blueprint · QUEUED
+- 2026-12-08 · 033-grand-paris-express · QUEUED · classic · graphite · am_fenrir · paradox hook (metro around the city, not into it) + "so…" line 2 · control (recipe 12-06) · QUEUED
+- 2026-12-08 · 034-neom-green-hydrogen · QUEUED · cinema · space · bm_george · paradox hook (oil exporter exports sunshine) + India angle · E13-style:cinema · QUEUED

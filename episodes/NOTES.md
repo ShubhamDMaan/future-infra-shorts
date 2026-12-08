@@ -172,3 +172,30 @@
 - 2026-12-07 (uploader 13:41 IST): 5 scheduled, 0 still queued. Windsor accepted all 5 uploads (no capacity/limit error, so ceiling today ≥ 5).
   E16 BATCH (all 19:00 IST): 025 Delhi–Mumbai Expressway, 027 Helion fusion, 029 Great Nicobar port.
   E16 SPACED: 026 Messina bridge 15:00, 028 Gibraltar rail tunnel 17:00.
+- 2026-12-08 (run 05:18 IST, Tue): ANALYTICS read OK (core, traffic, 5 retention curves, channel total). Windsor YouTube quota was still
+  alive at 05:20 — ALL 7 RE-TITLES APPLIED (001, 006, 007, 011, 012, 014, 016; titles in git history of retitle-queue.json). Compare at 12-11.
+  Channel: 4 subscribers (2 from 009), 2,372 lifetime views (channel total; ~48 h lag), 270 watch-minutes. Long-form compilation
+  Khhvdu_kaOc: no rows yet.
+  No rows yet for 017–029 (YouTube Analytics lag ~48 h; 017–021 are ~36 h public). Recorded as "no rows yet" — read next run.
+  7-DAY CHECKPOINT 001–007: final picture — 004 Brenner 175, 002 bullet train 106, 003 Northern Lights 50, 005 Khavda 15 (search),
+  001/006/007 ≤ 4 (dead, now re-titled). 003 has the best curve on the channel (62% still watching at mid, 29% at the end, 66% avg)
+  yet got only ~45 feed plays — the question hook holds viewers but doesn't win feed tests on its own.
+  KEY FINDING 10 — the EARLY-MIDDLE CLIFF: 002 and 015 (2uhzSfyS4e4, the owner-uploaded Chuo maglev — matched by elimination, owner
+  please confirm) both hold ~100% through the hook, then lose ~75 points between 13% and 27% of the video (line 2–3). That is
+  where the old Shorts put a name/spec line. Line 2 must be a twist ("the trick", "so…") — all of today's Shorts follow it.
+  NEW STYLE BUILT: BLUEPRINT ("style": "blueprint") — every sketch scene re-inked as white drafting lines on blue grid paper with a
+  drawing-sheet title block and an amber highlighter; Bolt keeps his teal/orange so he's still recognisable. Implemented as a
+  per-frame grade in engine/doodle.py (cheap, no new scene code). First use: 032 Kiruna. Key frames checked: readable, no clipping.
+  UPLOADS — NEW HARD LIMIT: 030 uploaded at 05:35 IST (scheduled 07:30 IST). The next 4 uploads failed: "You reached the daily
+  YouTube upload limit for this team: 1 upload a day … resets at midnight Pacific Time." This is a TEAM PLAN limit (1/day), not the
+  shared-capacity message — earlier days allowed 9 and 5. Most likely the Windsor trial ended or the plan changed. OWNER ACTION:
+  check the Windsor.ai plan; with 1 upload/day the channel can post only 1 Short a day.
+  031, 032, 033, 034 are QUEUED with complete upload.json (publish_at "SET AT UPLOAD"). Uploader 13:41 IST: 1 upload left after reset.
+  E16 today: 030 is a spaced slot (07:30); the queued ones were meant as 031 11:00 / 033 15:00 spaced, 032 + 034 batch 19:00.
+  Volume today: 5 made (2 classic controls, 1 sketch, 1 blueprint, 1 cinema; Indian 2/5 + India angle in 034). Reason: owner rule
+  5–8, previous run comfortable, and the new style needed one test Short. Research: 5 searches + 1 fetch agent (≈1 search/Short).
+  Dropped/softened: "second road-rail river tunnel in the world" (sources differ on which is first), 57 m depth (single source),
+  NEOM electrolyser GW (not on the source page), Grand Paris Express cost (unverified).
+- NEXT RUN: (1) If the 1/day team limit holds, make only 1–2 Shorts (the queue is already 4 deep — don't build a backlog of more
+  than ~3 days) and spend the rest on analysis. (2) analytics: 017–024 at ~72 h, 025–030 at 24 h, 008–011 at 7 d (12-10), E16 verdict.
+  (3) Re-title results at 72 h on 12-11.

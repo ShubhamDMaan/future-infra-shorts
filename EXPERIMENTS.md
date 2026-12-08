@@ -64,6 +64,9 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 - (2026-12-07) no change to the recipe: the 12-04 v2 Shorts got no feed tests, so there is no new evidence. Hold the
   12-06 recipe; trim to ≤ 32 s (12-07 Shorts ran 33–37 s).
 
+- (2026-12-08) no change: 7-day data on 001–007 confirms line 2 is where the old Shorts died (002, 015 lose ~75 pts at 13–27%).
+  017–029 still have no analytics (lag). Hold the 12-06 recipe; keep 25–32 s (today 30–37 s).
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
@@ -71,5 +74,6 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E02 length | ~20 s (004 17 s, 009 25 s) · ~30–38 s (controls) · ~45 s (007, 48 s; 017 45 s) | 6 | 72 h: 17 s Brenner only 9% engaged — short length doesn't rescue a weak hook; 007 dead (never tested) | no clear difference yet |
 | E14 recipe v2 | old (001–011) vs v2: frame-0 hook, motion+SFX, loop ending (012 onward) | 4 | 72 h: v2 012/013/014/016 = 5/38/4/1 views (feed barely tested them; 013's test failed, 18% engaged) vs old 008/009 = 317/966. Distribution, not retention, was the limit — maybe caution after the upload-limit episode, maybe abstract hooks | 2026-12-07: inconclusive; keep v2 engine (it can't hurt retention), judge again on 017–024 |
 | E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011, 013) vs cinema (016, 017, 022) | 8 + matched set 025–029 | 72 h: classic 317 / 966 views vs sketch 36 / 9; avg viewed classic 52 / 46 vs sketch 34 / 70. Classic wins views >25% across 2 Shorts, but the classic pair also had the stronger hooks (confound). Cinema: no data yet. 72 h 12-07: sketch 013 failed its feed test (18% engaged); cinema 016 never tested (1 view). Matched test 12-07: same recipe in classic 025/028, sketch 026/029, cinema 027 | 2026-12-06: provisional — classic leads; re-judge with 012–019 (sketch/classic/cinema on recipe v2) |
+| E17 re-titles (free) | 001 place-first, 006 time-shift, 007 question, 011 claim, 012 tension, 014 metaphor, 016 number — all applied 12-08 05:20 IST | 7 | compare views 12-08 → 12-11 | — |
 | E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals | 2 queued | — | — |
 | E16 batch vs spaced posting (owner, 7 Dec) | Uploader runs 7–10 Dec: alternate Shorts go live together at 19:00 IST (E16-batch) vs spaced 2 h apart (E16-spaced). Compare 24 h views, avg % viewed and Shorts-feed share per group, matched on style where possible. If batch ≥ spaced, recommend to the owner 2 batches/day (e.g. 13:00 + 19:00); else keep spaced. Uploader returns to spaced from 11 Dec unless the owner chooses batch. | running | — | — |
