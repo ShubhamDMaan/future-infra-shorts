@@ -199,3 +199,7 @@
 - NEXT RUN: (1) If the 1/day team limit holds, make only 1–2 Shorts (the queue is already 4 deep — don't build a backlog of more
   than ~3 days) and spend the rest on analysis. (2) analytics: 017–024 at ~72 h, 025–030 at 24 h, 008–011 at 7 d (12-10), E16 verdict.
   (3) Re-title results at 72 h on 12-11.
+- 2026-12-08 (uploader 13:42 IST): 1 scheduled, 3 still queued (032, 033, 034). Windsor team limit hit on the 2nd upload:
+  "daily YouTube upload limit for this team: 1 upload a day" — real ceiling today = 1 (same as 05:35 run; plan limit holds).
+  E16 BATCH: 031 Ladakh 13 GW → 19:00 IST (qYz-CL-6ZNw). Planned but not uploaded: 033 batch 19:00, 032 spaced 15:00, 034 spaced 17:00.
+  OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
