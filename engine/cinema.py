@@ -15,6 +15,8 @@ Scene types (plus the usual say/cap):
             big number in a glowing arc gauge (generic counter for any topic)
   drill:    {"phase": "drill"|"loop", "head": "...", "kicker": "...", "depth": "label"}  geothermal cross-section:
             well drills down and sideways through hot rock; "loop" shows water in, steam up, turbine spinning
+  capture:  {"phase": "emit"|"capture"|"store", "head": "...", "kicker": "..."}  cement kiln: CO2 from fire + rock;
+            half bent into a capture tower; shipped and pumped under the seabed (added 2026-12-09)
 Any scene: "kicker" (small caps label), "head" (big headline; words wrapped in *stars* are amber).
 pip install pycairo
 """
@@ -570,8 +572,111 @@ def sc_drill(c, p, t, dur):
     if p.get("kicker"): kicker(c, p["kicker"], 250, t)
     headline(c, p.get("head", ""), 420, t, 92)
 
+def sc_capture(c, p, t, dur):
+    """Cement plant + carbon capture chain (added 2026-12-09). p: head, kicker, phase:
+    'emit'    kiln breathes CO2 from the fire AND from the limestone (two coloured streams, all escaping)
+    'capture' half the chimney stream bends into a glowing capture tower ("CAPTURED" vs "RELEASED")
+    'store'   captured CO2 is liquefied, loaded on a ship and pumped into rock under the seabed.
+    Optional labels: fire_lab, rock_lab, cap_lab, store_lab."""
+    ph = p.get("phase", "emit")
+    gy, sea_x, bed = 1060, 600, 1210
+    a0 = ease(t / 0.4)
+    # ground + sea + seabed rock
+    c.set_source_rgb(0.1, 0.12, 0.16); c.rectangle(0, gy, sea_x, H - gy); c.fill()
+    sg = cairo.LinearGradient(0, gy, 0, bed)
+    sg.add_color_stop_rgb(0, 0.05, 0.2, 0.38); sg.add_color_stop_rgb(1, 0.02, 0.08, 0.18)
+    c.set_source(sg); c.move_to(sea_x, gy)
+    for x in range(sea_x, W + 40, 40):
+        c.line_to(x, gy + 6 * math.sin(x / 50 + t * 3))
+    c.line_to(W, bed); c.line_to(sea_x, bed); c.close_path(); c.fill()
+    for i, col in enumerate([(0.22, 0.17, 0.13), (0.3, 0.22, 0.15), (0.24, 0.18, 0.14)]):
+        y = bed + i * 45
+        c.set_source_rgb(*col); c.move_to(sea_x - 40, y)
+        for x in range(sea_x - 40, W + 60, 60):
+            c.line_to(x, y + 8 * math.sin(x / 90 + i))
+        c.line_to(W, 1340); c.line_to(sea_x - 40, 1340); c.close_path(); c.fill()
+    # preheater tower + chimney
+    tx = 210
+    g = cairo.LinearGradient(tx - 80, 0, tx + 80, 0)
+    g.add_color_stop_rgb(0, 0.16, 0.18, 0.24); g.add_color_stop_rgb(0.5, 0.34, 0.37, 0.46); g.add_color_stop_rgb(1, 0.14, 0.16, 0.22)
+    c.set_source(g); c.rectangle(tx - 80, 720, 160, gy - 720); c.fill()
+    for k in range(5):
+        c.set_source_rgba(1, 1, 1, 0.08); c.set_line_width(3)
+        c.move_to(tx - 80, 760 + k * 60); c.line_to(tx + 80, 760 + k * 60); c.stroke()
+    c.set_source_rgb(0.22, 0.24, 0.32); c.rectangle(tx - 26, 600, 52, 125); c.fill()
+    # rotating kiln (tilted cylinder) with flame
+    c.save(); c.translate(400, 990); c.rotate(-0.1)
+    kg = cairo.LinearGradient(0, -36, 0, 36)
+    kg.add_color_stop_rgb(0, 0.45, 0.47, 0.55); kg.add_color_stop_rgb(0.5, 0.7, 0.72, 0.8); kg.add_color_stop_rgb(1, 0.3, 0.32, 0.4)
+    c.set_source(kg); rounded(c, -190, -36, 380, 72, 30); c.fill()
+    for k in range(7):
+        xx = -170 + ((k * 55 + t * 60) % 380)
+        c.set_source_rgba(0, 0, 0, 0.18); c.set_line_width(5); c.move_to(xx, -34); c.line_to(xx, 34); c.stroke()
+    c.restore()
+    fl = 0.6 + 0.4 * math.sin(t * 9)
+    glow(c, 585, 975, 80 + 20 * fl, (1.0, 0.5, 0.1), 0.85)
+    # limestone feed (pale rocks sliding into the top of the tower)
+    for k in range(5):
+        u = (k / 5 + t * 0.3) % 1
+        c.set_source_rgba(0.88, 0.86, 0.78, 0.9 * a0); c.arc(tx - 170 + u * 90, 700 + u * 40, 13, 0, 6.283); c.fill()
+    lab_a = ease((t - 0.3) / 0.5)
+    text(c, p.get("rock_lab", "LIMESTONE"), tx - 40, 670 - 30, 30, (0.9, 0.88, 0.8), lab_a, spacing=2)
+    # exhaust particles leaving the chimney
+    cap = ph in ("capture", "store")
+    capk = ease((t - 0.5) / 0.9) if ph == "capture" else (1.0 if cap else 0.0)
+    ctx_, cty = 520, 700                      # capture tower
+    for i in range(36):
+        u = (i / 36 + t * 0.25) % 1
+        rock = i % 2 == 0                      # alternate: from the rock (grey-white) / from the fire (orange)
+        col = (0.82, 0.82, 0.86) if rock else (1.0, 0.55, 0.25)
+        captured = cap and (i % 4 < 2) and capk > (i % 7) / 7
+        if captured:                           # bend right into the capture tower
+            x = tx + (ctx_ - tx) * ease(u * 1.4); y = 600 - 90 * math.sin(min(1, u * 1.4) * 3.14) + (cty - 600) * clamp(u * 1.4 - 0.6)
+            glow(c, x, y, 18, CYAN, 0.85 * a0 * (1 - clamp(u * 1.4 - 0.95) * 20 if u * 1.4 > 0.95 else 1))
+        else:
+            x = tx + math.sin(u * 6 + i) * (15 + 90 * u) + 70 * u
+            y = 590 - u * 170
+            c.set_source_rgba(*col, 0.55 * (1 - u) * a0); c.arc(x, y, 16 + 40 * u, 0, 6.283); c.fill()
+    if ph == "emit":
+        text(c, p.get("fire_lab", "CO₂ FROM THE FIRE"), 760, 640, 40, (1.0, 0.6, 0.3), lab_a, spacing=2)
+        text(c, p.get("rock_lab2", "CO₂ FROM THE ROCK"), 760, 720, 40, (0.85, 0.85, 0.9), ease((t - 0.9) / 0.5), spacing=2)
+    if cap:
+        ca = capk if ph == "capture" else 1.0
+        c.set_source_rgba(0.75, 0.85, 0.95, 0.95 * ca); rounded(c, ctx_ - 45, cty - 10, 90, gy - cty + 10, 18); c.fill()
+        glow(c, ctx_, cty + 120, 120, CYAN, 0.5 * ca * (0.8 + 0.2 * math.sin(t * 4)))
+        for k in range(4):
+            c.set_source_rgba(0.1, 0.5, 0.8, 0.6 * ca); c.rectangle(ctx_ - 30, cty + 40 + k * 80, 60, 10); c.fill()
+        text(c, p.get("cap_lab", "CAPTURED"), ctx_ + 200, 640, 44, CYAN, ca, spacing=3)
+    if ph == "store":
+        sa = ease((t - 0.3) / 0.6)
+        bob = 6 * math.sin(t * 2.5)
+        sx = 820
+        # pipe from capture tower to the quay
+        c.set_source_rgba(*CYAN, 0.6 * sa); c.set_line_width(10)
+        c.move_to(ctx_ + 45, gy - 40); c.line_to(sea_x + 20, gy - 40); c.stroke()
+        # ship hull + tanks
+        c.set_source_rgb(0.85, 0.3, 0.25); c.move_to(sx - 170, gy - 30 + bob); c.line_to(sx + 170, gy - 30 + bob)
+        c.line_to(sx + 130, gy + 20 + bob); c.line_to(sx - 140, gy + 20 + bob); c.close_path(); c.fill()
+        for k in range(3):
+            c.set_source_rgb(0.9, 0.92, 0.96); c.arc(sx - 90 + k * 90, gy - 60 + bob, 38, math.pi, 0); c.fill()
+        c.set_source_rgb(0.95, 0.95, 1); c.rectangle(sx + 120, gy - 110 + bob, 40, 80); c.fill()
+        # injection well from the sea floor into the reservoir
+        res_y = 1295
+        glow(c, sx + 40, res_y, 150, CYAN, 0.35 * sa)
+        c.set_source_rgba(0.85, 0.88, 0.95, 0.9 * sa); c.set_line_width(8)
+        c.move_to(sx + 40, gy + 20 + bob); c.line_to(sx + 40, res_y); c.stroke()
+        for i in range(14):
+            u = (i / 14 + t * 0.5) % 1
+            glow(c, sx + 40, gy + 20 + u * (res_y - gy - 20), 14, CYAN, 0.95 * sa)
+        for i in range(30):                     # CO2 settling into pore space
+            lr = (i * 0.618) % 1
+            glow(c, sx - 110 + lr * 300, res_y - 25 + ((i * 37) % 50), 9, CYAN, 0.7 * sa * clamp(t * 0.8 - lr * 0.5))
+        text(c, p.get("store_lab", "UNDER THE SEABED"), sx + 20, 1185, 32, CYAN, sa, spacing=3)
+    if p.get("kicker"): kicker(c, p["kicker"], 185, t)
+    headline(c, p.get("head", ""), 345, t, 80)
+
 SCENES = dict(sun=sc_sun, torus=sc_torus, flow=sc_flow, scale=sc_scale, timeline=sc_timeline,
-              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge, drill=sc_drill)
+              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge, drill=sc_drill, capture=sc_capture)
 
 def frame(sc, t, dur, g, total):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)

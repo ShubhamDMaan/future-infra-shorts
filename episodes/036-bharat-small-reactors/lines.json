@@ -1,0 +1,78 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India is inviting its steel mills to host their own nuclear reactor.",
+  "cap": "India is inviting its steel mills to host their own nuclear reactor.",
+  "kicker": "India's nuclear idea",
+  "text": "A reactor next to the factory",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "factory",
+  "mood": "wow"
+ },
+ {
+  "scene": "so",
+  "type": "versus",
+  "say": "So the smoky coal plant behind a factory could one day give way to a small reactor.",
+  "cap": "So the smoky coal plant behind a factory could one day give way to a small reactor.",
+  "left": {
+   "icon": "factory",
+   "label": "Coal power today"
+  },
+  "right": {
+   "icon": "bolt",
+   "label": "Small reactor"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "They're called Bharat Small Reactors: two hundred and twenty megawatts each, run by the national operator.",
+  "cap": "They're called Bharat Small Reactors: 220 MW each, run by the national operator.",
+  "value": 220,
+  "unit": "MW",
+  "label": "one Bharat Small Reactor",
+  "sub": "for steel, aluminium, metals",
+  "icon": "factory",
+  "mood": "wow"
+ },
+ {
+  "scene": "mission",
+  "type": "icons",
+  "say": "Plus a twenty thousand crore mission: at least five home-designed small reactors by twenty thirty-three.",
+  "cap": "Plus a Rs 20,000 crore mission: at least 5 home-designed small reactors by 2033.",
+  "title": "The mission",
+  "items": [
+   {
+    "icon": "bolt",
+    "label": "Rs 20,000 crore"
+   },
+   {
+    "icon": "city",
+    "label": "5 SMRs by 2033"
+   }
+  ],
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: every big factory making its own clean power, day and night.",
+  "cap": "The future idea: every big factory making its own clean power, day and night.",
+  "kicker": "The big idea",
+  "text": "Clean power, made on site",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "globe",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

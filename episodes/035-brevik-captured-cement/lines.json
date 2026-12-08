@@ -1,0 +1,63 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "capture",
+  "phase": "emit",
+  "say": "Run a cement kiln on pure sunshine, and it would still breathe out carbon dioxide.",
+  "cap": "Run a cement kiln on pure sunshine, and it would still breathe out carbon dioxide.",
+  "kicker": "Cement's hidden problem",
+  "head": "Even on *sunshine*, it smokes"
+ },
+ {
+  "scene": "why",
+  "type": "capture",
+  "phase": "emit",
+  "say": "Because the carbon is locked inside the limestone itself. Heat the rock, and it exhales.",
+  "cap": "Because the carbon is locked inside the limestone itself. Heat the rock, and it exhales.",
+  "head": "The *rock* exhales"
+ },
+ {
+  "scene": "catch",
+  "type": "capture",
+  "phase": "capture",
+  "say": "So Norway tried the other way: catch it at the chimney. In Brevik, a cement plant now does.",
+  "cap": "So Norway tried the other way: catch it at the chimney. In Brevik, a cement plant now does.",
+  "kicker": "Brevik, Norway",
+  "head": "Catch it at the *chimney*"
+ },
+ {
+  "scene": "size",
+  "type": "gauge",
+  "say": "About four hundred thousand tonnes a year. Half the plant's emissions.",
+  "cap": "About 400,000 tonnes of CO2 a year. Half the plant's emissions.",
+  "value": 400000,
+  "max": 800000,
+  "unit": "tonnes CO₂ / year",
+  "label": "captured at Brevik",
+  "sub": "= 50% of the plant's emissions",
+  "col": "cyan"
+ },
+ {
+  "scene": "store",
+  "type": "capture",
+  "phase": "store",
+  "say": "It's liquefied, shipped, and pumped into rock under the North Sea.",
+  "cap": "It's liquefied, shipped, and pumped into rock under the North Sea.",
+  "head": "Shipped *under* *the* *sea*"
+ },
+ {
+  "scene": "idea",
+  "type": "earth",
+  "say": "The future idea: concrete that puts its carbon back underground. Big news for India, the world's second-biggest cement maker.",
+  "cap": "The future idea: concrete that puts its carbon back underground. Big news for India, the world's No. 2 cement maker.",
+  "kicker": "The big idea",
+  "head": "Concrete that *buries* its carbon"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

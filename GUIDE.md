@@ -110,7 +110,8 @@ Two styles exist; more should be added over time.
 - **cinema** (added 2026-12-04, owner asked for very high quality animation): full animated vector scenes in
   `engine/cinema.py` (pycairo: `pip install --break-system-packages pycairo`) — glowing light, particles, shaded 3D-ish
   objects, kinetic type. `"style": "cinema"` on line 1. Scene types: sun, torus, flow, scale, timeline, earth, cta
-  (see its docstring), plus furnace, gauge and drill (geothermal cross-section, added 2026-12-06). Add new scene types
+  (see its docstring), plus furnace, gauge, drill (geothermal cross-section, added 2026-12-06) and capture (cement kiln →
+  carbon capture → ship → storage under the seabed, added 2026-12-09). Add new scene types
   per topic; this is the flagship style.
 - **blueprint** (added 2026-12-08): `"style": "blueprint"` on line 1 — the sketch scenes and Bolt, re-inked as white drafting
   lines on blue grid paper with a title block and amber highlighter (grade in `engine/doodle.py`). Same scene specs as sketch.

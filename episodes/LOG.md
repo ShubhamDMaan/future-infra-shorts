@@ -35,3 +35,5 @@
 - 2026-12-08 · 032-kiruna-moving-town · QUEUED · blueprint (NEW STYLE) · blueprint · am_michael · paradox hook (a town that moves) + church twist line 2 · E13-style:blueprint · QUEUED
 - 2026-12-08 · 033-grand-paris-express · QUEUED · classic · graphite · am_fenrir · paradox hook (metro around the city, not into it) + "so…" line 2 · control (recipe 12-06) · QUEUED
 - 2026-12-08 · 034-neom-green-hydrogen · QUEUED · cinema · space · bm_george · paradox hook (oil exporter exports sunshine) + India angle · E13-style:cinema · QUEUED
+- 2026-12-09 · 035-brevik-captured-cement · QUEUED (upload FIRST) · cinema (NEW `capture` scene) · space · af_heart · "impossible" claim (cement smokes even on sunshine) + why line 2 + India angle · E15-followup:017 · QUEUED
+- 2026-12-09 · 036-bharat-small-reactors · QUEUED · sketch · paper · am_michael · stakes hook (reactor next to the steel mill) + "so…" line 2 · control (recipe 12-09) · QUEUED

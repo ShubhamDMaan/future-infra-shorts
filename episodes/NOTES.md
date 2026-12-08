@@ -203,3 +203,29 @@
   "daily YouTube upload limit for this team: 1 upload a day" — real ceiling today = 1 (same as 05:35 run; plan limit holds).
   E16 BATCH: 031 Ladakh 13 GW → 19:00 IST (qYz-CL-6ZNw). Planned but not uploaded: 033 batch 19:00, 032 spaced 15:00, 034 spaced 17:00.
   OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
+- 2026-12-09 (run 05:18 IST, Wed): ANALYTICS OK (1 core call, 1 traffic call, 2 retention curves, channel total). Channel: 4 subscribers,
+  3,284 lifetime views, 478 watch-minutes (almost all Shorts). Long-form compilation Khhvdu_kaOc: no rows (≈0 views).
+  KEY FINDING 11 — CINEMA AND SKETCH BOTH WON FEED TESTS: 017 Stegra (cinema, 45 s) 650 views, 58% engaged (best ratio of any
+  feed-tested Short), 2 comments (channel's first), 53% still watching at mid, 16% at the end, no cliff. 018 Ken-Betwa (sketch) 246 views,
+  +1 sub, 7 likes. 019 Tuas (classic) only 13 views but +1 sub. So style is NOT the gate — a concrete one-sentence hook is
+  ("every steel beam was made by burning coal", "pour one river into another"). E13 is now: classic 2 wins, cinema 1, sketch 1.
+  KEY FINDING 12 — FEED TESTS GO TO THE FIRST 1–2 UPLOADS OF A DAY: of the 9 uploads on 12-06, the 1st (017) and 2nd (018) were tested;
+  the 3rd got 13 views and the 4th–8th (020–024) got 0–5 — including 020/021, the classic winner follow-ups with the proven hook.
+  Same on 12-03 (008/009 tested, 010/011 small). Hypothesis: a small channel gets ~1–2 feed tests a day, so extra same-day uploads are
+  wasted. This makes the 1 upload/day limit less costly than it looks, and argues for 1–2 strong Shorts a day, spaced.
+  RE-TITLES (E17, free, 72 h, below median): 019 → "What if a giant port ran with no drivers?", 020 → "What if Kedarnath took 36 minutes?",
+  021 → "Sahara sunshine for British homes?" (all question style, hashtags kept). Compare at 12-12. The 12-08 batch (001, 006, 007, 011,
+  012, 014, 016) moved 0–2 views so far; judge on 12-11.
+  UPLOAD: tried 032 at 05:22 IST — "daily YouTube upload limit for this team: 1 upload a day. 0 remain" (team plan limit still holds;
+  the 13:41 uploader used today's PT-day upload). OWNER ACTION still open: Windsor plan.
+  VOLUME TODAY: 2 (the task minimum). Reasons: 1 upload/day limit and the queue was already 3 deep; Finding 12 says extra Shorts per day
+  don't get tested anyway; previous runs finished comfortably, so spend effort on quality (a new cinema scene) instead of count.
+  Made 035 Brevik carbon-captured cement (cinema, af_heart, 36 s — E15 follow-up of 017: same "heavy industry that can't quit carbon"
+  pattern + India angle; NEW cinema scene `capture`: kiln breathing CO2 from fire and rock, capture tower, ship, storage under the seabed)
+  and 036 Bharat Small Reactors (sketch + Bolt, am_michael, 34 s, Indian, control on the 12-06 recipe). Styles 1 cinema / 1 sketch; Indian 1/2
+  (+ India angle in 035). Research: 2 searches + 1 fetch agent. Dropped: cement's share of global CO2 (not on the sources read),
+  BSR "replace coal plants" (PIB says that of BARC SMRs, not BSRs — script says "could one day"), storage depth.
+  UPLOAD ORDER FOR THE 13:41 UPLOADER (1/day): 035 FIRST (winner follow-up is due within 3 days of 017's data), then 032, 036, 033, 034.
+  Queue = 5 days (through 13 Dec). Don't make more than 1 new Short a day while the queue is ≥ 4 and the limit holds.
+- NEXT RUN: (1) analytics: 025–031 at 24–72 h (E16 verdict due 12-12), 022–024 at 72 h, 008–011 at 7 d (12-10). (2) If 035 is live,
+  read its 24 h. (3) Make 1–2 Shorts at most; prioritise another 017-pattern Short (cinema, heavy industry/energy + India) if 035 tests well.
