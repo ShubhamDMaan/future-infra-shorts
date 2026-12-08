@@ -1,0 +1,71 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "sun",
+  "say": "The world's biggest oil exporter is building a plant to export sunshine instead.",
+  "cap": "The world's biggest oil exporter is building a plant to export sunshine instead.",
+  "kicker": "NEOM, Saudi Arabia",
+  "head": "Sunshine, *for* *export*"
+ },
+ {
+  "scene": "how",
+  "type": "flow",
+  "say": "About four gigawatts of sun and wind split water into hydrogen: six hundred tonnes a day.",
+  "cap": "About 4 GW of sun and wind split water into hydrogen: 600 tonnes a day.",
+  "head": "Sun in. *Hydrogen* out.",
+  "left": {
+   "value": 4,
+   "label": "GW sun + wind"
+  },
+  "right": {
+   "value": 600,
+   "label": "tonnes H2 a day"
+  }
+ },
+ {
+  "scene": "ship",
+  "type": "gauge",
+  "say": "Then it becomes green ammonia, up to one point two million tonnes a year, ready to ship.",
+  "cap": "Then it becomes green ammonia, up to 1.2 million tonnes a year, ready to ship.",
+  "value": 1.2,
+  "max": 2,
+  "decimals": 1,
+  "unit": "Mt",
+  "label": "green ammonia a year",
+  "sub": "shipped like any chemical",
+  "col": "cyan"
+ },
+ {
+  "scene": "when",
+  "type": "timeline",
+  "say": "Eighty percent built by twenty twenty-five. First ammonia due in twenty twenty-seven.",
+  "cap": "80% built by 2025. First ammonia due in 2027.",
+  "head": "The *countdown*",
+  "items": [
+   {
+    "year": "2025",
+    "label": "80%|built"
+   },
+   {
+    "year": "2027",
+    "label": "first|ammonia"
+   }
+  ],
+  "hi": 1
+ },
+ {
+  "scene": "idea",
+  "type": "earth",
+  "say": "The future idea: deserts become the new oil fields. India wants five million tonnes of green hydrogen a year by twenty thirty.",
+  "cap": "The future idea: deserts become the new oil fields. India wants 5 million tonnes of green hydrogen a year by 2030.",
+  "kicker": "The big idea",
+  "head": "Deserts, the *new* *oil* *fields*"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

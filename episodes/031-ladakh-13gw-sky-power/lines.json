@@ -1,0 +1,78 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India plans to light its plains with power from one of the highest deserts on Earth.",
+  "cap": "India plans to light its plains with power from one of the highest deserts on Earth.",
+  "kicker": "Ladakh, India",
+  "text": "Power from the roof of India",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "solar",
+  "mood": "wow"
+ },
+ {
+  "scene": "so",
+  "type": "versus",
+  "say": "So sunlight caught in Ladakh would switch on lights in Haryana, across the Himalaya.",
+  "cap": "So sunlight caught in Ladakh would switch on lights in Haryana, across the Himalaya.",
+  "left": {
+   "icon": "solar",
+   "label": "Pang, Ladakh"
+  },
+  "right": {
+   "icon": "city",
+   "label": "Kaithal, Haryana"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "Thirteen gigawatts of solar and wind, plus twelve gigawatt-hours of batteries.",
+  "cap": "13 GW of solar and wind, plus 12 GWh of batteries.",
+  "value": 13,
+  "unit": "GW",
+  "label": "solar + wind, Ladakh",
+  "sub": "+ 12 GWh of batteries",
+  "icon": "battery",
+  "mood": "wow"
+ },
+ {
+  "scene": "line",
+  "type": "icons",
+  "say": "Getting it out needs over seven hundred kilometres of new high-voltage direct current lines.",
+  "cap": "Getting it out needs over 700 km of new high-voltage direct current lines.",
+  "title": "The power highway",
+  "items": [
+   {
+    "icon": "bolt",
+    "label": "HVDC"
+   },
+   {
+    "icon": "road",
+    "label": "713 km of line"
+   }
+  ],
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "Due by twenty thirty. The future idea: India's emptiest places become its power stations.",
+  "cap": "Due by 2030. The future idea: India's emptiest places become its power stations.",
+  "kicker": "The big idea",
+  "text": "Empty deserts, full grids",
+  "accent_line": 1,
+  "size": 108,
+  "icon": "globe",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "scene": "hook",
+  "theme": "graphite",
+  "type": "counter",
+  "say": "Paris is building a second metro that runs around the city, not into it.",
+  "cap": "Paris is building a second metro that runs around the city, not into it.",
+  "value": 200,
+  "unit": "km",
+  "label": "new driverless metro",
+  "sub": "Grand Paris Express",
+  "bar": true
+ },
+ {
+  "scene": "so",
+  "type": "title",
+  "say": "So going from one suburb to another stops meaning a detour through central Paris.",
+  "cap": "So going from one suburb to another stops meaning a detour through central Paris.",
+  "kicker": "So…",
+  "text": "No more detour through the centre",
+  "accent_line": 1,
+  "size": 104
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "say": "Sixty-eight new stations, on four new automated lines.",
+  "cap": "68 new stations, on 4 new automated lines.",
+  "value": 68,
+  "unit": "stations",
+  "label": "lines 15, 16, 17, 18",
+  "sub": "about 200 km in total"
+ },
+ {
+  "scene": "when",
+  "type": "shift",
+  "say": "The first stretch, line eighteen near Saclay, is due this month if final checks pass. The full network, by twenty thirty-one.",
+  "cap": "The first stretch, line 18 near Saclay, is due this month if final checks pass. The full network: 2031.",
+  "before": {
+   "when": "Dec 2026",
+   "what": "Line 18 opens"
+  },
+  "after": {
+   "when": "2031",
+   "what": "Full network"
+  }
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: a capital with no single centre, where jobs, homes and labs ring the city.",
+  "cap": "The future idea: a capital with no single centre, where jobs, homes and labs ring the city.",
+  "kicker": "The big idea",
+  "text": "A city without one centre",
+  "accent_line": 1,
+  "size": 108
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

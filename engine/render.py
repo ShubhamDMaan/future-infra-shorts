@@ -453,9 +453,10 @@ def main():
         cinema.run(ep, scenes, lens, only_frames, logo, ff_scene,
                    lambda parts, lens_, total_: finish(ep, work, parts, lens_, total_))
         return
-    if scenes[0].get("style") == "sketch":
+    if scenes[0].get("style") in ("sketch", "blueprint"):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import doodle
+        doodle.BLUEPRINT = scenes[0].get("style") == "blueprint"
         logo = sys.argv[sys.argv.index("--logo") + 1] if "--logo" in sys.argv else None
         if logo and os.path.basename(logo) == "logo_white.png":
             logo = os.path.join(os.path.dirname(logo), "logo_dark.png")

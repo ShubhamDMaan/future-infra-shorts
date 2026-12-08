@@ -1,0 +1,74 @@
+[
+ {
+  "scene": "hook",
+  "style": "blueprint",
+  "type": "title",
+  "say": "A town in Sweden is moving, building by building, because the ground under it is a mine.",
+  "cap": "A town in Sweden is moving, building by building, because the ground under it is a mine.",
+  "kicker": "Kiruna, Sweden",
+  "text": "A town on the move",
+  "accent_line": 1,
+  "size": 112,
+  "icon": "city",
+  "mood": "wow"
+ },
+ {
+  "scene": "church",
+  "type": "counter",
+  "say": "In twenty twenty-five, they rolled its whole wooden church across town. Six hundred seventy-two tonnes, in one piece.",
+  "cap": "In 2025 they rolled its whole wooden church across town. 672 tonnes, in one piece.",
+  "value": 672,
+  "unit": "t",
+  "label": "Kiruna Church, moved whole",
+  "sub": "2 days on trailers",
+  "mood": "wow"
+ },
+ {
+  "scene": "why",
+  "type": "versus",
+  "say": "Why? A giant iron ore mine runs under the old centre, and the ground above it is sinking.",
+  "cap": "Why? A giant iron ore mine runs under the old centre, and the ground above it is sinking.",
+  "left": {
+   "icon": "city",
+   "label": "Old centre"
+  },
+  "right": {
+   "icon": "factory",
+   "label": "Iron ore mine"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "shift",
+  "type": "shift",
+  "say": "So the city centre is being rebuilt a few kilometres east, away from the cracks.",
+  "cap": "So the city centre is being rebuilt a few kilometres east, away from the cracks.",
+  "before": {
+   "when": "Old Kiruna",
+   "what": "Above the mine"
+  },
+  "after": {
+   "when": "New Kiruna",
+   "what": "A few km east"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: cities that can pack up and move, as mines, coasts and rivers shift beneath them.",
+  "cap": "The future idea: cities that can pack up and move, as mines, coasts and rivers shift beneath them.",
+  "kicker": "The big idea",
+  "text": "Cities that can move",
+  "accent_line": 1,
+  "size": 116,
+  "icon": "city",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

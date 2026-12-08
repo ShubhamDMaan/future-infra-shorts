@@ -1,4 +1,7 @@
-"""SKETCHBOOK style: hand-drawn doodles on paper, boiling ink lines, a mascot ("Bolt") who talks.
+"""SKETCHBOOK style (and BLUEPRINT: "style": "blueprint" re-inks every sketch scene as white drafting lines on
+blue grid paper with an amber highlighter; Bolt keeps his colours):
+
+SKETCHBOOK style: hand-drawn doodles on paper, boiling ink lines, a mascot ("Bolt") who talks.
 
 Selected when lines.json line 1 has "style": "sketch". Same lines.json scene specs as render.py
 (title, counter, bars, profile, tubes, shift, cta) plus:
@@ -490,16 +493,58 @@ def sc_cta(img, d, p, t, dur):
 SCENES = dict(title=sc_title, counter=sc_counter, bars=sc_bars, profile=sc_profile, tubes=sc_tubes,
               shift=sc_shift, icons=sc_icons, versus=sc_versus, cta=sc_cta)
 
+# ---------- BLUEPRINT style (2026-12-08): the sketch scenes re-inked as white lines on drafting-blue paper ----------
+BLUEPRINT = False
+BP_BG = np.array((16, 58, 122), np.float32)
+BP_LINE = np.array((238, 246, 255), np.float32)
+BP_AMBER = np.array((255, 168, 40), np.float32)
+_bp = {}
+def blueprint_paper():
+    if "bg" not in _bp:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.hypot((xx - W / 2) / W, (yy - H / 2) / H)
+        base = BP_BG[None, None, :] * (1.12 - 0.5 * r[..., None] ** 2)
+        img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), "RGB")
+        d = ImageDraw.Draw(img)
+        for x in range(0, W, 40): d.line([(x, 0), (x, H)], fill=(36, 84, 150) if x % 200 else (58, 108, 172), width=1 if x % 200 else 2)
+        for y in range(0, H, 40): d.line([(0, y), (W, y)], fill=(36, 84, 150) if y % 200 else (58, 108, 172), width=1 if y % 200 else 2)
+        # title block, bottom right, like a real drawing sheet
+        d.rectangle([W - 380, H - 150, W - 40, H - 50], outline=(120, 160, 210), width=2)
+        d.line([(W - 380, H - 100), (W - 40, H - 100)], fill=(120, 160, 210), width=2)
+        d.text((W - 365, H - 140), "FUTURE INFRASTRUCTURE", font=PEN(30), fill=(150, 185, 225))
+        d.text((W - 365, H - 92), "DWG. NO. FI-BP  ·  SCALE: NONE", font=PEN(26), fill=(150, 185, 225))
+        _bp["bg"] = np.asarray(img, np.float32)
+        _bp["paper"] = np.asarray(paper(), np.float32)
+    return _bp["bg"], _bp["paper"]
+
+def blueprint_grade(img):
+    bg, pap = blueprint_paper()
+    a = np.asarray(img.convert("RGB"), np.float32)
+    L = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    Lp = pap @ np.array([0.299, 0.587, 0.114], np.float32)
+    dark = np.clip((Lp - L) / np.maximum(Lp - 45, 1), 0, 1)[..., None]
+    chroma = (a.max(2) - a.min(2))
+    keep = np.clip((chroma - 45) / 40, 0, 1)[..., None]
+    yellow = ((a[..., 0] > 190) & (a[..., 1] > 150) & (a[..., 0] - a[..., 2] > 70) & (a[..., 1] - a[..., 2] > 40))[..., None]
+    out = bg * (1 - dark) + BP_LINE * dark
+    col = np.where(yellow, bg * 0.4 + BP_AMBER * 0.6, a)
+    out = out * (1 - keep) + col * keep
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+
 def frame(sc, t, dur, g, total, mouth, ta=None):
     ta = t if ta is None else ta
     img = paper().convert("RGBA")
     d = ImageDraw.Draw(img)
     chrome(img, d, (g + t) / total, t)
     b = SCENES[sc["type"]](img, d, sc, ta, dur) or {}
+    if BLUEPRINT:
+        if sc.get("cap"):
+            captions(img, ImageDraw.Draw(img), sc["cap"], t, dur)
+        img = blueprint_grade(img)
     d = ImageDraw.Draw(img)
     if b:
         bolt(d, b["cx"], b["cy"], b["s"], t + g, mouth, sc.get("mood", b.get("mood", "talk")), b.get("point"), b.get("wave", False))
-    if sc.get("cap"):
+    if sc.get("cap") and not BLUEPRINT:
         captions(img, d, sc["cap"], t, dur)
     return img.convert("RGB")
 

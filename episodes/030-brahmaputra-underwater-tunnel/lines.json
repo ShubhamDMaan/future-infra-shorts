@@ -1,0 +1,70 @@
+[
+ {
+  "scene": "hook",
+  "theme": "rust",
+  "type": "counter",
+  "say": "A six-hour drive in Assam is about to become a twenty-minute one.",
+  "cap": "A 6-hour drive in Assam is about to become a 20-minute one.",
+  "value": 20,
+  "unit": "min",
+  "label": "Gohpur to Numaligarh",
+  "sub": "today: about 6 hours",
+  "bar": true
+ },
+ {
+  "scene": "so",
+  "type": "title",
+  "say": "The trick: stop going around the Brahmaputra, and go under it.",
+  "cap": "The trick: stop going around the Brahmaputra, and go under it.",
+  "kicker": "The trick",
+  "text": "Under the river, not around it",
+  "accent_line": 1,
+  "size": 110
+ },
+ {
+  "scene": "tunnel",
+  "type": "counter",
+  "say": "Twin tubes, almost sixteen kilometres long, carrying both cars and trains.",
+  "cap": "Twin tubes, almost 16 km long, carrying both cars and trains.",
+  "value": 15.79,
+  "decimals": 2,
+  "unit": "km",
+  "label": "twin-tube road + rail tunnel",
+  "sub": "₹18,662 crore approved, Feb 2026"
+ },
+ {
+  "scene": "distance",
+  "type": "bars",
+  "say": "The road trip shrinks from two hundred forty kilometres to thirty-four.",
+  "cap": "The road trip shrinks from 240 km to 34 km.",
+  "title": "Gohpur to Numaligarh",
+  "unit": " km",
+  "items": [
+   {
+    "name": "Today",
+    "value": 240
+   },
+   {
+    "name": "With tunnel",
+    "value": 34,
+    "hi": true
+   }
+  ]
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: India's great rivers stop being walls, and the Northeast moves closer to everyone else.",
+  "cap": "The future idea: India's great rivers stop being walls, and the Northeast moves closer to everyone else.",
+  "kicker": "The big idea",
+  "text": "Rivers stop being walls",
+  "accent_line": 1,
+  "size": 112
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]
