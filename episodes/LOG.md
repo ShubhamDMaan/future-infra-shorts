@@ -37,3 +37,5 @@
 - 2026-12-08 · 034-neom-green-hydrogen · QUEUED · cinema · space · bm_george · paradox hook (oil exporter exports sunshine) + India angle · E13-style:cinema · QUEUED
 - 2026-12-09 · 035-brevik-captured-cement · QUEUED (upload FIRST) · cinema (NEW `capture` scene) · space · af_heart · "impossible" claim (cement smokes even on sunshine) + why line 2 + India angle · E15-followup:017 · QUEUED
 - 2026-12-09 · 036-bharat-small-reactors · QUEUED · sketch · paper · am_michael · stakes hook (reactor next to the steel mill) + "so…" line 2 · control (recipe 12-09) · QUEUED
+- 2026-12-10 · 037-pinnapuram-water-battery · QUEUED · classic · navy · am_fenrir · transformation hook (sun pushes a lake uphill) + "because…" line 2 · control (recipe 12-09) · QUEUED
+- 2026-12-10 · 038-nusantara-sinking-capital · QUEUED · blueprint · blueprint · af_heart · stakes hook (capital fleeing a sinking city) + 40% line 2 · E13-style:blueprint (2nd test) · QUEUED

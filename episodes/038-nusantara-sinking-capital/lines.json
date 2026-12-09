@@ -1,0 +1,82 @@
+[
+ {
+  "scene": "hook",
+  "style": "blueprint",
+  "type": "title",
+  "say": "Indonesia is building a new capital in the jungle, because the old one is sinking.",
+  "cap": "Indonesia is building a new capital in the jungle, because the old one is sinking.",
+  "kicker": "Borneo, Indonesia",
+  "text": "Escape the sinking city",
+  "accent_line": 1,
+  "size": 108,
+  "icon": "city",
+  "mood": "wow"
+ },
+ {
+  "scene": "below",
+  "type": "counter",
+  "say": "About forty percent of Jakarta already lies below sea level, and wells pumping out groundwater pull it lower.",
+  "cap": "About 40% of Jakarta already lies below sea level, and wells pumping out groundwater pull it lower.",
+  "value": 40,
+  "unit": "%",
+  "label": "of Jakarta below sea level",
+  "sub": "wells drain the ground",
+  "mood": "think"
+ },
+ {
+  "scene": "move",
+  "type": "versus",
+  "say": "So the government is moving to Nusantara, more than a thousand kilometres away, on the island of Borneo.",
+  "cap": "So the government is moving to Nusantara, more than 1,000 km away, on the island of Borneo.",
+  "left": {
+   "icon": "city",
+   "label": "Jakarta"
+  },
+  "right": {
+   "icon": "tree",
+   "label": "Nusantara"
+  },
+  "mood": "talk"
+ },
+ {
+  "scene": "people",
+  "type": "counter",
+  "say": "Today its core has about ten thousand residents. The goal is two million by twenty forty-five.",
+  "cap": "Today its core has about 10,000 residents. The goal is 2 million by 2045.",
+  "mood": "wow",
+  "value": 2,
+  "unit": "million",
+  "label": "people by 2045 (goal)",
+  "sub": "today: about 10,000"
+ },
+ {
+  "scene": "test",
+  "type": "title",
+  "say": "Critics fear a ghost city. The government plans to declare it the political capital by twenty twenty-eight.",
+  "cap": "Critics fear a ghost city. The government plans to declare it the political capital by 2028.",
+  "kicker": "The test",
+  "text": "Ghost city or capital?",
+  "accent_line": 1,
+  "size": 112,
+  "icon": "city",
+  "mood": "think"
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: as seas rise, more countries may face the same choice. Wall in the capital, or move it.",
+  "cap": "The future idea: as seas rise, more countries may face the same choice. Wall in the capital, or move it.",
+  "kicker": "The big idea",
+  "text": "Wall it in, or move it?",
+  "accent_line": 1,
+  "size": 112,
+  "icon": "globe",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

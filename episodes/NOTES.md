@@ -234,3 +234,26 @@
   E16 BATCH: 032 Kiruna → 19:00 IST (vzlA1JlvSUg). Planned but not uploaded: 033 spaced 15:00, 034 batch 19:00, 035 spaced 17:00,
   036 batch 19:00. Order followed the task's oldest-NNN-first rule, so 035 (the "upload FIRST" note) is still queued.
   OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
+- 2026-12-10 (run 05:18 IST, Thu): ANALYTICS OK (1 core call for 33 ids, 1 traffic call, 1 retention curve — 030 returned no rows, channel total).
+  Channel: 4 subscribers, 3,392 views in the last 30 days (= lifetime), 487 watch-minutes (Shorts); long-form compilation Khhvdu_kaOc ≈ 0 views.
+  Windsor trial reads only 30 days back (a 90-day request errors).
+  KEY FINDING 13 — THE FEED HAS STOPPED TESTING NEW SHORTS: 022–031 (10 Shorts, posted 12-07 → 12-08) got ~40 SHORTS-feed views in total; only
+  030 got a small test (31) and failed it (9% engaged). The last real feed tests were 017/018 on 12-06. Possible causes: the 9-upload day on 12-06
+  cooled distribution, or the channel is simply in a low-trust phase. Not a spam warning (no notice from YouTube).
+  KEY FINDING 14 — SEARCH IS NOW THE RELIABLE SOURCE: 025 Delhi–Mumbai Expressway 19/20 views from search, 026 Messina 8/8, 028 Gibraltar 6/6,
+  010 sand battery 23 search (> its 20 feed), 011 PFBR 17 search after its re-title. Named projects + searchable title = a steady long tail.
+  E17 re-titles (12-08 batch, ~48 h): 011 PFBR ~9 → 20 (search, "India's reactor that makes more fuel than it burns"), 014 4 → 10, 012 5 → 6,
+  001/006/007/016 unchanged. A searchable name/claim title is the only re-title that moved views. Final read 12-11.
+  RE-TITLES TODAY (E17c, name-first for search, 72 h, below median): 022 "Fervo Cape Station: drilling for heat, not oil", 023 "Lynetteholm:
+  Copenhagen's island against the sea", 024 "Dholera chip fab: India's first big chip plant", 027 "Helion fusion: Microsoft's power from a star",
+  029 "Great Nicobar port: India's answer to Singapore?" (hashtags kept). Old titles: see each upload.json. Compare 12-13.
+  E16 at ~60 h: batch 025/027/029 = 20/0/0 vs spaced 026/028/030 = 8/6/35 — no feed tests either way, so no real signal; final verdict 12-12 (031/032).
+  UPLOAD: tried 035 at 05:2x IST — "daily YouTube upload limit for this team: 1 upload a day. 0 remain". OWNER ACTION still open: Windsor plan.
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day limit, queue already 4 deep (033–036), feed not testing even 1/day, previous runs comfortable.
+  Made 037 Pinnapuram water battery (classic navy, am_fenrir, 38 s, Indian — transformation hook "the sun pushes a lake uphill", 10,080 MWh counter)
+  and 038 Nusantara sinking capital (blueprint + Bolt, af_heart, 41 s — 2nd blueprint test, searchable name in title). Styles 1 classic / 1 blueprint.
+  Dropped (sources disagree): Pinnapuram pumped-storage MW (PIB 1,680 vs 1,200 phase 1) and solar/wind MW; Jakarta sinking rate (4.9 cm vs 11 in/yr);
+  Nusantara cost ($34 vs $35 bn). Research: 3 searches + 2 fetch agents.
+  UPLOAD ORDER FOR THE 13:41 UPLOADER (1/day): 035 FIRST (E15 follow-up of 017, overdue), then 036, 033, 034, 037, 038. Queue = 6 days (to 15 Dec).
+- NEXT RUN: (1) analytics: 031/032 at 24–72 h, 035 if live; E16 final verdict 12-12; 12-08 re-titles final 12-11. (2) Make 2 at most (queue 6).
+  (3) If the feed still isn't testing, lean harder into SEARCH: named projects people type, name-first titles, "<name> explained" line 1.
