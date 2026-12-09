@@ -32,7 +32,7 @@
 - 2026-12-07 · 029-great-nicobar-port · 07 Dec 19:00 IST (scheduled) · E16-batch · sketch · paper · am_michael · stakes + "so…" line 2 (Colombo/Singapore → India) · E13-style:sketch (same recipe) · https://www.youtube.com/watch?v=jPqj6T1pjiU
 - 2026-12-08 · 030-brahmaputra-underwater-tunnel · 08 Dec 07:30 IST (scheduled) · E16-spaced · classic · rust · bm_george · transformation hook (6 h → 20 min) + "the trick" line 2 · control (recipe 12-06) · https://www.youtube.com/watch?v=4uEFB9xhBZw
 - 2026-12-08 · 031-ladakh-13gw-sky-power · 08 Dec 19:00 IST (scheduled) · E16-batch · sketch · paper · af_heart · transformation (Ladakh sun → Haryana lights) + "so…" line 2 · E13-style:sketch · https://www.youtube.com/watch?v=qYz-CL-6ZNw
-- 2026-12-08 · 032-kiruna-moving-town · QUEUED · blueprint (NEW STYLE) · blueprint · am_michael · paradox hook (a town that moves) + church twist line 2 · E13-style:blueprint · QUEUED
+- 2026-12-08 · 032-kiruna-moving-town · 09 Dec 19:00 IST (scheduled) · E16-batch · blueprint (NEW STYLE) · blueprint · am_michael · paradox hook (a town that moves) + church twist line 2 · E13-style:blueprint · https://www.youtube.com/watch?v=vzlA1JlvSUg
 - 2026-12-08 · 033-grand-paris-express · QUEUED · classic · graphite · am_fenrir · paradox hook (metro around the city, not into it) + "so…" line 2 · control (recipe 12-06) · QUEUED
 - 2026-12-08 · 034-neom-green-hydrogen · QUEUED · cinema · space · bm_george · paradox hook (oil exporter exports sunshine) + India angle · E13-style:cinema · QUEUED
 - 2026-12-09 · 035-brevik-captured-cement · QUEUED (upload FIRST) · cinema (NEW `capture` scene) · space · af_heart · "impossible" claim (cement smokes even on sunshine) + why line 2 + India angle · E15-followup:017 · QUEUED

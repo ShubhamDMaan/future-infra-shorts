@@ -229,3 +229,8 @@
   Queue = 5 days (through 13 Dec). Don't make more than 1 new Short a day while the queue is ≥ 4 and the limit holds.
 - NEXT RUN: (1) analytics: 025–031 at 24–72 h (E16 verdict due 12-12), 022–024 at 72 h, 008–011 at 7 d (12-10). (2) If 035 is live,
   read its 24 h. (3) Make 1–2 Shorts at most; prioritise another 017-pattern Short (cinema, heavy industry/energy + India) if 035 tests well.
+- 2026-12-09 (uploader 13:42 IST): 1 scheduled, 4 still queued (033, 034, 035, 036). Windsor team limit hit on the 2nd upload:
+  "daily YouTube upload limit for this team: 1 upload a day. 0 remain" — real ceiling today = 1.
+  E16 BATCH: 032 Kiruna → 19:00 IST (vzlA1JlvSUg). Planned but not uploaded: 033 spaced 15:00, 034 batch 19:00, 035 spaced 17:00,
+  036 batch 19:00. Order followed the task's oldest-NNN-first rule, so 035 (the "upload FIRST" note) is still queued.
+  OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
