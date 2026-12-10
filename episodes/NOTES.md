@@ -257,3 +257,7 @@
   UPLOAD ORDER FOR THE 13:41 UPLOADER (1/day): 035 FIRST (E15 follow-up of 017, overdue), then 036, 033, 034, 037, 038. Queue = 6 days (to 15 Dec).
 - NEXT RUN: (1) analytics: 031/032 at 24–72 h, 035 if live; E16 final verdict 12-12; 12-08 re-titles final 12-11. (2) Make 2 at most (queue 6).
   (3) If the feed still isn't testing, lean harder into SEARCH: named projects people type, name-first titles, "<name> explained" line 1.
+- 2026-12-10 (uploader 13:41 IST): 1 scheduled, 5 still queued (034, 035, 036, 037, 038). Windsor team limit hit on the 2nd upload again
+  ("1 upload a day. 0 remain") — real ceiling today = 1. E16 BATCH: 033 Grand Paris Express → 19:00 IST (BhqSmi4hmtI).
+  Planned but not uploaded: 034 spaced 15:00. Oldest-NNN-first rule followed, so 035 ("upload FIRST") is still queued.
+  E16 test window (7–10 Dec) ends today; from 12-11 spaced plan only. OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
