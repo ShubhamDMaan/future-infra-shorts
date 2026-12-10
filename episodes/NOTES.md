@@ -261,3 +261,25 @@
   ("1 upload a day. 0 remain") — real ceiling today = 1. E16 BATCH: 033 Grand Paris Express → 19:00 IST (BhqSmi4hmtI).
   Planned but not uploaded: 034 spaced 15:00. Oldest-NNN-first rule followed, so 035 ("upload FIRST") is still queued.
   E16 test window (7–10 Dec) ends today; from 12-11 spaced plan only. OWNER ACTION still open: Windsor.ai plan allows 1 upload/day.
+- 2026-12-11 (run 05:18 IST, Fri): ANALYTICS OK (1 core call for all ids, 1 traffic call, 030 retention = no rows, channel total).
+  Channel: 4 subscribers, 3,481 views (30 days = lifetime), 495 watch-minutes; long-form Khhvdu_kaOc still ≈0 (0 watch hours).
+  7-DAY 012–016: all small (012 6, 013 54 failed feed test 19% engaged, 014 10, 015 owner's Chuo 130 / 22% engaged, 016 2).
+  72 h: 030 Brahmaputra got a 2nd small feed wave (35 → 66) but only 17% engaged; 031 Ladakh 8 views (failed) → RE-TITLED name-first
+  ("Ladakh 13 GW solar: power from the roof of India"). 032 (~34 h) and 033 (~10 h): no rows yet — read next run.
+  E17 FINAL (12-08 re-titles at 72 h): 011 → 22 (19 search, 90% avg viewed), 014 → 10, 001 → 8; others ±1. Name/claim titles add a search
+  tail. 12-10 name-first batch already moving (022 → 20, 023 → 13). Search now brings more views per day than the feed for new Shorts.
+  KEY FINDING 15 — the feed is still not testing us: since 12-06 only 030 (66) got a meaningful feed sample. Growth today = search tail.
+  Answer: every upload is name-first + searchable from 039 on (E19), and pick projects people actually type (Jeddah Tower, Vadhavan).
+  UPLOAD: tried 035 at 05:2x IST — "1 upload a day. 0 remain" (team plan limit unchanged). OWNER ACTION still open: Windsor plan (1/day caps
+  the channel at ~20 more Shorts before 31 Dec; Basic plan allows 100/day).
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day limit, queue already 5 deep (now 7: 034–040, through ~17 Dec), feed not testing extra
+  Shorts, previous runs comfortable. Effort went into one new cinema scene instead.
+  Made 039 Jeddah Tower (cinema, bm_george, 42 s — NEW cinema scene `tower`: supertall vs Burj Khalifa against a 1 km line; phases frozen /
+  climb / full with wind) and 040 Vadhavan port (sketch + Bolt, am_michael, 42 s, Indian). Styles 1 cinema / 1 sketch; Indian 1/2.
+  Both ran 42 s (over the 30–36 target) — trim next time. Research: 2 searches + 1 fetch agent.
+  Dropped (sources disagree / single source): Jeddah floor count (157 vs 167), exact height (1,008 m one source; "above 1,000 m" both),
+  pause causes (costs vs arrests/COVID), 59 lifts; Vadhavan cost (₹76,200 vs ₹76,220 cr → "about ₹76,000 crore"), draft depth (not on source).
+  No new style this week yet (blueprint 12-08); next new style due ~12-15 if usage allows (top idea: chalkboard lecture or comic panels).
+  UPLOAD ORDER (1/day, uploader takes oldest first): 034, 035, 036, 037, 038, 039, 040.
+- NEXT RUN: (1) analytics: 032/033 at 24–72 h, 034 at 24 h if live; 017–021 7 d (12-13); E17b/E17c re-title finals 12-12/12-13; E16 verdict 12-12.
+  (2) Make 2 (queue 7) — or 1 if the queue reaches 8; trim to ≤ 36 s. (3) Keep name-first titles; pick high-search projects.

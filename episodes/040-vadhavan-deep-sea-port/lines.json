@@ -1,0 +1,96 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "India is building a port out in the sea that's meant to rank among the ten biggest on Earth.",
+  "cap": "India is building a port out in the sea that's meant to rank among the 10 biggest on Earth.",
+  "kicker": "Vadhavan, Maharashtra",
+  "text": "A top-10 port, built in the sea",
+  "accent_line": 1,
+  "size": 100,
+  "icon": "ship",
+  "mood": "wow"
+ },
+ {
+  "scene": "trick",
+  "type": "versus",
+  "say": "The trick is deep water. It's built on land raised from the sea, so the world's giant ships can sail straight in.",
+  "cap": "The trick: deep water. Built on land raised from the sea, so giant ships sail straight in.",
+  "left": {
+   "icon": "ship",
+   "label": "Mega ships"
+  },
+  "right": {
+   "icon": "drop",
+   "label": "Deep water"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 298,
+  "unit": "million t",
+  "label": "cargo a year, planned",
+  "sub": "about 23 million containers",
+  "icon": "ship",
+  "mood": "wow",
+  "say": "Planned capacity: two hundred and ninety-eight million tonnes of cargo a year. About twenty-three million containers.",
+  "cap": "Planned: 298 million tonnes of cargo a year. About 23 million containers (TEU)."
+ },
+ {
+  "scene": "build",
+  "type": "icons",
+  "title": "What's going in",
+  "items": [
+   {
+    "icon": "ship",
+    "label": "9 terminals"
+   },
+   {
+    "icon": "bridge",
+    "label": "10 km sea wall"
+   }
+  ],
+  "mood": "talk",
+  "say": "Nine container terminals, each a kilometre long, behind a ten-kilometre wall in the sea.",
+  "cap": "9 container terminals, each 1 km long, behind a 10 km breakwater in the sea."
+ },
+ {
+  "scene": "west",
+  "type": "icons",
+  "title": "Facing west",
+  "items": [
+   {
+    "icon": "globe",
+    "label": "Europe"
+   },
+   {
+    "icon": "train",
+    "label": "Russia"
+   }
+  ],
+  "mood": "talk",
+  "say": "And it faces west, toward the trade corridors India is planning to Europe and to Russia.",
+  "cap": "And it faces west: toward India's planned trade corridors to Europe (IMEC) and Russia (INSTC)."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "India's front door to the world's sea lanes",
+  "accent_line": 1,
+  "size": 92,
+  "icon": "globe",
+  "mood": "happy",
+  "say": "The future idea: the world's biggest ships calling straight at India's own front door.",
+  "cap": "The future idea: the world's biggest ships calling straight at India's own front door."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

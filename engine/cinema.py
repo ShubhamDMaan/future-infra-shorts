@@ -17,6 +17,8 @@ Scene types (plus the usual say/cap):
             well drills down and sideways through hot rock; "loop" shows water in, steam up, turbine spinning
   capture:  {"phase": "emit"|"capture"|"store", "head": "...", "kicker": "..."}  cement kiln: CO2 from fire + rock;
             half bent into a capture tower; shipped and pumped under the seabed (added 2026-12-09)
+  tower:    {"phase": "frozen"|"climb"|"full", "built": 0.27, "from": 0.27, "head": "...", "floor_lab": "FLOOR 63",
+            "ref_lab": "...", "ref_h": 0.828}  supertall skyscraper vs a reference tower against a 1 km line (added 2026-12-11)
 Any scene: "kicker" (small caps label), "head" (big headline; words wrapped in *stars* are amber).
 pip install pycairo
 """
@@ -675,8 +677,118 @@ def sc_capture(c, p, t, dur):
     if p.get("kicker"): kicker(c, p["kicker"], 185, t)
     headline(c, p.get("head", ""), 345, t, 80)
 
+def sc_tower(c, p, t, dur):
+    """Supertall skyscraper vs a reference tower, drawn to scale (added 2026-12-11). p: head, kicker, phase:
+    'frozen' tower stuck at `built` (0-1 of its planned height), icy tint, idle crane, label `floor_lab`
+    'climb'  tower grows from `from` to `built` with a working crane; reference tower appears beside it
+    'full'   finished ghost-to-solid tower past the 1 km line, wind streaks at the top.
+    Optional: ref_lab ("BURJ KHALIFA 828 m"), ref_h (fraction of the 1 km line), line_lab ("1 KILOMETRE")."""
+    ph = p.get("phase", "climb")
+    gy, top = 1270, 470                       # ground and the 1 km line
+    km = gy - top
+    a0 = ease(t / 0.4)
+    # skyline + ground
+    rng2 = random.Random(3)
+    for k in range(26):
+        bw = rng2.randint(40, 90); bh = rng2.randint(40, 190); bx = k * 44 - 20
+        c.set_source_rgb(0.07, 0.09, 0.15); c.rectangle(bx, gy - bh, bw, bh); c.fill()
+        for wy in range(gy - bh + 12, gy - 8, 22):
+            if rng2.random() < 0.35:
+                c.set_source_rgba(1.0, 0.8, 0.45, 0.5); c.rectangle(bx + 8 + rng2.randint(0, max(1, bw - 20)), wy, 6, 8); c.fill()
+    c.set_source_rgb(0.04, 0.05, 0.09); c.rectangle(0, gy, W, H - gy); c.fill()
+    # 1 km dashed line
+    la = ease((t - 0.2) / 0.6)
+    c.set_dash([18, 14]); c.set_source_rgba(*AMBER, 0.85 * la); c.set_line_width(4)
+    c.move_to(60, top); c.line_to(W - 60, top); c.stroke(); c.set_dash([])
+    text(c, p.get("line_lab", "1 KILOMETRE"), 70, top - 18, 30, AMBER, la, align="l", spacing=3)
+    # reference tower (Burj-like stepped spire) on the left
+    if ph in ("climb", "full"):
+        ra = ease((t - 0.3) / 0.6) if ph == "climb" else 1.0
+        rh = km * p.get("ref_h", 0.828) * ease((t - 0.3) / 0.9) if ph == "climb" else km * p.get("ref_h", 0.828)
+        rx = 300
+        for k, (wf, hf) in enumerate([(1.0, 0.0), (0.8, 0.22), (0.6, 0.45), (0.42, 0.65), (0.25, 0.8), (0.1, 0.92)]):
+            y0 = gy - rh * hf
+            y1 = gy - rh * (([0.22, 0.45, 0.65, 0.8, 0.92, 1.0])[k])
+            hw = 60 * wf
+            g = cairo.LinearGradient(rx - hw, 0, rx + hw, 0)
+            g.add_color_stop_rgba(0, 0.3, 0.34, 0.42, ra); g.add_color_stop_rgba(0.5, 0.62, 0.66, 0.74, ra); g.add_color_stop_rgba(1, 0.24, 0.27, 0.35, ra)
+            c.set_source(g); c.rectangle(rx - hw, y1, 2 * hw, y0 - y1); c.fill()
+        c.set_source_rgba(0.75, 0.78, 0.85, ra); c.set_line_width(4)
+        c.move_to(rx, gy - rh); c.line_to(rx, gy - rh - 6); c.stroke()
+        text(c, p.get("ref_lab", "BURJ KHALIFA · 828 m"), rx, gy - rh - 26, 28, MUTED, ra, spacing=2)
+    # main tower on the right: tapering blade, built part solid, rest a ghost outline
+    tx, base_hw = 720, 95
+    full_h = km * 1.03
+    if ph == "frozen":
+        bf = p.get("built", 0.27)
+    elif ph == "climb":
+        bf = p.get("from", 0.27) + (p.get("built", 0.47) - p.get("from", 0.27)) * ease((t - 0.2) / 1.6)
+    else:
+        bf = clamp(0.47 + 0.53 * ease((t - 0.1) / 1.4), 0, 1)
+    def hw_at(h):                              # half width at height fraction h
+        return base_hw * (1 - h) ** 0.85 + 3
+    # ghost outline of the full design
+    c.set_source_rgba(*CYAN, 0.35 * a0); c.set_line_width(3); c.set_dash([10, 10])
+    c.move_to(tx - hw_at(0), gy)
+    for i in range(41):
+        h = i / 40; c.line_to(tx - hw_at(h), gy - full_h * h)
+    for i in range(40, -1, -1):
+        h = i / 40; c.line_to(tx + hw_at(h), gy - full_h * h)
+    c.close_path(); c.stroke(); c.set_dash([])
+    # built part
+    bh = full_h * bf
+    icy = ph == "frozen"
+    g = cairo.LinearGradient(tx - base_hw, 0, tx + base_hw, 0)
+    if icy:
+        g.add_color_stop_rgb(0, 0.25, 0.35, 0.48); g.add_color_stop_rgb(0.45, 0.6, 0.75, 0.88); g.add_color_stop_rgb(1, 0.2, 0.28, 0.4)
+    else:
+        g.add_color_stop_rgb(0, 0.28, 0.34, 0.44); g.add_color_stop_rgb(0.45, 0.78, 0.84, 0.92); g.add_color_stop_rgb(1, 0.22, 0.26, 0.36)
+    c.set_source(g)
+    c.move_to(tx - hw_at(0), gy)
+    for i in range(41):
+        h = bf * i / 40; c.line_to(tx - hw_at(h), gy - full_h * h)
+    for i in range(40, -1, -1):
+        h = bf * i / 40; c.line_to(tx + hw_at(h), gy - full_h * h)
+    c.close_path(); c.fill()
+    # floor lines + twinkling windows on the built part
+    for k in range(int(bh // 26)):
+        y = gy - 13 - k * 26; h = (gy - y) / full_h; w = hw_at(h)
+        c.set_source_rgba(0, 0, 0, 0.18); c.set_line_width(2); c.move_to(tx - w, y); c.line_to(tx + w, y); c.stroke()
+        if not icy and (k * 7 + int(t * 3)) % 5 == 0:
+            c.set_source_rgba(1.0, 0.85, 0.5, 0.7); c.rectangle(tx - w * 0.5 + (k * 13) % max(1, int(w)), y - 9, 8, 7); c.fill()
+    # spine highlight
+    c.set_source_rgba(1, 1, 1, 0.25); c.set_line_width(3); c.move_to(tx, gy); c.line_to(tx, gy - bh); c.stroke()
+    ty = gy - bh
+    if ph in ("frozen", "climb") and bf < 0.98:  # crane on top
+        sw = 0.0 if icy else math.sin(t * 1.3) * 0.25
+        c.set_source_rgba(*(MUTED if icy else AMBER), 1.0); c.set_line_width(6)
+        c.move_to(tx, ty); c.line_to(tx, ty - 90); c.stroke()
+        c.save(); c.translate(tx, ty - 85); c.rotate(sw)
+        c.move_to(-60, 0); c.line_to(150, 0); c.stroke()
+        c.set_line_width(2); c.move_to(120, 0); c.line_to(120, 50 + 15 * math.sin(t * 2)); c.stroke()
+        c.restore()
+        if not icy: glow(c, tx, ty - 90, 30, AMBER, 0.6 + 0.3 * math.sin(t * 6))
+    if icy:
+        lab = p.get("floor_lab", "FLOOR 63")
+        rounded(c, tx + 70, ty - 30, 250, 64, 14); c.set_source_rgba(0.6, 0.8, 1.0, 0.2 * a0); c.fill()
+        text(c, lab, tx + 195, ty + 14, 36, (0.75, 0.9, 1.0), a0, spacing=2)
+        for i in range(30):                    # drifting dust/frost over a stalled site
+            u = (i / 30 + t * 0.05) % 1
+            c.set_source_rgba(0.8, 0.9, 1.0, 0.25); c.arc(tx - 200 + (i * 53) % 420, ty - 40 + u * 260, 3, 0, 6.283); c.fill()
+    if ph == "full":
+        tip_a = clamp((bf - 0.95) * 20)
+        glow(c, tx, gy - full_h, 60, CYAN, 0.8 * tip_a)
+        for i in range(14):                    # wind streaks across the top third
+            u = (i / 14 + t * 0.6) % 1
+            y = top - 30 + (i * 47) % 300
+            c.set_source_rgba(0.75, 0.9, 1.0, 0.45 * (1 - abs(u - 0.5) * 2) * tip_a); c.set_line_width(3)
+            c.move_to(-100 + u * (W + 200), y); c.line_to(-100 + u * (W + 200) + 140, y + 6 * math.sin(i)); c.stroke()
+    if p.get("kicker"): kicker(c, p["kicker"], 185, t)
+    headline(c, p.get("head", ""), 300, t, 84)
+
 SCENES = dict(sun=sc_sun, torus=sc_torus, flow=sc_flow, scale=sc_scale, timeline=sc_timeline,
-              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge, drill=sc_drill, capture=sc_capture)
+              earth=sc_earth, cta=sc_cta, furnace=sc_furnace, gauge=sc_gauge, drill=sc_drill, capture=sc_capture,
+              tower=sc_tower)
 
 def frame(sc, t, dur, g, total):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)

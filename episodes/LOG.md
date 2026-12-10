@@ -39,3 +39,5 @@
 - 2026-12-09 · 036-bharat-small-reactors · QUEUED · sketch · paper · am_michael · stakes hook (reactor next to the steel mill) + "so…" line 2 · control (recipe 12-09) · QUEUED
 - 2026-12-10 · 037-pinnapuram-water-battery · QUEUED · classic · navy · am_fenrir · transformation hook (sun pushes a lake uphill) + "because…" line 2 · control (recipe 12-09) · QUEUED
 - 2026-12-10 · 038-nusantara-sinking-capital · QUEUED · blueprint · blueprint · af_heart · stakes hook (capital fleeing a sinking city) + 40% line 2 · E13-style:blueprint (2nd test) · QUEUED
+- 2026-12-11 · 039-jeddah-tower-one-kilometre · QUEUED · cinema (NEW `tower` scene) · space · bm_george · stall-and-restart hook (frozen at floor 63) + "climbing again" line 2 + imagine ending · E19-search-name-first (named supertall) · QUEUED
+- 2026-12-11 · 040-vadhavan-deep-sea-port · QUEUED · sketch · paper · am_michael · record-breaker (top-10 port built in the sea) + "the trick" line 2 · control (recipe 12-10, Indian, name-first title) · QUEUED
