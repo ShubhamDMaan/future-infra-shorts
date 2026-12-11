@@ -105,7 +105,7 @@ a weekly long-form compilation every Sunday.
 - If the run hits a usage limit, stop cleanly after the Shorts already finished; report what was skipped.
 
 ## Visual styles — never look like a template
-Two styles exist; more should be added over time.
+Five styles exist (classic, cinema, sketch, blueprint, chalkboard); more should be added over time.
 - **classic**: animated diagrams on dark backgrounds (`theme` rotates). Default engine.
 - **cinema** (added 2026-12-04, owner asked for very high quality animation): full animated vector scenes in
   `engine/cinema.py` (pycairo: `pip install --break-system-packages pycairo`) — glowing light, particles, shaded 3D-ish
@@ -115,6 +115,9 @@ Two styles exist; more should be added over time.
   per topic; this is the flagship style.
 - **blueprint** (added 2026-12-08): `"style": "blueprint"` on line 1 — the sketch scenes and Bolt, re-inked as white drafting
   lines on blue grid paper with a title block and amber highlighter (grade in `engine/doodle.py`). Same scene specs as sketch.
+- **chalkboard** (added 2026-12-12): `"style": "chalkboard"` on line 1 — the sketch scenes and Bolt chalked onto a green slate board
+  (erased-chalk haze, grainy chalk lines, yellow chalk highlights, wooden frame and ledge). Grade in `engine/doodle.py`. Same scene specs
+  as sketch. Suits "lecture" angles (physics, how it works).
 - **sketch**: hand-drawn doodles on notebook paper, boiling ink lines, highlighter captions, and **Bolt** — the
   channel's mascot (teal body, orange hard hat) who talks in sync with the voice, points at the diagrams, waves at
   the end. Turn on with `"style": "sketch"` on line 1. Extra scene types: `icons` (1–3 doodles with labels) and

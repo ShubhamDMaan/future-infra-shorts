@@ -285,3 +285,25 @@
   (2) Make 2 (queue 7) — or 1 if the queue reaches 8; trim to ≤ 36 s. (3) Keep name-first titles; pick high-search projects.
 - 2026-12-11 (uploader, 13:4x IST): 1 scheduled, 6 still queued (035–040). Spaced plan (E16 batch test ended 12-10; no batch choice recorded):
   034 NEOM green hydrogen → 11 Dec 15:00 IST (_BbAjACWzN8). 035 then hit "1 upload a day. 0 remain" — real ceiling today = 1 (unchanged).
+- 2026-12-12 (run 05:18 IST, Sat): ANALYTICS OK (1 core call, 1 traffic call, 1 retention call for 030+032, channel total). Channel: 4 subscribers,
+  3,526 views (30 days = lifetime ≈ 90-day), 505 watch-minutes; long-form Khhvdu_kaOc ≈ 0 views (0 watch hours).
+  72 h: 032 Kiruna (blueprint) got a 13-view feed sample and failed it (13% engaged, 16% avg viewed) → RE-TITLED name-first
+  ("Kiruna: the Swedish town that is moving east"). 033 (~34 h) and 034 (~14 h): no rows yet — read next run.
+  030 Brahmaputra 3rd small feed wave (82 views, 20% engaged). Retention: hook 108%, mid 38%, end 8%, −30 pts at line 2 ("The trick: …go
+  under it") — a line 2 that EXPLAINS still leaks; line 2 must raise stakes or reveal a conflict (Finding 16, see 041/042 line 2s).
+  E17b FINAL (question re-titles 019/020/021): 13 → 16, 1 → 2, 1 → 3 — flat. Question titles don't earn search; name-first does (E17, E17c).
+  E16 FINAL (batch vs spaced, 7–10 Dec): batch 025/027/029/031/032 = 34/0/4/10/15 views; spaced 026/028/030 = 12/11/82. Only one feed test in the
+  whole window (spaced 030), so no measurable difference. VERDICT FOR THE OWNER: keep spaced; with Windsor's 1 upload/day the question is moot anyway.
+  QUEUE RE-TITLED (not yet uploaded) to name-first: 035 "Brevik CCS: …", 036 "Bharat Small Reactor: …", 037 "Pinnapuram: …", 038 "Nusantara: …".
+  UPLOAD: tried 035 at ~05:20 IST — "1 upload a day. 0 uploads remain today" (team plan limit unchanged). OWNER ACTION still open: Windsor plan.
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day limit; queue now 8 (035–042, through ~19 Dec); the feed isn't testing extra Shorts; previous
+  runs comfortable — so spare effort went into a NEW STYLE instead of count.
+  NEW STYLE BUILT: CHALKBOARD ("style": "chalkboard") — sketch scenes chalked on a green slate (erased-chalk haze, grainy chalk lines, yellow chalk
+  highlights, pastel colours, wooden frame + chalk ledge); Bolt keeps his colours. Per-frame grade in engine/doodle.py (cheap). Key frames checked: clean.
+  Made 041 IIT Madras hyperloop tube (chalkboard + Bolt, af_heart, 32 s, Indian — "test first, believe later" angle, minister's own "nascent" as line-2
+  tension) and 042 Stad Ship Tunnel (classic steel, am_fenrir, 35 s — 50 m counter at frame 0, "cancelled, then saved" twist). Both ≤ 36 s as planned.
+  Research: 2 searches + 1 fetch agent. Dropped: hyperloop length 422 m (Deccan Herald) vs 410 m (others → 410), "world's longest" (future tense only),
+  Wikipedia's 1.8 km/49 m Stad dimensions (used Kystverket 1.7 km / 50 m / 36 m), opening year 2031 (Wikipedia only → "early 2030s").
+  UPLOAD ORDER (1/day, oldest first): 035, 036, 037, 038, 039, 040, 041, 042.
+- NEXT RUN: (1) analytics: 033/034 at 24–72 h, 035 at 24 h if live; 017–021 at 7 d (12-13); E17c final 12-13; 031 re-title 12-14; 032 re-title 12-15.
+  (2) Queue is 8 deep: make 2 (task minimum) only if both are genuinely strong; keep ≤ 36 s. (3) Next new style ~12-19 (comic panels or isometric city).

@@ -1,0 +1,76 @@
+[
+ {
+  "scene": "hook",
+  "theme": "steel",
+  "type": "counter",
+  "value": 50,
+  "unit": "m tall",
+  "label": "a tunnel built for ships",
+  "sub": "Stad, Norway",
+  "say": "Norway is cutting a tunnel through a mountain, and it isn't for cars. It's for ships.",
+  "cap": "Norway is cutting a tunnel through a mountain. Not for cars. For ships."
+ },
+ {
+  "scene": "why",
+  "type": "shift",
+  "before": {
+   "when": "Today",
+   "what": "Wait days for the storm"
+  },
+  "after": {
+   "when": "Early 2030s",
+   "what": "Sail through the mountain"
+  },
+  "say": "Because the sea off Stad is Norway's most treacherous. Ships wait days to get past.",
+  "cap": "Because the Stad Sea is Norway's most treacherous. Ships often wait days to pass."
+ },
+ {
+  "scene": "twist",
+  "type": "title",
+  "kicker": "The twist",
+  "text": "Cancelled, then saved",
+  "accent_line": 1,
+  "size": 110,
+  "say": "Last year the government tried to halt it. Parliament pushed back, and in August the contract was signed.",
+  "cap": "2025: the government moved to halt it. Parliament pushed back. Aug 2026: contract signed."
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 1.7,
+  "decimals": 1,
+  "unit": "km",
+  "label": "through solid rock",
+  "sub": "36 m wide, sized for coastal-express ships",
+  "bar": true,
+  "say": "One point seven kilometres of rock, wide enough for Norway's coastal-express ships.",
+  "cap": "1.7 km through rock, 36 m wide: big enough for Hurtigruten-size coastal ships."
+ },
+ {
+  "scene": "cost",
+  "type": "counter",
+  "value": 8.6,
+  "decimals": 1,
+  "unit": "bn NOK",
+  "label": "approved cost ceiling",
+  "sub": "digging starts 2027",
+  "say": "Budget: about eight point six billion kroner. Digging starts in twenty twenty-seven.",
+  "cap": "Budget: about 8.6 billion kroner. Digging starts in 2027."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Too wild to tame? Go through the rock",
+  "accent_line": 1,
+  "size": 92,
+  "say": "The future idea: if a sea is too wild to tame, sail through the mountain beside it.",
+  "cap": "The future idea: if a sea is too wild to tame, sail through the mountain beside it."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

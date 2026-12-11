@@ -1,5 +1,6 @@
 """SKETCHBOOK style (and BLUEPRINT: "style": "blueprint" re-inks every sketch scene as white drafting lines on
-blue grid paper with an amber highlighter; Bolt keeps his colours):
+blue grid paper with an amber highlighter; Bolt keeps his colours; CHALKBOARD: "style": "chalkboard" chalks them
+onto a green slate board with grainy chalk lines, yellow chalk highlights and a wooden ledge):
 
 SKETCHBOOK style: hand-drawn doodles on paper, boiling ink lines, a mascot ("Bolt") who talks.
 
@@ -531,20 +532,72 @@ def blueprint_grade(img):
     out = out * (1 - keep) + col * keep
     return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
 
+# ---------- CHALKBOARD style (2026-12-12): the sketch scenes chalked onto a green slate board ----------
+CHALK = False
+CK_BG = np.array((38, 66, 54), np.float32)
+CK_LINE = np.array((240, 241, 232), np.float32)
+CK_YEL = np.array((252, 226, 120), np.float32)
+_ck = {}
+def chalk_board():
+    if "bg" not in _ck:
+        rng = np.random.default_rng(11)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.hypot((xx - W / 2) / W, (yy - H / 2) / H)
+        base = CK_BG[None, None, :] * (1.10 - 0.55 * r[..., None] ** 2)
+        # erased-chalk haze: big soft smudges of old lessons
+        sm = rng.normal(0, 1, (H // 64, W // 64)).astype(np.float32)
+        sm = np.asarray(Image.fromarray(sm).resize((W, H), Image.BICUBIC))
+        base += np.clip(sm, 0, None)[..., None] * 9
+        fine = rng.normal(0, 3.5, (H, W)).astype(np.float32)
+        base += fine[..., None]
+        img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), "RGB")
+        d = ImageDraw.Draw(img)
+        # faint ghost of an old equation, half erased, top left (texture, not content)
+        d.text((60, 210), "v = d / t", font=HAND(70), fill=(62, 92, 78))
+        d.text((W - 330, 1500), "E = mc²", font=HAND(64), fill=(60, 90, 76))
+        # wooden frame + chalk ledge
+        wood = (120, 78, 44)
+        for k, c in enumerate([(92, 58, 32), wood, (140, 94, 56)]):
+            d.rectangle([k * 6, k * 6, W - 1 - k * 6, H - 1 - k * 6], outline=c, width=6)
+        d.rectangle([0, H - 46, W, H], fill=wood)
+        d.rectangle([0, H - 46, W, H - 40], fill=(150, 104, 62))
+        for x0, c in [(120, (245, 245, 238)), (210, (252, 226, 120)), (W - 260, (255, 150, 150))]:
+            d.rounded_rectangle([x0, H - 62, x0 + 70, H - 46], 6, fill=c)
+        _ck["bg"] = np.asarray(img, np.float32)
+        _ck["paper"] = np.asarray(paper(), np.float32)
+        g = rng.uniform(0.62, 1.0, (H, W)).astype(np.float32)
+        _ck["grain"] = g[..., None]
+    return _ck["bg"], _ck["paper"], _ck["grain"]
+
+def chalk_grade(img):
+    bg, pap, grain = chalk_board()
+    a = np.asarray(img.convert("RGB"), np.float32)
+    L = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    Lp = pap @ np.array([0.299, 0.587, 0.114], np.float32)
+    dark = np.clip((Lp - L) / np.maximum(Lp - 45, 1), 0, 1)[..., None] * grain
+    chroma = (a.max(2) - a.min(2))
+    keep = np.clip((chroma - 45) / 40, 0, 1)[..., None]
+    yellow = ((a[..., 0] > 190) & (a[..., 1] > 150) & (a[..., 0] - a[..., 2] > 70) & (a[..., 1] - a[..., 2] > 40))[..., None]
+    out = bg * (1 - dark) + CK_LINE * dark
+    pastel = a * 0.7 + 255 * 0.3
+    col = np.where(yellow, bg * (1 - 0.55 * grain) + CK_YEL * 0.55 * grain, bg * 0.15 + pastel * 0.85)
+    out = out * (1 - keep) + col * keep
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+
 def frame(sc, t, dur, g, total, mouth, ta=None):
     ta = t if ta is None else ta
     img = paper().convert("RGBA")
     d = ImageDraw.Draw(img)
     chrome(img, d, (g + t) / total, t)
     b = SCENES[sc["type"]](img, d, sc, ta, dur) or {}
-    if BLUEPRINT:
+    if BLUEPRINT or CHALK:
         if sc.get("cap"):
             captions(img, ImageDraw.Draw(img), sc["cap"], t, dur)
-        img = blueprint_grade(img)
+        img = blueprint_grade(img) if BLUEPRINT else chalk_grade(img)
     d = ImageDraw.Draw(img)
     if b:
         bolt(d, b["cx"], b["cy"], b["s"], t + g, mouth, sc.get("mood", b.get("mood", "talk")), b.get("point"), b.get("wave", False))
-    if sc.get("cap") and not BLUEPRINT:
+    if sc.get("cap") and not (BLUEPRINT or CHALK):
         captions(img, d, sc["cap"], t, dur)
     return img.convert("RGB")
 

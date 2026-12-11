@@ -1,0 +1,78 @@
+[
+ {
+  "scene": "hook",
+  "style": "chalkboard",
+  "type": "title",
+  "say": "India has built a tube to test travel at airliner speed, on the ground.",
+  "cap": "India has built a 410-metre tube to test travel at airliner speed, on the ground.",
+  "kicker": "IIT Madras, Tamil Nadu",
+  "text": "A tube to beat the plane",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "pipe",
+  "mood": "wow"
+ },
+ {
+  "scene": "catch",
+  "type": "versus",
+  "say": "The catch? India's own Railway Minister calls hyperloop nascent. No safety rules exist yet.",
+  "cap": "The catch? India's Railway Minister calls hyperloop 'nascent'. No safety rules exist yet.",
+  "left": {
+   "icon": "train",
+   "label": "Rules: none yet"
+  },
+  "right": {
+   "icon": "pipe",
+   "label": "Tech: nascent"
+  },
+  "mood": "think"
+ },
+ {
+  "scene": "tube",
+  "type": "counter",
+  "value": 410,
+  "unit": "m",
+  "label": "Asia's longest hyperloop test tube",
+  "sub": "IIT Madras + Indian Railways",
+  "icon": "pipe",
+  "mood": "talk",
+  "say": "So IIT Madras students built one: four hundred and ten metres, Asia's longest hyperloop test tube.",
+  "cap": "So IIT Madras students built one: 410 m, Asia's longest hyperloop test tube."
+ },
+ {
+  "scene": "why",
+  "type": "icons",
+  "title": "Why a vacuum?",
+  "items": [
+   {
+    "icon": "pipe",
+    "label": "air pumped out"
+   },
+   {
+    "icon": "bolt",
+    "label": "almost no drag"
+   }
+  ],
+  "mood": "talk",
+  "say": "Pump the air out, and a pod barely feels drag. Plane speeds, on electricity.",
+  "cap": "Pump the air out, and a pod barely feels drag. Plane speeds, on electricity."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "say": "The future idea: test risky technology in your own tube, before buying anyone's promise.",
+  "cap": "The future idea: test risky technology in your own tube, before buying anyone's promise.",
+  "kicker": "The big idea",
+  "text": "Test first, believe later",
+  "accent_line": 1,
+  "size": 104,
+  "icon": "rocket",
+  "mood": "happy"
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

@@ -41,3 +41,5 @@
 - 2026-12-10 · 038-nusantara-sinking-capital · QUEUED · blueprint · blueprint · af_heart · stakes hook (capital fleeing a sinking city) + 40% line 2 · E13-style:blueprint (2nd test) · QUEUED
 - 2026-12-11 · 039-jeddah-tower-one-kilometre · QUEUED · cinema (NEW `tower` scene) · space · bm_george · stall-and-restart hook (frozen at floor 63) + "climbing again" line 2 + imagine ending · E19-search-name-first (named supertall) · QUEUED
 - 2026-12-11 · 040-vadhavan-deep-sea-port · QUEUED · sketch · paper · am_michael · record-breaker (top-10 port built in the sea) + "the trick" line 2 · control (recipe 12-10, Indian, name-first title) · QUEUED
+- 2026-12-12 · 041-iit-madras-hyperloop-tube · QUEUED · chalkboard (NEW STYLE) · chalkboard · af_heart · tension hook (a tube to beat the plane) + minister's "nascent" line 2 + "test first" idea · E13-style:chalkboard (1st test) · QUEUED
+- 2026-12-12 · 042-stad-ship-tunnel · QUEUED · classic · steel · am_fenrir · paradox hook (a tunnel for ships, 50 m counter at frame 0) + "cancelled, then saved" twist · control (recipe 12-11, name-first title) · QUEUED
