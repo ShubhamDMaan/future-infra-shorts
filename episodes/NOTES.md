@@ -283,3 +283,5 @@
   UPLOAD ORDER (1/day, uploader takes oldest first): 034, 035, 036, 037, 038, 039, 040.
 - NEXT RUN: (1) analytics: 032/033 at 24–72 h, 034 at 24 h if live; 017–021 7 d (12-13); E17b/E17c re-title finals 12-12/12-13; E16 verdict 12-12.
   (2) Make 2 (queue 7) — or 1 if the queue reaches 8; trim to ≤ 36 s. (3) Keep name-first titles; pick high-search projects.
+- 2026-12-11 (uploader, 13:4x IST): 1 scheduled, 6 still queued (035–040). Spaced plan (E16 batch test ended 12-10; no batch choice recorded):
+  034 NEOM green hydrogen → 11 Dec 15:00 IST (_BbAjACWzN8). 035 then hit "1 upload a day. 0 remain" — real ceiling today = 1 (unchanged).
