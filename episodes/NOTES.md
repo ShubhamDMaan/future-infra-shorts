@@ -307,3 +307,5 @@
   UPLOAD ORDER (1/day, oldest first): 035, 036, 037, 038, 039, 040, 041, 042.
 - NEXT RUN: (1) analytics: 033/034 at 24–72 h, 035 at 24 h if live; 017–021 at 7 d (12-13); E17c final 12-13; 031 re-title 12-14; 032 re-title 12-15.
   (2) Queue is 8 deep: make 2 (task minimum) only if both are genuinely strong; keep ≤ 36 s. (3) Next new style ~12-19 (comic panels or isometric city).
+- 2026-12-12 (uploader, 13:4x IST): 1 scheduled, 7 still queued (036–042). Spaced plan (no batch choice recorded): 035 Brevik CCS → 15:00 IST
+  (Z9bmjSi6Dvc). 036 refused right after: "1 upload a day. 0 uploads remain today" — real ceiling today = 1 success before the limit. OWNER ACTION still open: Windsor plan.
