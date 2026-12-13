@@ -337,3 +337,6 @@
   UPLOAD ORDER (1/day, oldest first): 036, 037, 038, 039, 040, 041, 042, 043, 044, then weekly-2026-50 if capacity allows.
 - NEXT RUN: (1) analytics: 034 at 72 h, 035/036 at 24 h, 022–029 at 7 d (12-14), 030/031 at 7 d (12-15); 031 re-title final 12-14. (2) Make 1–2 at
   most; consider moving 043/044 (concrete hooks) ahead of the paradox-hook 038/039 in the queue. (3) Next new style ~12-19.
+- 2026-12-13 (uploader, 13:4x IST): 1 scheduled, 8 Shorts still queued (037–044) + weekly-2026-50 (QUEUED-LOW). Spaced plan (no batch choice recorded):
+  036 Bharat Small Reactor → 15:00 IST (GBzY3YJIkv4; description re-set via update_video_details after upload). 037 refused right after:
+  "1 upload a day. 0 uploads remain today" — real ceiling today = 1 success before the limit. OWNER ACTION still open: Windsor plan.
