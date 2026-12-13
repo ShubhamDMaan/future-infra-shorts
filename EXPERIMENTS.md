@@ -85,6 +85,10 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
   line 2 must add conflict or stakes (a reversal, a rival, a risk). Name-first titles confirmed again (E17b question re-titles flat). New
   chalkboard style enters the E13 rotation (041). Keep ≤ 36 s.
 
+- (2026-12-13, from data) no change to the core recipe, one sharpening: three paradox/wordplay hooks in a row (030, 032, 033) failed small feed
+  samples at 11–20% engaged, while both 12-06 winners named a concrete physical industry or resource with stakes. Hooks = a concrete physical claim
+  with a number on screen at frame 0 (043 "gas plant → sunshine factory", 044 "200 million litres per ship"); no clever framings. Keep ≤ 36 s.
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
@@ -97,10 +101,13 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals; 035 Brevik cement (017 Stegra pattern) | 3 | 72 h: 020/021 1 view each — never tested (4th/5th uploads of the day), so the follow-up idea is untested, not failed. 035 queued first for 12-09 | — |
 | E17b re-titles 12-09 (free) | 019, 020, 021 → question style | 3 | 12-12: 13 → 16, 1 → 2, 1 → 3 (flat) | 2026-12-12 FINAL: question titles don't help; name-first stays the re-title style |
 | E16 batch vs spaced posting (owner, 7 Dec) | Uploader runs 7–10 Dec: alternate Shorts go live together at 19:00 IST (E16-batch) vs spaced 2 h apart (E16-spaced). Compare 24 h views, avg % viewed and Shorts-feed share per group, matched on style where possible. If batch ≥ spaced, recommend to the owner 2 batches/day (e.g. 13:00 + 19:00); else keep spaced. Uploader returns to spaced from 11 Dec unless the owner chooses batch. | 8 | final 12-12: batch 025/027/029/031/032 = 34/0/4/10/15 vs spaced 026/028/030 = 12/11/82; only one feed test (spaced 030) | 2026-12-12 FINAL: no measurable difference; keep spaced (moot under the 1 upload/day limit) |
-| E17c re-titles 12-10 (free) | 022, 023, 024, 027, 029 → name-first search titles ("<Project>: <hook>") | 5 | compare 12-13 | — |
+| E17c re-titles 12-10 (free) | 022, 023, 024, 027, 029 → name-first search titles ("<Project>: <hook>") | 5 | 12-13: 20 → 22, 13 → 13, 5 → 7, 0 → 0, 2 → 4 (all gains from search) | 2026-12-13 FINAL: small search tail; name-first stays default |
 | E13 blueprint 2nd test | 038 Nusantara (blueprint) vs 037 Pinnapuram (classic control) | 2 | queued | — |
 | E17c interim (12-11, ~24 h) | name-first re-titles 022–029 | 5 | 022 11 → 20, 023 8 → 13, 024 4 → 5, 027 0 → 0, 029 0 → 2 (+ un-retitled 025 20 → 29, 028 6 → 11 also growing via search) | final 12-13 |
 | E17d re-title 12-11 (free) | 031 → "Ladakh 13 GW solar: power from the roof of India" (name-first) | 1 | 8 views at re-title | compare 12-14 |
 | E19 name-first title at upload | 038 Nusantara, 039 Jeddah Tower, 040 Vadhavan (name-first) vs hook-only titles 030–037 | queued | measure 7-day YT_SEARCH views per Short | — |
 | E17e re-title 12-12 (free) | 032 Kiruna → "Kiruna: the Swedish town that is moving east" (name-first) | 1 | 15 views at re-title | compare 12-15 |
 | E13 chalkboard 1st test | 041 IIT Madras hyperloop (chalkboard, new style) vs 042 Stad Ship Tunnel (classic control) | 2 | queued | — |
+| E17f re-title 12-13 (free) | 033 → "Grand Paris Express: a metro that skips Paris" (name-first) | 1 | 45 views at re-title | compare 12-16 |
+| E20 hook concreteness (observational) | concrete physical claim + number (017, 018, 043, 044) vs paradox/wordplay (030, 032, 033, 038, 039) | 9 | 12-13: paradox 030/032/033 failed feed samples at 11–20% engaged; concrete 017/018 won at 43–58% | judge when 043/044 are live |
+| Weekly compilation 12-13 | weekly-2026-50 built, not uploaded (1/day slot kept for Shorts) | — | weekly-2026-49 ≈0 views after 6 days | upload only with spare capacity |

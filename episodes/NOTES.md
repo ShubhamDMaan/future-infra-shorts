@@ -309,3 +309,31 @@
   (2) Queue is 8 deep: make 2 (task minimum) only if both are genuinely strong; keep ≤ 36 s. (3) Next new style ~12-19 (comic panels or isometric city).
 - 2026-12-12 (uploader, 13:4x IST): 1 scheduled, 7 still queued (036–042). Spaced plan (no batch choice recorded): 035 Brevik CCS → 15:00 IST
   (Z9bmjSi6Dvc). 036 refused right after: "1 upload a day. 0 uploads remain today" — real ceiling today = 1 success before the limit. OWNER ACTION still open: Windsor plan.
+- 2026-12-13 (run 05:18 IST, Sun): ANALYTICS OK (1 core call, 1 traffic call, 033 retention = no rows, channel total). Channel: 4 subscribers, 3,591 views
+  (30 days = lifetime ≈ 90-day), 508 watch-minutes; long-form Khhvdu_kaOc still ≈0 (0 watch hours). 034/035 no rows yet (lag).
+  7-DAY FINALS 017–021: 017 Stegra 665 (58% engaged, cinema), 018 Ken-Betwa 256 (+1 sub, sketch), 019 18 (+1 sub), 020 2, 021 3. The winners were the
+  1st/2nd uploads of 12-06; the 4th/5th (020/021, proven hooks) were never tested — Finding 12 holds.
+  KEY FINDING 17 — THREE FEED SAMPLES IN A ROW FAILED AT THE HOOK: 030 (20% engaged), 032 Kiruna (13%), 033 Grand Paris (11%, 37 feed views). All three
+  hooks were paradox/clever framings ("a metro that skips Paris", "a town that moves"), while the two 12-06 winners named a concrete physical industry
+  or resource with stakes ("every steel beam was made by burning coal", "pour one river into another"). Lean: concrete physical claim + a number at
+  frame 0; no wordplay hooks. 033 also shows stayers watch well (66% avg) — the problem is the first second, not the body.
+  Search tail keeps growing on named projects: 025 Delhi–Mumbai Expressway 35 views (33 search), 022 Fervo 16 search, 028 Gibraltar 13, 026 Messina 12.
+  E17c FINAL (name-first re-titles 12-10): 022 20 → 22, 023 13 → 13, 024 5 → 7, 027 0 → 0, 029 2 → 4 — small, search-only gains; name-first stays default.
+  027 Helion has 0 views after 6 days — possibly never distributed; owner may want to check it in Studio.
+  RE-TITLED 033 at 72 h → "Grand Paris Express: a metro that skips Paris #France #GrandParisExpress #Shorts" (name-first). Compare 12-16.
+  UPLOAD: tried 036 at ~05:35 IST — "1 upload a day. 0 uploads remain today" (team plan limit unchanged). OWNER ACTION still open: Windsor plan.
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day limit; queue was 7 (036–042) and is now 9 (through ~21 Dec); feed isn't testing extra
+  same-day Shorts; previous runs comfortable, this run too (2 searches + 1 fetch agent, no limit warnings). With 18 days to 31 Dec and 1 upload/day,
+  the queue already covers most remaining slots: from tomorrow make 1–2 only if it would beat something in the queue, and reorder the queue by hook strength.
+  Made 043 Kakinada green ammonia (cinema, am_michael, 39 s, Indian — 017 pattern: a fossil fertiliser plant becomes a sunshine factory, first buyer
+  Germany's Uniper; links to queued 037 Pinnapuram) and 044 Panama Canal Río Indio (sketch + Bolt, bm_george, 39 s — "200 million litres per ship"
+  number hook, 36 → 18 ships/day stakes, "flood a valley, 2,500 people move" twist). Styles 1 cinema / 1 sketch; Indian 1/2.
+  Engine: cinema `furnace` scene now takes in_a/out_a/in_b/out_b label overrides (it was hard-wired COAL/CO₂ → HYDROGEN/WATER).
+  Dropped (sources disagree): Kakinada capacity (1 vs 1.5 vs 2 vs 3 Mt), start (2027 vs 2028), renewable GW (4.5 vs 7.5), electrolyser GW (single source);
+  Rio Indio tunnel length (single source). Both ran 39 s (target ≤ 36) because of the spoken follow line — cut a line next time.
+  SUNDAY COMPILATION: built weekly-2026-50 (6.3 min, 025–035, chapters in episodes/weekly-2026-50/upload.json) and committed, NOT uploaded — editor's call:
+  with 1 upload/day a compilation would cost a Short's slot, and weekly-2026-49 has earned ≈0 views/0 watch hours in 6 days. Upload it only on a day
+  with spare capacity (e.g. if the Windsor plan is upgraded).
+  UPLOAD ORDER (1/day, oldest first): 036, 037, 038, 039, 040, 041, 042, 043, 044, then weekly-2026-50 if capacity allows.
+- NEXT RUN: (1) analytics: 034 at 72 h, 035/036 at 24 h, 022–029 at 7 d (12-14), 030/031 at 7 d (12-15); 031 re-title final 12-14. (2) Make 1–2 at
+  most; consider moving 043/044 (concrete hooks) ahead of the paradox-hook 038/039 in the queue. (3) Next new style ~12-19.
