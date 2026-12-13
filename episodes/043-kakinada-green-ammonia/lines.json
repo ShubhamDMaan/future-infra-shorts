@@ -1,0 +1,90 @@
+[
+ {
+  "scene": "hook",
+  "style": "cinema",
+  "type": "furnace",
+  "phase": "coal",
+  "say": "India is turning a gas-burning fertiliser plant into a factory that bottles sunshine.",
+  "cap": "India is turning a gas-burning fertiliser plant into a factory that bottles sunshine.",
+  "kicker": "Kakinada, Andhra Pradesh",
+  "head": "From burning gas to bottling *sunshine*",
+  "in_a": "GAS",
+  "out_a": "CO₂",
+  "in_b": "SUN",
+  "out_b": "NH₃"
+ },
+ {
+  "scene": "twist",
+  "type": "furnace",
+  "phase": "swap",
+  "say": "And its first big buyer isn't in India. It's a German energy giant.",
+  "cap": "And its first big buyer isn't in India. It's a German energy giant.",
+  "kicker": "The twist",
+  "head": "First buyer: *Germany*",
+  "in_a": "GAS",
+  "out_a": "CO₂",
+  "in_b": "SUN",
+  "out_b": "NH₃"
+ },
+ {
+  "scene": "how",
+  "type": "furnace",
+  "phase": "h2",
+  "say": "Sun and wind split water into hydrogen, locked into ammonia: a fuel ships can carry.",
+  "cap": "Sun and wind split water into hydrogen, locked into ammonia: a fuel ships can carry.",
+  "kicker": "How it works",
+  "head": "Water + sun = *green* *ammonia*",
+  "in_a": "GAS",
+  "out_a": "CO₂",
+  "in_b": "SUN",
+  "out_b": "NH₃"
+ },
+ {
+  "scene": "night",
+  "type": "earth",
+  "say": "The catch: the sun sets. So a lake pumped uphill at Pinnapuram keeps it running through the night.",
+  "cap": "The catch: the sun sets. So a lake pumped uphill at Pinnapuram keeps it running at night.",
+  "kicker": "Night shift",
+  "head": "A *water* *battery* runs the night"
+ },
+ {
+  "scene": "size",
+  "type": "gauge",
+  "say": "Germany's Uniper has signed for up to five hundred thousand tonnes a year, from twenty twenty-eight.",
+  "cap": "Germany's Uniper signed for up to 500,000 tonnes a year, from 2028.",
+  "value": 500000,
+  "max": 1000000,
+  "unit": "tonnes / year",
+  "label": "green ammonia for Uniper",
+  "sub": "from 2028",
+  "col": "cyan"
+ },
+ {
+  "scene": "idea",
+  "type": "timeline",
+  "say": "The future idea: India stops importing ammonia, and fuels the world's ships with sunshine.",
+  "cap": "The future idea: India stops importing ammonia, and fuels the world's ships with sunshine.",
+  "head": "Importer to *exporter*",
+  "items": [
+   {
+    "year": "2021",
+    "label": "2.4 Mt imported"
+   },
+   {
+    "year": "2026",
+    "label": "Electrolysers in"
+   },
+   {
+    "year": "2028",
+    "label": "Exports begin"
+   }
+  ],
+  "hi": 2
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

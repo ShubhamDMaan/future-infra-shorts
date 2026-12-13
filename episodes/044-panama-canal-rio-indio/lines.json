@@ -1,0 +1,73 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "title",
+  "say": "Every ship through the Panama Canal's old locks flushes nearly two hundred million litres of fresh water into the sea.",
+  "cap": "Every ship through Panama's old locks flushes ~200 million litres of fresh water into the sea.",
+  "kicker": "Panama Canal",
+  "text": "200 million litres. Per ship.",
+  "accent_line": 0,
+  "size": 100,
+  "icon": "ship",
+  "mood": "wow"
+ },
+ {
+  "scene": "stakes",
+  "type": "counter",
+  "value": 18,
+  "unit": "ships a day",
+  "label": "at the 2023-24 drought's worst",
+  "sub": "normal: 36 a day",
+  "icon": "drop",
+  "mood": "think",
+  "say": "So when drought hit in twenty twenty-three, the canal cut crossings from thirty-six a day to as few as eighteen.",
+  "cap": "So when drought hit in 2023, the canal cut crossings from 36 a day to as few as 18."
+ },
+ {
+  "scene": "twist",
+  "type": "versus",
+  "left": {
+   "icon": "dam",
+   "label": "Dam + tunnel"
+  },
+  "right": {
+   "icon": "city",
+   "label": "~2,500 people move"
+  },
+  "mood": "talk",
+  "say": "Panama's fix: dam the Río Indio and tunnel its water to the canal. A valley floods, and about two thousand five hundred people must move.",
+  "cap": "Panama's fix: dam the Río Indio and tunnel its water to the canal. A valley floods; about 2,500 people must move."
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 1.6,
+  "decimals": 1,
+  "unit": "$ billion",
+  "label": "for up to 15 more ships a day",
+  "sub": "planned finish: 2032",
+  "icon": "ship",
+  "mood": "wow",
+  "say": "One point six billion dollars, for up to fifteen more ships a day.",
+  "cap": "$1.6 billion, for up to 15 more ships a day."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Global trade now runs on rain",
+  "accent_line": 1,
+  "size": 96,
+  "icon": "globe",
+  "mood": "think",
+  "say": "The future idea: in a hotter world, even the oceans of trade depend on rainfall.",
+  "cap": "The future idea: in a hotter world, even the oceans of trade depend on rainfall."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

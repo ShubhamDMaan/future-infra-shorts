@@ -458,8 +458,8 @@ def sc_furnace(c, p, t, dur):
             glow(c, x, y, r * 0.8, CYAN, 0.55 * (1 - u) * m)
     # input label (left) and output label (right)
     a = ease(t / 0.4)
-    lab_in = "COAL" if m < 0.5 else "HYDROGEN"
-    lab_out = "CO₂" if m < 0.5 else "WATER"
+    lab_in = p.get("in_a", "COAL") if m < 0.5 else p.get("in_b", "HYDROGEN")
+    lab_out = p.get("out_a", "CO₂") if m < 0.5 else p.get("out_b", "WATER")
     col = STEEL if m < 0.5 else CYAN
     flick = abs(m - 0.5) * 2 if 0 < m < 1 else 1
     text(c, "IN", 150, 820, 30, MUTED, a, spacing=3)
