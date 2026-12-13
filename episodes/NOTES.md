@@ -1,5 +1,13 @@
 # Learnings
 
+## WEEKLY SUMMARY (Mon 2026-12-14, Shorts public 7–13 Dec)
+- Channel: 4 subscribers (+0 this week), 3,614 views lifetime (≈ 90-day), +23 views since 12-13; long-form ≈ 0 watch hours.
+- Top 3: 030 Brahmaputra tunnel 78 (70 feed, 45% avg — the only Short the feed keeps re-sampling), 033 Grand Paris Express 52 (42 feed;
+  +7 since name-first re-title), 025 Delhi–Mumbai Expressway 35 (33 SEARCH). Why: 030/033 got small feed waves; 025 rides a name people type.
+- Bottom 3: 027 Helion 0 (never distributed), 029 Great Nicobar 4, 034 NEOM 6. Why: paradox/clever hooks, no feed test, low-search names.
+- Lesson of the week: with 1 upload/day the feed tests at most one Short a day and mostly not at all; search names give a slow, reliable tail.
+
+
 - 2026-12-02: channel started; ep 001 Rogfast (navy, am_michael, record-breaker).
 
 ## Run log
@@ -340,3 +348,24 @@
 - 2026-12-13 (uploader, 13:4x IST): 1 scheduled, 8 Shorts still queued (037–044) + weekly-2026-50 (QUEUED-LOW). Spaced plan (no batch choice recorded):
   036 Bharat Small Reactor → 15:00 IST (GBzY3YJIkv4; description re-set via update_video_details after upload). 037 refused right after:
   "1 upload a day. 0 uploads remain today" — real ceiling today = 1 success before the limit. OWNER ACTION still open: Windsor plan.
+- 2026-12-14 (run ~10:50 IST, Mon): ANALYTICS OK (1 core call for 15 ids, 1 traffic call, channel total; retention curves skipped — no Short due
+  today has ≥ 20 engaged views). Channel 4 subs, 3,614 views (30-day = lifetime), 509 watch-minutes. 035/036 no rows yet (lag).
+  7-DAY FINALS 022–029: 025 35 (33 search), 022 22 (16 search), 028 17 (16 search), 023 15, 026 13, 024 7, 029 4, 027 0. Not one of the eight got a real
+  feed test; everything they earned after day 2 came from search. KEY FINDING 18: on this channel, now, a Short's floor is set by how searchable its
+  NAME is (expressway/tunnel/bridge names people type) and its ceiling by whether the feed samples it at all (≈1 in 10 since 12-06).
+  027 Helion: 0 views after 7 days — OWNER: check it in Studio (processing, restriction or copyright flag?).
+  Interim: 030 78 (+ small 3rd feed wave), 033 45 → 52 after name-first re-title (E17f, compare 12-16), 032 16 (E17e, compare 12-15).
+  E17d FINAL: 031 re-title 8 → 11 (flat). RE-TITLED 034 at 72 h (6 views) → "NEOM green hydrogen: Saudi Arabia bets on sunshine #SaudiArabia #NEOM #Shorts" (E17g, compare 12-17).
+  UPLOAD: tried 037 at ~10:50 IST — "1 upload a day. 0 uploads remain today" (unchanged). OWNER ACTION still open: Windsor plan (Basic = 100/day).
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day; queue was 8 (037–044) and is now 10 (covers 14–23 Dec); 18 slots left to 31 Dec, so
+  2/day for ~4 more days fills December; previous runs comfortable, this one too (2 searches + 2 fetch agents, no limit warnings).
+  Made 045 Onkalo (classic graphite, am_fenrir, 38 s — 100,000-year counter at frame 0; Finland licensed the world's first spent-fuel repository on
+  22 Oct 2026; "none had a licence to bury it for good" stakes line 2; India angle in the idea line) and 046 Perur desalination (sketch + Bolt,
+  af_heart, 35 s, Indian — 400 M litres/day counter at frame 0; needs ~1,800 vs gets ~1,250 MLD versus line 2; 75% built; Minjur next; links to
+  044 "trade runs on rain"). Both E20 concrete-number hooks + searchable names. Styles 1 classic / 1 sketch; Indian 1/2 (+ India line in 045).
+  Dropped (sources disagree / unsupported): Perur cost (₹4,276 vs ₹5,815 vs ₹6,078 cr), completion date (Dec 2026 vs Mar 2027 vs Aug–Sep 2027 → "trials
+  late 2027"), "India's largest" (sources only say SE Asia's biggest); Onkalo start date (none set), canister material detail (copper vs iron-copper → "copper").
+  UPLOAD ORDER (uploader: follow THIS order, not LOG order — concrete/number hooks and the new-style test first, paradox hooks last):
+  037, 043, 045, 041, 044, 046, 040, 042, 038, 039, then weekly-2026-50 only with spare capacity.
+- NEXT RUN: (1) analytics: 035/036 at 24–72 h, 037 at 24 h if live; 030/031/032 at 7 d (12-15); 032 re-title final 12-15. (2) Make 2 only if strong;
+  keep ≤ 36 s (045 ran 38 s). (3) New style due ~12-19 (comic panels or isometric mini-city) if usage allows.

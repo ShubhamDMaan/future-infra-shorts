@@ -89,6 +89,10 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
   samples at 11–20% engaged, while both 12-06 winners named a concrete physical industry or resource with stakes. Hooks = a concrete physical claim
   with a number on screen at frame 0 (043 "gas plant → sunshine factory", 044 "200 million litres per ship"); no clever framings. Keep ≤ 36 s.
 
+- (2026-12-14, from data) no change to the feed recipe (no new feed tests). 7-day finals 022–029 confirm the search floor: the only Shorts that
+  kept growing carry a name people type (Delhi–Mumbai Expressway 33 search views, Fervo 16, Gibraltar 16). Every new Short = concrete number hook at
+  frame 0 (feed) + a high-search project name first in the title (search). Keep ≤ 36 s.
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
@@ -104,10 +108,12 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E17c re-titles 12-10 (free) | 022, 023, 024, 027, 029 → name-first search titles ("<Project>: <hook>") | 5 | 12-13: 20 → 22, 13 → 13, 5 → 7, 0 → 0, 2 → 4 (all gains from search) | 2026-12-13 FINAL: small search tail; name-first stays default |
 | E13 blueprint 2nd test | 038 Nusantara (blueprint) vs 037 Pinnapuram (classic control) | 2 | queued | — |
 | E17c interim (12-11, ~24 h) | name-first re-titles 022–029 | 5 | 022 11 → 20, 023 8 → 13, 024 4 → 5, 027 0 → 0, 029 0 → 2 (+ un-retitled 025 20 → 29, 028 6 → 11 also growing via search) | final 12-13 |
-| E17d re-title 12-11 (free) | 031 → "Ladakh 13 GW solar: power from the roof of India" (name-first) | 1 | 8 views at re-title | compare 12-14 |
+| E17d re-title 12-11 (free) | 031 → "Ladakh 13 GW solar: power from the roof of India" (name-first) | 1 | 8 → 11 | 2026-12-14 FINAL: flat (low-search name) |
 | E19 name-first title at upload | 038 Nusantara, 039 Jeddah Tower, 040 Vadhavan (name-first) vs hook-only titles 030–037 | queued | measure 7-day YT_SEARCH views per Short | — |
 | E17e re-title 12-12 (free) | 032 Kiruna → "Kiruna: the Swedish town that is moving east" (name-first) | 1 | 15 views at re-title | compare 12-15 |
 | E13 chalkboard 1st test | 041 IIT Madras hyperloop (chalkboard, new style) vs 042 Stad Ship Tunnel (classic control) | 2 | queued | — |
 | E17f re-title 12-13 (free) | 033 → "Grand Paris Express: a metro that skips Paris" (name-first) | 1 | 45 views at re-title | compare 12-16 |
 | E20 hook concreteness (observational) | concrete physical claim + number (017, 018, 043, 044) vs paradox/wordplay (030, 032, 033, 038, 039) | 9 | 12-13: paradox 030/032/033 failed feed samples at 11–20% engaged; concrete 017/018 won at 43–58% | judge when 043/044 are live |
 | Weekly compilation 12-13 | weekly-2026-50 built, not uploaded (1/day slot kept for Shorts) | — | weekly-2026-49 ≈0 views after 6 days | upload only with spare capacity |
+| E17g re-title 12-14 (free) | 034 → "NEOM green hydrogen: Saudi Arabia bets on sunshine" (name-first) | 1 | 6 views at re-title | compare 12-17 |
+| E20 concrete hook, 12-14 batch | 045 Onkalo (classic, 100,000-year counter), 046 Perur (sketch, 400 M litres counter) | 2 | queued | judge with 043/044 |

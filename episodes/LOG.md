@@ -46,3 +46,5 @@
 - 2026-12-13 · 043-kakinada-green-ammonia · QUEUED · cinema (furnace label overrides) · space · am_michael · transformation hook (gas fertiliser plant → sunshine factory) + "first buyer: Germany" line 2 · E20-hook:concrete (017 pattern, Indian) · QUEUED
 - 2026-12-13 · 044-panama-canal-rio-indio · QUEUED · sketch · paper · bm_george · number hook (200 million litres per ship) + drought stakes line 2 + "flood a valley" twist · E20-hook:concrete · QUEUED
 - 2026-12-13 · weekly-2026-50 (long-form compilation, 6.3 min, 025–035) · QUEUED-LOW (upload only with spare capacity after the day's Short) · metadata in episodes/weekly-2026-50/upload.json · QUEUED
+- 2026-12-14 · 045-onkalo-100000-year-tomb · QUEUED · classic · graphite · am_fenrir · number hook (100,000-year counter) + "none had a licence" stakes line 2 + India idea line · E20-hook:concrete (name-first) · QUEUED
+- 2026-12-14 · 046-perur-chennai-drinks-the-sea · QUEUED · sketch · paper · af_heart · number hook (400 M litres/day) + needs-vs-gets versus line 2 · E20-hook:concrete (Indian, name-first) · QUEUED

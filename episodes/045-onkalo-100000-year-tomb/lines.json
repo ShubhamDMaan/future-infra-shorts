@@ -1,0 +1,64 @@
+[
+ {
+  "scene": "hook",
+  "theme": "graphite",
+  "type": "counter",
+  "value": 100000,
+  "unit": "years",
+  "label": "how long this tomb must hold",
+  "sub": "Olkiluoto, Finland",
+  "say": "Finland just got permission to seal a tomb that has to hold for about a hundred thousand years.",
+  "cap": "Finland just got permission to seal a tomb that has to hold for ~100,000 years."
+ },
+ {
+  "scene": "stakes",
+  "type": "title",
+  "kicker": "October 2026",
+  "text": "A first for the planet",
+  "accent_line": 1,
+  "size": 110,
+  "say": "Every nuclear country has the same waste problem. Until October, not one had a licence to bury it for good.",
+  "cap": "Every nuclear country has the same waste problem. Until October, none had a licence to bury it for good."
+ },
+ {
+  "scene": "how",
+  "type": "shift",
+  "before": {
+   "when": "Today",
+   "what": "Cooling pools at the plant"
+  },
+  "after": {
+   "when": "Onkalo",
+   "what": "Copper, clay, ancient rock"
+  },
+  "say": "So: copper canisters, wrapped in clay, about four hundred and fifty metres down, in rock one point nine billion years old.",
+  "cap": "Copper canisters, wrapped in clay, ~450 m down, in 1.9-billion-year-old rock."
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 6500,
+  "unit": "tonnes",
+  "label": "of used nuclear fuel",
+  "sub": "about 100 tunnels over 100 years",
+  "bar": true,
+  "say": "Room for six thousand five hundred tonnes of used fuel, across about a hundred tunnels.",
+  "cap": "Room for 6,500 tonnes of used fuel, across about 100 tunnels."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Built for people 3,000 generations away",
+  "accent_line": 1,
+  "size": 88,
+  "say": "The future idea: infrastructure built for people three thousand generations from now. Every nuclear nation, India included, will need one.",
+  "cap": "The future idea: building for people 3,000 generations away. Every nuclear nation, India too, will need one."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

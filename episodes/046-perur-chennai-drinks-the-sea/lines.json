@@ -1,0 +1,81 @@
+[
+ {
+  "scene": "hook",
+  "style": "sketch",
+  "type": "counter",
+  "value": 400,
+  "unit": "M litres",
+  "label": "of seawater made drinkable, daily",
+  "sub": "Perur, Chennai",
+  "icon": "drop",
+  "mood": "wow",
+  "say": "Chennai is building a plant that turns four hundred million litres of seawater into drinking water. Every day.",
+  "cap": "Chennai is building a plant that turns 400 million litres of seawater into drinking water. Every day."
+ },
+ {
+  "scene": "stakes",
+  "type": "versus",
+  "left": {
+   "icon": "city",
+   "label": "Needs ~1,800 MLD"
+  },
+  "right": {
+   "icon": "drop",
+   "label": "Gets ~1,250 MLD"
+  },
+  "mood": "think",
+  "say": "Because the city needs about eighteen hundred million litres a day, and gets only about twelve hundred and fifty.",
+  "cap": "Because Chennai needs ~1,800 million litres a day, and gets only ~1,250."
+ },
+ {
+  "scene": "how",
+  "type": "icons",
+  "items": [
+   {
+    "icon": "pipe",
+    "label": "Sea in"
+   },
+   {
+    "icon": "factory",
+    "label": "Salt out"
+   },
+   {
+    "icon": "city",
+    "label": "22 lakh people"
+   }
+  ],
+  "mood": "talk",
+  "say": "Pipes under the seabed pull the ocean in, membranes strip out the salt, and about twenty-two lakh people get the water.",
+  "cap": "Pipes under the seabed pull the sea in, membranes strip the salt, ~22 lakh people get the water."
+ },
+ {
+  "scene": "status",
+  "type": "counter",
+  "value": 75,
+  "unit": "% built",
+  "label": "trial runs due late 2027",
+  "sub": "next: another 400 MLD at Minjur",
+  "icon": "factory",
+  "mood": "happy",
+  "say": "It's about three-quarters built. And a second plant this size is already planned at Minjur.",
+  "cap": "About 75% built. And a second plant this size is already planned at Minjur."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "A monsoon city that stops betting on rain",
+  "accent_line": 1,
+  "size": 88,
+  "icon": "globe",
+  "mood": "think",
+  "say": "The future idea: a monsoon city that stops betting on rain, and drinks the Bay of Bengal instead.",
+  "cap": "The future idea: a monsoon city that stops betting on rain, and drinks the Bay of Bengal."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]
