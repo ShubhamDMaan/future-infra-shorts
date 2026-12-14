@@ -1,0 +1,82 @@
+[
+ {
+  "scene": "hook",
+  "style": "blueprint",
+  "type": "versus",
+  "left": {
+   "icon": "rocket",
+   "label": "Sriharikota: swerve"
+  },
+  "right": {
+   "icon": "rocket",
+   "label": "New pad: straight south"
+  },
+  "mood": "wow",
+  "say": "India is building a new spaceport, just so its rockets can stop swerving around Sri Lanka.",
+  "cap": "India is building a new spaceport, just so its rockets can stop swerving around Sri Lanka."
+ },
+ {
+  "scene": "stakes",
+  "type": "title",
+  "kicker": "The problem",
+  "text": "Every swerve burns fuel",
+  "accent_line": 1,
+  "size": 100,
+  "icon": "globe",
+  "mood": "think",
+  "say": "From Sriharikota, polar rockets must bend around the island. For a small rocket, that detour burns precious fuel.",
+  "cap": "From Sriharikota, polar rockets must bend around the island. For a small rocket, that detour burns precious fuel."
+ },
+ {
+  "scene": "how",
+  "type": "icons",
+  "title": "Kulasekarapattinam, Tamil Nadu",
+  "items": [
+   {
+    "icon": "rocket",
+    "label": "Launch"
+   },
+   {
+    "icon": "ship",
+    "label": "Open ocean"
+   },
+   {
+    "icon": "satellite",
+    "label": "Polar orbit"
+   }
+  ],
+  "mood": "talk",
+  "say": "From Kulasekarapattinam, they fly straight south. Only ocean below.",
+  "cap": "From Kulasekarapattinam, they fly straight south. Only ocean below."
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 25,
+  "unit": "launches / year",
+  "label": "planned capacity",
+  "sub": "first launch targeted 2027",
+  "icon": "rocket",
+  "mood": "happy",
+  "say": "Up to twenty-five launches a year, private rockets included.",
+  "cap": "Up to 25 launches a year, private rockets included."
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Satellites on a bus timetable",
+  "accent_line": 1,
+  "size": 96,
+  "icon": "satellite",
+  "mood": "think",
+  "say": "The future idea: small satellites leaving India on a timetable, like buses.",
+  "cap": "The future idea: small satellites leaving India on a timetable, like buses."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]

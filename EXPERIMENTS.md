@@ -93,6 +93,9 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
   kept growing carry a name people type (Delhi–Mumbai Expressway 33 search views, Fervo 16, Gibraltar 16). Every new Short = concrete number hook at
   frame 0 (feed) + a high-search project name first in the title (search). Keep ≤ 36 s.
 
+- (2026-12-15, from data) no change to the recipe. 035 (017-pattern follow-up) got a feed sample but only 32% engaged; every feed sample since 12-06
+  stalls at 40–80 views. Keep concrete physical claim + visual at frame 0, conflict line 2, searchable name first in the title; keep ≤ 36 s.
+
 ## Results
 | experiment | levels compared | Shorts | result | decided |
 |---|---|---|---|---|
@@ -102,7 +105,7 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E13 visual style | classic (008 control, 009) vs sketch + Bolt (010, 011, 013) vs cinema (016, 017, 022) | 8 + matched set 025–029 | 72 h: classic 317 / 966 views vs sketch 36 / 9; 72 h 12-09: cinema 017 650 views (58% engaged), sketch 018 246 (+1 sub), classic 019 13; avg viewed classic 52 / 46 vs sketch 34 / 70. Classic wins views >25% across 2 Shorts, but the classic pair also had the stronger hooks (confound). Cinema: no data yet. 72 h 12-07: sketch 013 failed its feed test (18% engaged); cinema 016 never tested (1 view). Matched test 12-07: same recipe in classic 025/028, sketch 026/029, cinema 027 | 2026-12-09: no style wins on its own — all three have won a feed test with a concrete hook; keep rotating styles, judge on the matched set 025–029 |
 | E18 uploads per day (observational) | 1st–2nd vs 3rd+ upload of the same day (12-03, 12-06) | 13 | 12-06: 1st 650, 2nd 246, 3rd 13, 4th–9th 0–5 views at 48–72 h; 12-03: 1st/3rd tested (379/1,199), 2nd/4th small | 2026-12-09: provisional — 1–2 Shorts a day, spaced; extra same-day uploads look wasted |
 | E17 re-titles (free) | 001 place-first, 006 time-shift, 007 question, 011 claim, 012 tension, 014 metaphor, 016 number — all applied 12-08 05:20 IST | 7 | ~48 h: 011 ~9→20 (17 from search), 014 4→10, 012 5→6, others flat | 2026-12-11 FINAL: 011 9 → 22 (19 search), 014 4 → 10, 001 4 → 8; 006/007/012/016 ±1. Name/claim titles win (search); adopted for re-titles and new uploads |
-| E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals; 035 Brevik cement (017 Stegra pattern) | 3 | 72 h: 020/021 1 view each — never tested (4th/5th uploads of the day), so the follow-up idea is untested, not failed. 035 queued first for 12-09 | — |
+| E15 winner follow-up | 020 Kedarnath (Zojila pattern), 021 Xlinks (Sun Cable pattern) vs originals; 035 Brevik cement (017 Stegra pattern) | 3 | 72 h: 020/021 1 view each — never tested (4th/5th uploads of the day). 035 at 72 h (12-15): 57 views, 51 feed, 32% engaged, 1 share vs 017's 665 / 58% | 2026-12-15: follow-ups don't inherit the winner's reach; the pattern helps (035 beat paradox hooks) but isn't enough alone |
 | E17b re-titles 12-09 (free) | 019, 020, 021 → question style | 3 | 12-12: 13 → 16, 1 → 2, 1 → 3 (flat) | 2026-12-12 FINAL: question titles don't help; name-first stays the re-title style |
 | E16 batch vs spaced posting (owner, 7 Dec) | Uploader runs 7–10 Dec: alternate Shorts go live together at 19:00 IST (E16-batch) vs spaced 2 h apart (E16-spaced). Compare 24 h views, avg % viewed and Shorts-feed share per group, matched on style where possible. If batch ≥ spaced, recommend to the owner 2 batches/day (e.g. 13:00 + 19:00); else keep spaced. Uploader returns to spaced from 11 Dec unless the owner chooses batch. | 8 | final 12-12: batch 025/027/029/031/032 = 34/0/4/10/15 vs spaced 026/028/030 = 12/11/82; only one feed test (spaced 030) | 2026-12-12 FINAL: no measurable difference; keep spaced (moot under the 1 upload/day limit) |
 | E17c re-titles 12-10 (free) | 022, 023, 024, 027, 029 → name-first search titles ("<Project>: <hook>") | 5 | 12-13: 20 → 22, 13 → 13, 5 → 7, 0 → 0, 2 → 4 (all gains from search) | 2026-12-13 FINAL: small search tail; name-first stays default |
@@ -110,10 +113,11 @@ plus cheap in-run experiments that cost almost nothing (title edits, compilation
 | E17c interim (12-11, ~24 h) | name-first re-titles 022–029 | 5 | 022 11 → 20, 023 8 → 13, 024 4 → 5, 027 0 → 0, 029 0 → 2 (+ un-retitled 025 20 → 29, 028 6 → 11 also growing via search) | final 12-13 |
 | E17d re-title 12-11 (free) | 031 → "Ladakh 13 GW solar: power from the roof of India" (name-first) | 1 | 8 → 11 | 2026-12-14 FINAL: flat (low-search name) |
 | E19 name-first title at upload | 038 Nusantara, 039 Jeddah Tower, 040 Vadhavan (name-first) vs hook-only titles 030–037 | queued | measure 7-day YT_SEARCH views per Short | — |
-| E17e re-title 12-12 (free) | 032 Kiruna → "Kiruna: the Swedish town that is moving east" (name-first) | 1 | 15 views at re-title | compare 12-15 |
+| E17e re-title 12-12 (free) | 032 Kiruna → "Kiruna: the Swedish town that is moving east" (name-first) | 1 | 15 → 17 (search 4) | 2026-12-15 FINAL: flat |
 | E13 chalkboard 1st test | 041 IIT Madras hyperloop (chalkboard, new style) vs 042 Stad Ship Tunnel (classic control) | 2 | queued | — |
 | E17f re-title 12-13 (free) | 033 → "Grand Paris Express: a metro that skips Paris" (name-first) | 1 | 45 views at re-title | compare 12-16 |
 | E20 hook concreteness (observational) | concrete physical claim + number (017, 018, 043, 044) vs paradox/wordplay (030, 032, 033, 038, 039) | 9 | 12-13: paradox 030/032/033 failed feed samples at 11–20% engaged; concrete 017/018 won at 43–58% | judge when 043/044 are live |
 | Weekly compilation 12-13 | weekly-2026-50 built, not uploaded (1/day slot kept for Shorts) | — | weekly-2026-49 ≈0 views after 6 days | upload only with spare capacity |
-| E17g re-title 12-14 (free) | 034 → "NEOM green hydrogen: Saudi Arabia bets on sunshine" (name-first) | 1 | 6 views at re-title | compare 12-17 |
+| E17g re-title 12-14 (free) | 034 → "NEOM green hydrogen: Saudi Arabia bets on sunshine" (name-first) | 1 | 6 → 13 at ~24 h (+6 feed, +2 search) | compare 12-17 |
 | E20 concrete hook, 12-14 batch | 045 Onkalo (classic, 100,000-year counter), 046 Perur (sketch, 400 M litres counter) | 2 | queued | judge with 043/044 |
+| E13 blueprint 3rd test + E20 | 047 Kulasekarapattinam (blueprint, concrete "stop swerving" hook, Indian) vs 048 Hornsea 3 (classic counter, control) | 2 | queued | — |

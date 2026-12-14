@@ -48,3 +48,5 @@
 - 2026-12-13 · weekly-2026-50 (long-form compilation, 6.3 min, 025–035) · QUEUED-LOW (upload only with spare capacity after the day's Short) · metadata in episodes/weekly-2026-50/upload.json · QUEUED
 - 2026-12-14 · 045-onkalo-100000-year-tomb · QUEUED · classic · graphite · am_fenrir · number hook (100,000-year counter) + "none had a licence" stakes line 2 + India idea line · E20-hook:concrete (name-first) · QUEUED
 - 2026-12-14 · 046-perur-chennai-drinks-the-sea · QUEUED · sketch · paper · af_heart · number hook (400 M litres/day) + needs-vs-gets versus line 2 · E20-hook:concrete (Indian, name-first) · QUEUED
+- 2026-12-15 · 047-kulasekarapattinam-straight-south · QUEUED · blueprint · blueprint · am_michael · concrete hook (rockets swerve around Sri Lanka) + fuel-cost line 2 + "bus timetable" idea · E13-style:blueprint (3rd test) + E20-hook:concrete (Indian, name-first) · QUEUED
+- 2026-12-15 · 048-hornsea-3-wind-with-a-battery · QUEUED · classic · forest · bm_george · number hook (3.3 M homes counter) + "the wind stops, so it gets a battery" catch line 2 + India offshore idea · control (recipe 12-14, name-first) · QUEUED

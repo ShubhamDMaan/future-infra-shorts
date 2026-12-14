@@ -372,3 +372,24 @@
 - 2026-12-14 (uploader, 13:41 IST): scheduled 1 — 037 Pinnapuram (15:00 IST, spaced, https://www.youtube.com/watch?v=c9fwtVU2mO0). 043 next attempt
   hit Windsor limit: "1 upload a day. 0 uploads remain today" → real daily ceiling still 1 successful upload. Still queued: 9 Shorts
   (043, 045, 041, 044, 046, 040, 042, 038, 039 in that order) + weekly-2026-50 (low).
+- 2026-12-15 (run 05:18 IST, Tue): ANALYTICS OK (1 core call for 8 ids, 1 traffic call, 1 extra 030 call, channel total; retention curves skipped — no Short
+  due has ≥ 20 engaged views). Channel 4 subs (+0), 3,698 views in 30 days (= lifetime ≈ 90-day, +84 since 12-14), 522 watch-minutes; long-form ≈ 0 h.
+  GOTCHA: a 07:30 IST publish is the previous PT day — read with date_from one day before publish (030 showed 47 instead of 78 with date_from = publish day).
+  7-DAY FINALS: 030 78 (70 feed, 21% engaged), 031 11, 032 17 (E17e final: 15 → 17, flat). 035 Brevik at 72 h: 57 views, 51 feed, 32% engaged, 1 share —
+  the E15 017-pattern follow-up got a feed sample and did better than the paradox hooks, but far below 017's 58% engaged. 034 6 → 13 after its name-first
+  re-title (E17g interim). 033 52 → 54. 036/037 no rows yet (lag).
+  KEY FINDING 19: since 12-06 every feed sample has stopped at 40–80 views with 11–32% engaged; no Short has crossed 100 views in 9 days. The ceiling is the
+  first second (engaged %), not distribution alone. Today's two keep a concrete physical claim + visual at frame 0 and a conflict line 2.
+  Re-titles: none due (035 above median; 036 not at 72 h).
+  UPLOAD: tried 043 at ~05:21 IST — "1 upload a day. 0 uploads remain today" (unchanged). OWNER ACTION still open: Windsor plan (Basic = 100/day).
+  VOLUME TODAY: 2 (task minimum). Reasons: 1 upload/day; queue was 9 and is now 11 (covers 15–25 Dec at 1/day); feed tests ≤ 1 Short a day; previous run
+  and this one comfortable (2 searches + 1 fetch agent, no limit warnings). From 12-16 the queue covers most of December: make 2 only if each beats a queued paradox hook.
+  Made 047 Kulasekarapattinam spaceport (BLUEPRINT + Bolt, am_michael, 33 s, Indian — "stop swerving around Sri Lanka" hook, rocket-vs-rocket at frame 0,
+  fuel-cost line 2, 25 launches/year counter, "satellites on a bus timetable") and 048 Hornsea 3 (classic forest, bm_george, 37 s — 3.3 million homes counter
+  at frame 0, "the wind stops, so it gets a battery" catch line 2, 197 turbines, 300 MW battery, India offshore-wind idea line). Styles 1 blueprint / 1 classic.
+  Engine: the classic `shift` scene strikes through its "before" text — don't use it when "before" isn't something being replaced (swapped to a counter in 048).
+  Dropped (sources disagree / unsupported): spaceport area (2,233 vs 2,300 vs ~2,500 acres), cost (₹950 cr estimate vs ₹986 cr allocation), exact first-launch
+  date (Dec 2026 → Mar/Apr 2027 → "2027"), fuel/payload saving (no number in sources); Hornsea turbine MW and cost (not stated).
+  UPLOAD ORDER (uploader: follow THIS order): 043, 045, 048, 041, 044, 046, 047, 040, 042, 038, 039, then weekly-2026-50 only with spare capacity.
+- NEXT RUN: (1) analytics: 036 at 72 h (re-title if below median), 037 at 24–72 h, 033 re-title final 12-16, 034 re-title final 12-17, 035 7 d 12-19.
+  (2) Make 0–2: only if stronger than a queued paradox hook. (3) New style due ~12-19 (comic panels or isometric mini-city) if usage allows.

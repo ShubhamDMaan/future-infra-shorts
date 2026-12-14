@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "hook",
+  "theme": "forest",
+  "type": "counter",
+  "value": 3.3,
+  "decimals": 1,
+  "unit": "million homes",
+  "label": "powered from the North Sea",
+  "sub": "Hornsea 3, UK",
+  "say": "Britain is building a power station for three point three million homes, in the middle of the sea.",
+  "cap": "Britain is building a power station for 3.3 million homes, in the middle of the sea."
+ },
+ {
+  "scene": "twist",
+  "type": "title",
+  "kicker": "The catch",
+  "text": "The wind stops. So it gets a battery",
+  "accent_line": 1,
+  "size": 92,
+  "say": "The catch: wind stops. So this one gets a giant battery on its own cable. A first for offshore wind.",
+  "cap": "The catch: wind stops. So this one gets a giant battery on its own cable. A first for offshore wind."
+ },
+ {
+  "scene": "size",
+  "type": "counter",
+  "value": 197,
+  "unit": "turbines",
+  "label": "2.9 GW in all",
+  "sub": "set to be the world's largest",
+  "bar": true,
+  "say": "One hundred and ninety-seven turbines. Set to be the biggest offshore wind farm on Earth.",
+  "cap": "197 turbines. Set to be the biggest offshore wind farm on Earth."
+ },
+ {
+  "scene": "store",
+  "type": "counter",
+  "say": "Windy night? Store it. Calm evening? Two hours of backup.",
+  "cap": "Windy night? Store it. Calm evening? Two hours of backup.",
+  "value": 300,
+  "unit": "MW battery",
+  "label": "on the wind farm's own cable",
+  "sub": "2 hours of backup",
+  "bar": true
+ },
+ {
+  "scene": "idea",
+  "type": "title",
+  "kicker": "The big idea",
+  "text": "Wind farms that behave like power stations",
+  "accent_line": 1,
+  "size": 84,
+  "say": "The future idea: wind farms with their own reserves. India's first offshore farms, off Gujarat and Tamil Nadu, will need this.",
+  "cap": "The future idea: wind farms with their own reserves. India's first offshore farms, off Gujarat and Tamil Nadu, will need this."
+ },
+ {
+  "scene": "cta",
+  "type": "cta",
+  "say": "Follow Future Infrastructure for more such future concepts.",
+  "cap": "Follow Future Infrastructure for more such future concepts."
+ }
+]
