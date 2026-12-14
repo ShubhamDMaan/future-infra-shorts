@@ -369,3 +369,6 @@
   037, 043, 045, 041, 044, 046, 040, 042, 038, 039, then weekly-2026-50 only with spare capacity.
 - NEXT RUN: (1) analytics: 035/036 at 24–72 h, 037 at 24 h if live; 030/031/032 at 7 d (12-15); 032 re-title final 12-15. (2) Make 2 only if strong;
   keep ≤ 36 s (045 ran 38 s). (3) New style due ~12-19 (comic panels or isometric mini-city) if usage allows.
+- 2026-12-14 (uploader, 13:41 IST): scheduled 1 — 037 Pinnapuram (15:00 IST, spaced, https://www.youtube.com/watch?v=c9fwtVU2mO0). 043 next attempt
+  hit Windsor limit: "1 upload a day. 0 uploads remain today" → real daily ceiling still 1 successful upload. Still queued: 9 Shorts
+  (043, 045, 041, 044, 046, 040, 042, 038, 039 in that order) + weekly-2026-50 (low).
