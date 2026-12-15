@@ -396,3 +396,5 @@
 - 2026-12-15 (uploader, 13:42 IST): scheduled 1 — 043 Kakinada green ammonia (15:00 IST, spaced, https://www.youtube.com/watch?v=W1nAiuUnRWI). 045 next attempt
   hit Windsor limit: "1 upload a day. 0 uploads remain today" → real daily ceiling still 1 successful upload. Still queued: 10 Shorts
   (045, 048, 041, 044, 046, 047, 040, 042, 038, 039 in that order) + weekly-2026-50 (low).
+- 2026-12-15 (owner, ~14:10 IST): OWNER STOPPED YOUTUBE SHORTS POSTING. Both scheduled tasks (05:17 editor-in-chief, 13:41 uploader) are disabled.
+  043 is allowed to publish at 15:00 IST today. The 10 queued Shorts stay unposted unless the owner restarts.
