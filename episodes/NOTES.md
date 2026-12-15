@@ -393,3 +393,6 @@
   UPLOAD ORDER (uploader: follow THIS order): 043, 045, 048, 041, 044, 046, 047, 040, 042, 038, 039, then weekly-2026-50 only with spare capacity.
 - NEXT RUN: (1) analytics: 036 at 72 h (re-title if below median), 037 at 24–72 h, 033 re-title final 12-16, 034 re-title final 12-17, 035 7 d 12-19.
   (2) Make 0–2: only if stronger than a queued paradox hook. (3) New style due ~12-19 (comic panels or isometric mini-city) if usage allows.
+- 2026-12-15 (uploader, 13:42 IST): scheduled 1 — 043 Kakinada green ammonia (15:00 IST, spaced, https://www.youtube.com/watch?v=W1nAiuUnRWI). 045 next attempt
+  hit Windsor limit: "1 upload a day. 0 uploads remain today" → real daily ceiling still 1 successful upload. Still queued: 10 Shorts
+  (045, 048, 041, 044, 046, 047, 040, 042, 038, 039 in that order) + weekly-2026-50 (low).
